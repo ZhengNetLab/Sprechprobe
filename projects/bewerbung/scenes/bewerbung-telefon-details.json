@@ -1,0 +1,15 @@
+{
+  "id": "bewerbung-telefon-details",
+  "title": "Headhunter-Anruf · 确认细节",
+  "context_zh": "面试时间定好了，挂电话前你想问清楚面试的安排。",
+  "focus_zh": "确认面试细节",
+  "lines": [
+    { "role": "other", "speaker": "Personalberaterin", "de": "Prima, ich gebe das so ans Unternehmen weiter. Haben Sie noch Fragen?" },
+    { "role": "me", "hint_zh": "问面试的形式", "de": "Findet das Gespräch online oder vor Ort statt?" },
+    { "role": "other", "speaker": "Personalberaterin", "de": "Vor Ort. Die Adresse schicke ich Ihnen per E-Mail." },
+    { "role": "me", "hint_zh": "问大概多长时间", "de": "Wie lange wird das Gespräch ungefähr dauern?" },
+    { "role": "other", "speaker": "Personalberaterin", "de": "Etwa eine Stunde, mit dem Teamleiter und jemandem aus der Personalabteilung." },
+    { "role": "me", "hint_zh": "问需要准备什么", "de": "Soll ich etwas mitbringen oder vorbereiten?" },
+    { "role": "other", "speaker": "Personalberaterin", "de": "Nichts Besonderes. Schauen Sie sich am besten vorher die Website des Unternehmens an." }
+  ]
+}

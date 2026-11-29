@@ -1,0 +1,15 @@
+{
+  "id": "bewerbung-telefon-annehmen",
+  "title": "Headhunter-Anruf · 接电话",
+  "context_zh": "一个陌生号码打来，是猎头公司的人，你正好有空。",
+  "focus_zh": "接猎头电话",
+  "lines": [
+    { "role": "other", "speaker": "Personalberaterin", "de": "Guten Tag, hier spricht Lisa Berger von der Personalberatung Keller. Sie haben sich bei uns beworben, richtig?" },
+    { "role": "me", "de": "Ja, das stimmt." },
+    { "role": "other", "speaker": "Personalberaterin", "de": "Ist es gerade ein guter Moment? Es dauert nur ein paar Minuten." },
+    { "role": "me", "de": "Ja, ich habe gerade Zeit." },
+    { "role": "other", "speaker": "Personalberaterin", "de": "Prima. Ich hätte da eine neue Stelle, die gut zu Ihrem Profil passen würde." },
+    { "role": "me", "hint_zh": "表示有兴趣，问是什么职位", "de": "Das klingt gut. Um welche Stelle geht es?" },
+    { "role": "other", "speaker": "Personalberaterin", "de": "Um eine Data-Science-Stelle bei einem Mittelständler in München." }
+  ]
+}
