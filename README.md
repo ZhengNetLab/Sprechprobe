@@ -48,4 +48,4 @@ npm run preview      本地预览打包结果（路径同线上 /Sprechprobe/）
 https://zhengnetlab.github.io/Sprechprobe/
 
 TTS 不在线上运行：新台词先在本地 `npm run audio`，把生成的 mp3 一起提交（缺音频时打包会失败）。
-应用图标由 `node scripts/make-icons.ts` 生成到 public/icons/。
+应用图标（麦克风）的源文件是 `scripts/icon.svg`，改完运行 `node scripts/make-icons.ts` 生成 public/icons/ 里的 PNG。
