@@ -1,0 +1,13 @@
+{
+  "id": "restaurant-bezahlen",
+  "title": "Restaurant · 结账",
+  "context_zh": "吃完了，你请朋友，一起付；账单 38,60 欧，你想凑个整数给小费。",
+  "focus_zh": "一起付、凑整给小费",
+  "lines": [
+    { "role": "me", "hint_zh": "说要结账", "de": "Wir möchten bitte zahlen." },
+    { "role": "other", "speaker": "Kellnerin", "de": "Zusammen oder getrennt?" },
+    { "role": "me", "de": "Zusammen, ich lade ihn ein." },
+    { "role": "other", "speaker": "Kellnerin", "de": "Das macht dann 38,60 Euro." },
+    { "role": "me", "hint_zh": "凑到 42 欧", "de": "Machen Sie 42." }
+  ]
+}

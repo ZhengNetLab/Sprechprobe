@@ -1,4 +1,150 @@
 {
+  "apotheke-dosierung": [
+    {
+      "file": "fddae92269603bc2.mp3",
+      "duration": 3.2
+    },
+    {
+      "male": {
+        "file": "2bc1ca4dc5c44e5e.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "beb680a737c5418c.mp3",
+        "duration": 2.3
+      }
+    },
+    {
+      "file": "1c4273a573bae1d7.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "d8f7ad4dbca61f35.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "b38130c8df99e71b.mp3",
+        "duration": 2
+      }
+    },
+    {
+      "file": "a7570a5da2b5178a.mp3",
+      "duration": 2.9
+    },
+    {
+      "male": {
+        "file": "1ed672d93777e454.mp3",
+        "duration": 1.7
+      },
+      "female": {
+        "file": "deaffd320561f3d8.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "0282d50e8829c378.mp3",
+      "duration": 5.2
+    }
+  ],
+  "apotheke-rezept": [
+    {
+      "male": {
+        "file": "37e558a2fc033911.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "d8b79f6f9b582914.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "8dee0d1632f1a58d.mp3",
+      "duration": 5.3
+    },
+    {
+      "male": {
+        "file": "9720fb5488a84735.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "c941e0307090f8b5.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "40170d138eb86e89.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "a6645fefc6dc1d3e.mp3",
+        "duration": 2.3
+      },
+      "female": {
+        "file": "0fbccae1a59a645b.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "1e0cc49cdf0ee3f6.mp3",
+      "duration": 1.8
+    }
+  ],
+  "apotheke-symptome": [
+    {
+      "male": {
+        "file": "54836ba2fa8d8b6b.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "bf12e580b0edc891.mp3",
+        "duration": 2.4
+      }
+    },
+    {
+      "file": "3d3bcc278345030c.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "6cb36691914bd685.mp3",
+        "duration": 1.4
+      },
+      "female": {
+        "file": "377e2c854403669e.mp3",
+        "duration": 1.6
+      }
+    },
+    {
+      "file": "32953410010e7fed.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "505b62a3603e380c.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "fa2958b42c991d35.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "ab16801639a18b1e.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "732433b49f1f1e95.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "73c95c71b82e7e3b.mp3",
+        "duration": 2.1
+      }
+    }
+  ],
   "baeckerei-bestellen": [
     {
       "file": "87549d36b87f39e2.mp3",
@@ -617,6 +763,200 @@
         "file": "ee80214620633000.mp3",
         "duration": 2
       }
+    }
+  ],
+  "restaurant-bestellen": [
+    {
+      "male": {
+        "file": "6004dcf8b7bee48b.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "6b7e67678f41832c.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "772f01faa86333e7.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "58d0b1c893cb1465.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "cbb63b8efe504ae7.mp3",
+        "duration": 2.2
+      }
+    },
+    {
+      "file": "8429781974809924.mp3",
+      "duration": 3.8
+    },
+    {
+      "male": {
+        "file": "33b8efa9fb65c288.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "ed9a9b82fa86466e.mp3",
+        "duration": 1.8
+      }
+    }
+  ],
+  "restaurant-bezahlen": [
+    {
+      "male": {
+        "file": "b21e27a47c98ce9c.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "d4d5fc44f7c669f4.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "91cce4d360cd2e23.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "b9b6e5c9c4a36c3f.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "5925e41da482ea4b.mp3",
+        "duration": 2.4
+      }
+    },
+    {
+      "file": "747550ced6ca982a.mp3",
+      "duration": 3.1
+    },
+    {
+      "male": {
+        "file": "2ad2e16689c28958.mp3",
+        "duration": 1.9
+      },
+      "female": {
+        "file": "93429a7c1de7709e.mp3",
+        "duration": 2
+      }
+    }
+  ],
+  "restaurant-getraenke": [
+    {
+      "file": "c4165a62a882dee9.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "e7793b8baea27598.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "1d7d5a8af87ed799.mp3",
+        "duration": 2.6
+      }
+    },
+    {
+      "file": "750d702f7d130ac2.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "7f40a28d322ddf52.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "54461b0ff9a4e47a.mp3",
+        "duration": 2.1
+      }
+    }
+  ],
+  "restaurant-nachfragen": [
+    {
+      "male": {
+        "file": "6ec7556522fd1cbd.mp3",
+        "duration": 1.1
+      },
+      "female": {
+        "file": "5bb7f6d62a3bfd63.mp3",
+        "duration": 1.4
+      }
+    },
+    {
+      "file": "16e0c8cfb8ce82fc.mp3",
+      "duration": 1.4
+    },
+    {
+      "male": {
+        "file": "122ae83dbb0d155b.mp3",
+        "duration": 1.9
+      },
+      "female": {
+        "file": "e6bcc3b33fcce1b1.mp3",
+        "duration": 2
+      }
+    },
+    {
+      "file": "718a8b76f6e797de.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "c70ca83d1c1e055c.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "5cacdfb28f782cfa.mp3",
+        "duration": 2
+      }
+    }
+  ],
+  "restaurant-platz": [
+    {
+      "male": {
+        "file": "1eb212310bd286d3.mp3",
+        "duration": 2.3
+      },
+      "female": {
+        "file": "b6f990520e345439.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "8c0738f646d696b5.mp3",
+      "duration": 1.6
+    },
+    {
+      "male": {
+        "file": "fd5d4b1fd14b8839.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "bb45de7ffe0b4984.mp3",
+        "duration": 2
+      }
+    },
+    {
+      "file": "ec16e8e45efda2d0.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "31557595e9eeb94f.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "46bd0989d3cb4216.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "6bd272351ff5ec6f.mp3",
+      "duration": 1.9
     }
   ],
   "smalltalk-urlaub": [

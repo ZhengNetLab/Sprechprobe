@@ -1,0 +1,14 @@
+{
+  "id": "restaurant-platz",
+  "title": "Restaurant · 问空位、入座",
+  "context_zh": "夏天的晚上，你和朋友没订位就去了一家德国餐馆，想坐在外面。",
+  "focus_zh": "问有没有空位",
+  "lines": [
+    { "role": "me", "hint_zh": "问有没有空位", "de": "Haben Sie noch einen Tisch für zwei?" },
+    { "role": "other", "speaker": "Kellnerin", "de": "Haben Sie reserviert?" },
+    { "role": "me", "de": "Nein, leider nicht." },
+    { "role": "other", "speaker": "Kellnerin", "de": "Kein Problem. Drinnen oder draußen?" },
+    { "role": "me", "de": "Lieber draußen, wenn das geht." },
+    { "role": "other", "speaker": "Kellnerin", "de": "Gerne, kommen Sie mit." }
+  ]
+}
