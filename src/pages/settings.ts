@@ -6,6 +6,7 @@ import { h } from '../dom.ts';
 import { pageShell } from './page.ts';
 import type { Store } from '../db.ts';
 import { syncControl } from './sync.ts';
+import { backupBlock } from './backup.ts';
 
 function row(label: string, note: string, control: HTMLElement): HTMLElement {
   const text = h('span', 'setting-text', h('span', 'setting-label', label));
@@ -63,6 +64,8 @@ export function settingsPage(settings: Settings, store: Store, onBack: () => voi
     row('标准答案自动播放', '显示答案时自动播放一次标准音频', checkbox('autoPlayAnswer')),
     h('h3', 'setting-group', '同步'),
     h('div', 'setting-block', h('p', 'setting-note', '下载已添加项目的新场景和音频，并检查应用新版本。只在点按钮时联网。'), sync.button, sync.status),
-    h('p', 'setting-footer', '设置和学习进度只保存在这台设备上。'),
+    h('h3', 'setting-group', '进度'),
+    backupBlock(store, onContentChanged),
+    h('p', 'setting-footer', '设置和学习进度只保存在这台设备上，换设备时用上面的导出和导入。'),
   );
 }
