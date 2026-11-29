@@ -20,6 +20,17 @@ const contentUrl = (path: string): string => `${import.meta.env.BASE_URL}content
 const absolute = (url: string): string => new URL(url, location.href).href;
 const hasCacheStorage = (): boolean => typeof caches !== 'undefined';
 
+// The browser also checks for a new app version by itself (e.g. when the app
+// is opened) and the new service worker takes over at once (skipWaiting), but
+// this page keeps running the old code. Remember that, so the next sync
+// reloads instead of saying everything is up to date.
+const startController = typeof navigator !== 'undefined' ? (navigator.serviceWorker?.controller ?? null) : null;
+let replacedInBackground = false;
+navigator.serviceWorker?.addEventListener('controllerchange', () => {
+  // No controller at start = first install: the page already is that version.
+  if (startController) replacedInBackground = true;
+});
+
 async function fetchJson<T>(path: string): Promise<T> {
   const res = await fetch(contentUrl(path), { cache: 'no-store' });
   if (!res.ok) throw new Error(`下载失败（${res.status}）：${path}`);
@@ -173,6 +184,8 @@ export async function syncAll(store: Store, onStatus: (text: string) => void): P
 /**
  * Asks the browser to check for a new service worker (= new app version)
  * and waits until it has taken over. The caller reloads the page to use it.
+ * Also true when a new version already took over in the background since
+ * this page was loaded.
  */
 async function updateApp(): Promise<boolean> {
   const reg = await navigator.serviceWorker?.getRegistration();
@@ -180,10 +193,10 @@ async function updateApp(): Promise<boolean> {
   try {
     await reg.update();
   } catch {
-    return false;
+    return replacedInBackground;
   }
   const sw = reg.installing ?? reg.waiting;
-  if (!sw) return false;
+  if (!sw) return replacedInBackground;
   await new Promise<void>((resolve) => {
     const done = (): void => {
       if (sw.state === 'activated' || sw.state === 'redundant') resolve();

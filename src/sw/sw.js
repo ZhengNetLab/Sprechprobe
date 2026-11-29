@@ -22,7 +22,10 @@ self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(APP_CACHE)
-      .then((cache) => cache.addAll(FILES.map(scopeUrl)))
+      // cache: 'reload' skips the browser's HTTP cache: GitHub Pages lets it
+      // keep index.html for 10 minutes, and a stale copy would point at the
+      // previous version's scripts.
+      .then((cache) => cache.addAll(FILES.map((f) => new Request(scopeUrl(f), { cache: 'reload' }))))
       .then(() => self.skipWaiting()),
   );
 });
