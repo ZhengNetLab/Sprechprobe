@@ -1,0 +1,14 @@
+{
+  "id": "apotheke-rezept",
+  "title": "Apotheke · 凭处方取药、没货要订",
+  "context_zh": "医生给你开了处方，你拿着处方来药店取药。",
+  "focus_zh": "取处方药、问何时来取",
+  "lines": [
+    { "role": "me", "de": "Ich habe hier ein Rezept." },
+    { "role": "other", "speaker": "Apothekerin", "de": "Einen Moment … Das Medikament haben wir leider nicht da. Ich kann es bestellen." },
+    { "role": "me", "hint_zh": "问要等多久", "de": "Wann kann ich es abholen?" },
+    { "role": "other", "speaker": "Apothekerin", "de": "Heute Nachmittag ab 16 Uhr." },
+    { "role": "me", "de": "Gut, dann komme ich später wieder." },
+    { "role": "other", "speaker": "Apothekerin", "de": "Hier ist Ihr Abholschein." }
+  ]
+}

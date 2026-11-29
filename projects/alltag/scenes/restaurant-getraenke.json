@@ -1,0 +1,12 @@
+{
+  "id": "restaurant-getraenke",
+  "title": "Restaurant · 点饮料",
+  "context_zh": "坐下后服务员来问喝什么。你要一大杯 Spezi（可乐兑橙味汽水），朋友要一杯 Helles 啤酒；菜单你们还没看好。",
+  "focus_zh": "点饮料",
+  "lines": [
+    { "role": "other", "speaker": "Kellnerin", "de": "Was darf ich Ihnen zu trinken bringen?" },
+    { "role": "me", "de": "Ein großes Spezi und ein Helles, bitte." },
+    { "role": "other", "speaker": "Kellnerin", "de": "Gerne. Möchten Sie auch schon etwas zu essen bestellen?" },
+    { "role": "me", "hint_zh": "说还要再看看", "de": "Wir brauchen noch einen Moment." }
+  ]
+}
