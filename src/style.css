@@ -344,3 +344,4 @@ button.project-open:active { background: var(--system); }
 .setting-block { background: var(--surface); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; }
 .setting-block .setting-note { margin: 0; }
 .setting-block .sync-status { margin: 0; }
+.setting-actions { display: flex; gap: 10px; }

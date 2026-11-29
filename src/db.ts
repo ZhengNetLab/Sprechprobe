@@ -25,6 +25,8 @@ export interface Store {
   getReviews(): Promise<ReviewRecord[]>;
   /** Saves the card and appends the review in one transaction. */
   saveReview(card: CardRecord, review: ReviewRecord): Promise<void>;
+  /** Imported progress: puts the cards and appends the reviews in one transaction. */
+  putProgress(cards: CardRecord[], reviews: ReviewRecord[]): Promise<void>;
   getProjects(): Promise<ProjectData[]>;
   putProject(project: ProjectData): Promise<void>;
   deleteProject(id: string): Promise<void>;
@@ -85,6 +87,11 @@ function indexedDbStore(db: IDBDatabase): Store {
         tx.objectStore('cards').put(card);
         tx.objectStore('reviews').add(review);
       }),
+    putProgress: (cards, reviews) =>
+      write(db, ['cards', 'reviews'], (tx) => {
+        for (const c of cards) tx.objectStore('cards').put(c);
+        for (const r of reviews) tx.objectStore('reviews').add(r);
+      }),
     getProjects: () => all<ProjectData>('projects'),
     putProject: (project) => write(db, ['projects'], (tx) => tx.objectStore('projects').put(project)),
     deleteProject: (id) => write(db, ['projects'], (tx) => tx.objectStore('projects').delete(id)),
@@ -105,6 +112,10 @@ function memoryStore(): Store {
     saveReview: async (card, review) => {
       cards.set(card.sceneId, card);
       reviews.push(review);
+    },
+    putProgress: async (newCards, newReviews) => {
+      for (const c of newCards) cards.set(c.sceneId, c);
+      reviews.push(...newReviews);
     },
     getProjects: async () => [...projects.values()],
     putProject: async (p) => void projects.set(p.id, p),
