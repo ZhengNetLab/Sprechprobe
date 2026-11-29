@@ -1,6 +1,7 @@
 // The sync button (spec: manual sync only) and its status line, used on the
 // library and the settings page.
 import type { Store } from '../db.ts';
+import type { Settings } from '../settings.ts';
 import { describeSync, syncAll } from '../content.ts';
 import { h } from '../dom.ts';
 import { icon } from '../icons.ts';
@@ -15,8 +16,9 @@ let running = false;
 /**
  * `style` 'icon' is a round header button, 'wide' a full-width button.
  * `onChanged` runs after a sync that changed something on the phone.
+ * Audio for my lines is downloaded in the voice currently set in `settings`.
  */
-export function syncControl(store: Store, style: 'icon' | 'wide', onChanged: () => void): SyncControl {
+export function syncControl(store: Store, settings: Settings, style: 'icon' | 'wide', onChanged: () => void): SyncControl {
   const status = h('div', 'sync-status');
   status.hidden = true;
   const btn = h('button', style === 'icon' ? 'icon-button sync-button' : 'btn btn-primary btn-wide sync-button');
@@ -38,7 +40,7 @@ export function syncControl(store: Store, style: 'icon' | 'wide', onChanged: () 
     btn.disabled = true;
     btn.classList.add('spinning');
     try {
-      const result = await syncAll(store, (text) => show(text, 'info'));
+      const result = await syncAll(store, settings.myVoice, (text) => show(text, 'info'));
       show(describeSync(result), 'ok');
       if (result.updated.length || result.newProjects.length || result.repairedAudio) onChanged();
       if (result.appUpdated) {

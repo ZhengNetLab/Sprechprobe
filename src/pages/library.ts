@@ -53,7 +53,7 @@ function availableCard(entry: CatalogEntry, opts: LibraryOptions, rerender: () =
     add.disabled = true;
     add.textContent = '下载中…';
     try {
-      await addProject(opts.store, entry.id, (done, total) => {
+      await addProject(opts.store, entry.id, opts.settings.myVoice, (done, total) => {
         if (total) add.textContent = `${done}/${total}`;
       });
       opts.onContentChanged();
@@ -73,7 +73,7 @@ function availableCard(entry: CatalogEntry, opts: LibraryOptions, rerender: () =
       'project-open',
       h('div', 'project-title', entry.title),
       entry.description ? h('div', 'project-desc', entry.description) : '',
-      h('div', 'project-meta', `${entry.sceneCount} 个场景 · ${megabytes(entry.audioBytes)}`),
+      h('div', 'project-meta', `${entry.sceneCount} 个场景 · ${megabytes(entry.voiceBytes?.[opts.settings.myVoice] ?? entry.audioBytes)}`),
     ),
     h('div', 'project-side', add),
   );
@@ -87,7 +87,7 @@ export async function libraryPage(opts: LibraryOptions): Promise<HTMLElement> {
     void fill();
   };
 
-  const sync = syncControl(opts.store, 'icon', () => {
+  const sync = syncControl(opts.store, opts.settings, 'icon', () => {
     opts.onContentChanged();
     rerender();
   });

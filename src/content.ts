@@ -9,6 +9,7 @@ import type { Store } from './db.ts';
 import type { Catalog, CatalogEntry, ProjectData } from './project.ts';
 import { audioFilesOf } from './project.ts';
 import { audioUrl } from './audio.ts';
+import type { MyVoice } from './audio.ts';
 
 const CONTENT_CACHE = 'sprechprobe-content';
 const CATALOG_KEY = 'catalog';
@@ -73,10 +74,14 @@ async function downloadAudio(files: string[], onProgress?: Progress): Promise<vo
   await Promise.all(Array.from({ length: PARALLEL_DOWNLOADS }, worker));
 }
 
-/** Deletes cached audio that no added project uses. */
+/**
+ * Deletes cached audio that no added project uses. Both voices of my lines
+ * count as used: only the chosen voice is downloaded, but audio already on
+ * the phone in the other voice is kept.
+ */
 async function pruneAudio(store: Store): Promise<number> {
   if (!hasCacheStorage()) return 0;
-  const keep = new Set((await store.getProjects()).flatMap(audioFilesOf).map((f) => absolute(audioUrl(f))));
+  const keep = new Set((await store.getProjects()).flatMap((p) => audioFilesOf(p)).map((f) => absolute(audioUrl(f))));
   const cache = await caches.open(CONTENT_CACHE);
   let removed = 0;
   for (const req of await cache.keys()) {
@@ -94,10 +99,10 @@ export function addedProjects(store: Store): Promise<ProjectData[]> {
   return store.getProjects();
 }
 
-/** Downloads a project with all its audio and keeps it on the phone. */
-export async function addProject(store: Store, id: string, onProgress?: Progress): Promise<ProjectData> {
+/** Downloads a project with its audio (my lines in `voice` only) and keeps it on the phone. */
+export async function addProject(store: Store, id: string, voice: MyVoice, onProgress?: Progress): Promise<ProjectData> {
   const project = await fetchJson<ProjectData>(`projects/${id}.json`);
-  await downloadAudio(audioFilesOf(project), onProgress);
+  await downloadAudio(audioFilesOf(project, voice), onProgress);
   // Saved last: a project only appears once all its audio is there.
   await store.putProject(project);
   return project;
@@ -122,7 +127,7 @@ export interface SyncResult {
   updated: ProjectChange[];
   /** Projects on the server that weren't in the previous catalog. */
   newProjects: CatalogEntry[];
-  /** Audio files downloaded because they were missing (e.g. evicted). */
+  /** Audio files downloaded because they were missing (evicted, or the voice was switched). */
   repairedAudio: number;
   appUpdated: boolean;
 }
@@ -142,10 +147,10 @@ function diff(before: ProjectData, after: ProjectData): ProjectChange {
 
 /**
  * Fetches the catalog, updates every added project whose version changed,
- * fills in missing audio, deletes unused audio, and checks for a new version
+ * fills in missing audio (my lines only in `voice`, the voice set in settings), deletes unused audio, and checks for a new version
  * of the app itself. `onStatus` receives short progress texts.
  */
-export async function syncAll(store: Store, onStatus: (text: string) => void): Promise<SyncResult> {
+export async function syncAll(store: Store, voice: MyVoice, onStatus: (text: string) => void): Promise<SyncResult> {
   onStatus('正在检查更新…');
   const previous = await savedCatalog(store);
   const catalog = await fetchCatalog(store);
@@ -162,12 +167,12 @@ export async function syncAll(store: Store, onStatus: (text: string) => void): P
     if (!entry) continue; // gone from the server: keep the phone's copy
     if (entry.version !== local.version) {
       onStatus(`正在更新「${entry.title}」…`);
-      const fresh = await addProject(store, local.id, (d, t) => t && onStatus(`正在更新「${entry.title}」音频 ${d}/${t}`));
+      const fresh = await addProject(store, local.id, voice, (d, t) => t && onStatus(`正在更新「${entry.title}」音频 ${d}/${t}`));
       result.updated.push(diff(local, fresh));
     } else {
       // Same version: make sure no audio went missing on the phone.
       let fixed = 0;
-      await downloadAudio(audioFilesOf(local), (d, t) => {
+      await downloadAudio(audioFilesOf(local, voice), (d, t) => {
         fixed = t;
         if (t) onStatus(`正在补全「${local.title}」音频 ${d}/${t}`);
       });
@@ -216,7 +221,7 @@ export function describeSync(r: SyncResult): string {
     parts.push(`「${u.title}」已更新${bits.length ? `（${bits.join('，')} 个场景）` : ''}`);
   }
   if (r.newProjects.length) parts.push(`新项目：${r.newProjects.map((p) => p.title).join('、')}`);
-  if (r.repairedAudio) parts.push(`补全了 ${r.repairedAudio} 个音频`);
+  if (r.repairedAudio) parts.push(`下载了 ${r.repairedAudio} 个缺少的音频`);
   if (r.appUpdated) parts.push('应用已更新到新版本');
   return parts.length ? parts.join('；') : '已是最新';
 }
