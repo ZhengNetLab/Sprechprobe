@@ -1,0 +1,28 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- App icon source (style A). node scripts/make-icons.ts turns it into the
+       PNGs in public/icons/; it needs the ids "bg" and "art". -->
+  <defs>
+    <pattern id="mesh" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="5" fill="#3B6FD8"/>
+    </pattern>
+    <clipPath id="grille">
+      <rect x="180" y="56" width="152" height="176"/>
+    </clipPath>
+  </defs>
+  <rect id="bg" width="512" height="512" fill="#3B6FD8"/>
+  <g id="art">
+    <g transform="translate(-14 4)">
+      <ellipse cx="271" cy="440" rx="118" ry="26" fill="#fff"/>
+      <rect x="259" y="370" width="24" height="70" fill="#fff"/>
+      <g transform="rotate(-16 256 330)">
+        <path d="M170 240V300A86 86 0 0 0 342 300V240" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+        <rect x="186" y="62" width="140" height="300" rx="62" fill="#fff" stroke="#3B6FD8" stroke-width="10"/>
+        <rect x="191" y="67" width="130" height="290" rx="57" fill="url(#mesh)" clip-path="url(#grille)"/>
+        <line x1="186" y1="238" x2="326" y2="238" stroke="#3B6FD8" stroke-width="6"/>
+        <circle cx="256" cy="274" r="9" fill="#3B6FD8"/>
+        <circle cx="256" cy="310" r="16" fill="#3B6FD8" stroke="#3DDC84" stroke-width="7"/>
+        <circle cx="256" cy="344" r="8" fill="#3B6FD8"/>
+      </g>
+    </g>
+  </g>
+</svg>
