@@ -46,7 +46,7 @@ export function buildContent(root: string): BuiltContent {
     const version = createHash('sha256').update(JSON.stringify(body)).digest('hex').slice(0, 12);
     const data: ProjectData = { ...body, version };
 
-    let audioBytes = 0;
+    const size = new Map<string, number>();
     for (const file of audioFilesOf(data)) {
       const path = join(audioDir, file);
       if (!existsSync(path)) {
@@ -54,8 +54,9 @@ export function buildContent(root: string): BuiltContent {
         continue;
       }
       audio.add(file);
-      audioBytes += statSync(path).size;
+      size.set(file, statSync(path).size);
     }
+    const bytes = (files: string[]): number => files.reduce((n, f) => n + (size.get(f) ?? 0), 0);
 
     json.set(`projects/${p.id}.json`, JSON.stringify(data));
     catalog.projects.push({
@@ -64,7 +65,8 @@ export function buildContent(root: string): BuiltContent {
       description: data.description,
       version,
       sceneCount: p.scenes.length,
-      audioBytes,
+      audioBytes: bytes(audioFilesOf(data)),
+      voiceBytes: { male: bytes(audioFilesOf(data, 'male')), female: bytes(audioFilesOf(data, 'female')) },
     });
   }
 

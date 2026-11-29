@@ -31,7 +31,7 @@ function numberInput(settings: Settings, key: 'newPerDay' | 'reviewLimit', min: 
 }
 
 export function settingsPage(settings: Settings, store: Store, onBack: () => void, onContentChanged: () => void): HTMLElement {
-  const sync = syncControl(store, 'wide', onContentChanged);
+  const sync = syncControl(store, settings, 'wide', onContentChanged);
   const voice = h('select');
   for (const [value, text] of [['male', '男声'], ['female', '女声']] as const) {
     voice.add(new Option(text, value, false, settings.myVoice === value));
@@ -59,7 +59,7 @@ export function settingsPage(settings: Settings, store: Store, onBack: () => voi
     row('每日新场景', '每个项目每天最多引入几个新场景', numberInput(settings, 'newPerDay', 0, 50)),
     row('每日复习上限', '每个项目每天最多复习几个场景', numberInput(settings, 'reviewLimit', 0, 500)),
     h('h3', 'setting-group', '声音'),
-    row('我的声音', '标准答案用男声还是女声朗读', voice),
+    row('我的声音', '标准答案用男声还是女声朗读。只下载选中声音的音频，切换后点同步下载新声音', voice),
     row('对方语音自动播放', '对方的消息到达时自动播放一次', checkbox('autoPlayOther')),
     row('标准答案自动播放', '显示答案时自动播放一次标准音频', checkbox('autoPlayAnswer')),
     h('h3', 'setting-group', '同步'),
