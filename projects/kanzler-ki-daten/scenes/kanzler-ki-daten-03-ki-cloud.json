@@ -1,0 +1,14 @@
+{
+  "id": "kanzler-ki-daten-03-ki-cloud",
+  "title": "KI-Cloud · 算力用来做什么",
+  "context_zh": "你和朋友聊慕尼黑的工业 AI 云，以及德国为什么要有自己的算力。",
+  "focus_zh": "说清算力增幅和用途",
+  "lines": [
+    { "role": "other", "speaker": "Lesepartner", "de": "Was haben die Telekom und SAP in München eröffnet?" },
+    { "role": "me", "de": "Sie haben eine KI-Cloud für die Industrie eröffnet." },
+    { "role": "other", "speaker": "Lesepartner", "de": "Um wie viel kann dadurch die eigene KI-Rechenkapazität in Deutschland steigen?" },
+    { "role": "me", "de": "Laut der Rede kann sie um bis zu 50 Prozent steigen." },
+    { "role": "other", "speaker": "Lesepartner", "de": "Wozu will Deutschland eine eigene Recheninfrastruktur aufbauen?" },
+    { "role": "me", "de": "Damit die Industrie ihre Daten für KI-Anwendungen nutzen kann." }
+  ]
+}

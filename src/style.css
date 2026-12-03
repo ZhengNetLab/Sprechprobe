@@ -295,6 +295,16 @@ button { font: inherit; color: inherit; }
 .script-play { width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--line); background: var(--bg); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; grid-row: 1 / span 3; align-self: center; padding: 0; }
 .script-play svg { width: 14px; height: 14px; fill: currentColor; }
 
+/* Project radio */
+.radio-player { padding: 20px; border-radius: 16px; background: var(--surface); }
+.radio-project { margin: 0 0 20px; font-size: 20px; }
+.radio-scene { margin: 0; font-size: 18px; font-weight: 600; }
+.radio-position, .radio-status { margin: 6px 0 0; font-size: 14px; color: var(--muted); }
+.radio-position { font-variant-numeric: tabular-nums; }
+.radio-status:empty { margin: 0; }
+.radio-controls { display: flex; gap: 8px; margin-top: 20px; }
+.radio-controls .btn { padding: 0 6px; }
+
 /* Settings */
 .setting-group { margin: 18px 4px 6px; font-size: 13px; font-weight: 600; color: var(--muted); }
 .setting { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; background: var(--surface); border-bottom: 1px solid var(--line); font-size: 16px; }
@@ -327,6 +337,8 @@ button.project-open:active { background: var(--system); }
 .project-available .project-side { justify-content: center; }
 .project-due { font-size: 13px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: var(--accent); color: var(--accent-fg); white-space: nowrap; }
 .project-due-zero { background: var(--system); color: var(--muted); font-weight: 400; }
+.project-radio { min-height: 36px; border: 0; border-radius: 10px; padding: 0 10px; color: var(--answer-fg); background: var(--answer); font-size: 13px; font-weight: 600; cursor: pointer; }
+.project-radio:active { filter: brightness(0.95); }
 .btn-add { flex: none; min-height: 40px; padding: 0 18px; font-size: 15px; min-width: 76px; }
 .link-button { border: 0; background: none; color: var(--muted); font-size: 13px; padding: 4px 2px; cursor: pointer; }
 .link-button:active { color: var(--again); }

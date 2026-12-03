@@ -1,0 +1,14 @@
+{
+  "id": "kanzler-ki-daten-04-industriedaten",
+  "title": "Mittelstand · 用好企业数据",
+  "context_zh": "你和朋友聊总理希望德国中小企业怎么利用手里的数据。",
+  "focus_zh": "解释数据为何是竞争优势",
+  "lines": [
+    { "role": "other", "speaker": "Lesepartner", "de": "Was wünscht sich der Kanzler vom deutschen Mittelstand?" },
+    { "role": "me", "de": "Mittelständische Firmen sollen die Daten, die sie haben, besser nutzen." },
+    { "role": "other", "speaker": "Lesepartner", "de": "Was würde das Deutschland im internationalen Wettbewerb bringen?" },
+    { "role": "me", "de": "Das wäre ein großer Vorteil gegenüber anderen Ländern." },
+    { "role": "other", "speaker": "Lesepartner", "de": "Warum sieht er gerade in Deutschland so viel Potenzial?" },
+    { "role": "me", "de": "Weil es hier so viele unterschiedliche mittelständische Industriebetriebe gibt." }
+  ]
+}

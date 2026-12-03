@@ -3,6 +3,7 @@
 //   #/                  library (home): projects on the phone / to add
 //   #/p/<id>            practice one project (chat)
 //   #/p/<id>/scenes     that project's scene list
+//   #/p/<id>/radio      loop the project's scene audio
 //   #/settings          settings and sync
 //
 // The practice view stays mounted while its scene list or the settings are
@@ -17,6 +18,7 @@ import { createScheduler } from './scheduler.ts';
 import type { Scheduler } from './scheduler.ts';
 import type { ProjectData } from './project.ts';
 import { libraryPage } from './pages/library.ts';
+import { radioPage } from './pages/radio.ts';
 import { scenesPage } from './pages/scenes.ts';
 import { settingsPage } from './pages/settings.ts';
 import * as player from './player.ts';
@@ -32,6 +34,8 @@ app.replaceChildren(practiceRoot, pageRoot);
 
 /** The project being practised, if any. */
 let active: { project: ProjectData; scheduler: Scheduler; view: PracticeView } | null = null;
+let openRadio: HTMLElement | null = null;
+let renderCount = 0;
 
 function dropPractice(): void {
   active?.view.destroy();
@@ -39,12 +43,13 @@ function dropPractice(): void {
   practiceRoot.replaceChildren();
 }
 
-async function practiceFor(id: string): Promise<typeof active> {
+async function practiceFor(id: string, renderId: number): Promise<typeof active> {
   if (active?.project.id === id) return active;
   dropPractice();
   const project = (await store.getProjects()).find((p) => p.id === id);
   if (!project) return null;
   const scheduler = await createScheduler(project.scenes, settings, store);
+  if (renderId !== renderCount) return null;
   const view = mountPractice(practiceRoot, {
     project,
     scheduler,
@@ -85,30 +90,43 @@ function showPage(page: HTMLElement): void {
   window.scrollTo(0, 0);
 }
 
-let renderCount = 0;
 async function render(): Promise<void> {
   const mine = ++renderCount;
   const route = location.hash.replace(/^#/, '') || '/';
   player.stop();
-  const projectMatch = /^\/p\/([a-z0-9-]+)(\/scenes)?$/.exec(route);
+  openRadio?.remove();
+  openRadio = null;
+  const projectMatch = /^\/p\/([a-z0-9-]+)(?:\/(scenes|radio))?$/.exec(route);
 
   if (projectMatch) {
-    const current = await practiceFor(projectMatch[1]);
-    if (mine !== renderCount) return;
-    if (!current) {
-      // Not on this phone (removed, or an old link): back to the library.
-      history.replaceState(null, '', '#/');
-      return render();
-    }
-    if (projectMatch[2]) {
-      showPage(scenesPage(current.project, current.scheduler, settings, () => goBack(`#/p/${current.project.id}`)));
+    const [, id, view] = projectMatch;
+    if (view === 'radio') {
+      dropPractice();
+      const project = (await store.getProjects()).find((p) => p.id === id);
+      if (mine !== renderCount) return;
+      if (project) {
+        openRadio = radioPage(project, settings, () => goBack('#/'));
+        showPage(openRadio);
+        return;
+      }
     } else {
-      pageRoot.hidden = true;
-      pageRoot.replaceChildren();
-      practiceRoot.hidden = false;
-      current.view.refresh(); // settings may have changed limits or voices
+      const current = await practiceFor(id, mine);
+      if (mine !== renderCount) return;
+      if (current) {
+        if (view === 'scenes') {
+          showPage(scenesPage(current.project, current.scheduler, settings, () => goBack(`#/p/${id}`)));
+        } else {
+          pageRoot.hidden = true;
+          pageRoot.replaceChildren();
+          practiceRoot.hidden = false;
+          current.view.refresh(); // settings may have changed limits or voices
+        }
+        return;
+      }
     }
-    return;
+    // Not on this phone (removed, or an old link): back to the library.
+    history.replaceState(null, '', '#/');
+    return render();
   }
 
   if (route === '/settings') {
@@ -122,6 +140,7 @@ async function render(): Promise<void> {
     store,
     settings,
     onOpenProject: (id) => go(`#/p/${id}`),
+    onOpenRadio: (id) => go(`#/p/${id}/radio`),
     onOpenSettings: () => go('#/settings'),
     onContentChanged: contentChanged,
   });
