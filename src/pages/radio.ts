@@ -1,6 +1,7 @@
 // Listen to all the downloaded scenes in their project order.
 import { lineAudio } from '../audio.ts';
-import { button, h } from '../dom.ts';
+import { button, h, sceneHeading } from '../dom.ts';
+import { icon } from '../icons.ts';
 import * as player from '../player.ts';
 import type { ProjectData } from '../project.ts';
 import type { Settings } from '../settings.ts';
@@ -31,9 +32,21 @@ export function radioPage(project: ProjectData, settings: Settings, onBack: () =
   let sceneIndex = 0;
   let playback: Playback = 'idle';
   let run = 0;
-  const title = h('p', 'radio-scene');
-  const position = h('p', 'radio-position');
-  const current = h('div', 'radio-current', title, position);
+  const title = h('div', 'radio-scene');
+  const position = h('strong', 'radio-number');
+  const total = h('span', 'radio-total', ` / ${String(scenes.length).padStart(2, '0')}`);
+  const current = h(
+    'div',
+    'radio-current',
+    h('p', 'radio-project', project.title),
+    title,
+    h(
+      'div',
+      'radio-track',
+      h('p', 'radio-position', position, total),
+      h('span', 'radio-repeat', icon('repeat'), '循环播放'),
+    ),
+  );
   current.setAttribute('aria-live', 'polite');
   current.setAttribute('aria-atomic', 'true');
   const status = h('p', 'radio-status');
@@ -45,8 +58,8 @@ export function radioPage(project: ProjectData, settings: Settings, onBack: () =
 
   function showScene(index: number): void {
     sceneIndex = index;
-    title.textContent = scenes[index].title;
-    position.textContent = `${index + 1} / ${scenes.length} · 循环播放`;
+    title.replaceChildren(sceneHeading(scenes[index].title));
+    position.textContent = String(index + 1).padStart(2, '0');
   }
 
   function showPlayback(state: Playback): void {
@@ -97,7 +110,6 @@ export function radioPage(project: ProjectData, settings: Settings, onBack: () =
     '项目电台',
     onBack,
     h('section', 'radio-player',
-      h('h1', 'radio-project', project.title),
       current,
       h('div', 'radio-controls', previous, toggle, next),
       status,

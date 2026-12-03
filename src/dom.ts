@@ -17,3 +17,10 @@ export function button(label: string, className: string, onClick: () => void): H
   b.addEventListener('click', onClick);
   return b;
 }
+
+export function sceneHeading(title: string): HTMLElement {
+  const [name, ...topics] = title.split(' · ');
+  const heading = h('div', 'scene-heading', h('h1', 'display-title', name));
+  if (topics.length) heading.append(h('p', 'scene-topic', topics.join(' · ')));
+  return heading;
+}

@@ -7,7 +7,7 @@ import type { Settings } from '../settings.ts';
 import { createScheduler } from '../scheduler.ts';
 import { addProject, fetchCatalog, removeProject, savedCatalog } from '../content.ts';
 import { button, h } from '../dom.ts';
-import { iconButton } from '../icons.ts';
+import { icon, iconButton } from '../icons.ts';
 import { syncControl } from './sync.ts';
 
 export interface LibraryOptions {
@@ -25,20 +25,25 @@ function megabytes(bytes: number): string {
   return mb < 0.1 ? '不到 0.1 MB' : `约 ${mb.toFixed(1)} MB`;
 }
 
+function arrowButton(label: string, onClick: () => void): HTMLButtonElement {
+  const action = button(label, 'text-action', onClick);
+  const arrow = h('span', 'action-arrow', '→');
+  arrow.setAttribute('aria-hidden', 'true');
+  action.append(arrow);
+  return action;
+}
+
 async function addedCard(project: ProjectData, opts: LibraryOptions, rerender: () => void): Promise<HTMLElement> {
   const scheduler = await createScheduler(project.scenes, opts.settings, opts.store);
   const due = scheduler.remaining();
-  const open = h(
-    'button',
-    'project-open',
-    h('div', 'project-title', project.title),
-    project.description ? h('div', 'project-desc', project.description) : '',
-    h('div', 'project-meta', `${project.scenes.length} 个场景`),
-  );
-  open.type = 'button';
-  open.addEventListener('click', () => opts.onOpenProject(project.id));
-  const badge = h('div', due > 0 ? 'project-due' : 'project-due project-due-zero', due > 0 ? `今日 ${due}` : '已练完');
-  const radio = button('项目电台', 'project-radio', () => opts.onOpenRadio(project.id));
+  const open = () => opts.onOpenProject(project.id);
+  const title = button(project.title, 'project-open', open);
+  const start = arrowButton('开始练习', open);
+  start.setAttribute('aria-label', `开始练习 · ${project.title}`);
+  const badge = due > 0
+    ? h('p', 'project-due', h('strong', '', '今日待练'), h('span', '', `${due} 个场景`))
+    : h('p', 'project-due', '已练完');
+  const radio = arrowButton('项目电台', () => opts.onOpenRadio(project.id));
   radio.setAttribute('aria-label', `项目电台 · ${project.title}`);
   const remove = button('移除', 'link-button', async () => {
     const ok = confirm(`移除「${project.title}」？\n\n剧本和音频会从手机上删除；学习记录会保留，重新添加后可以接着练。`);
@@ -48,11 +53,20 @@ async function addedCard(project: ProjectData, opts: LibraryOptions, rerender: (
     opts.onContentChanged();
     rerender();
   });
-  return h('li', 'project-card', open, h('div', 'project-side', badge, project.scenes.length ? radio : '', remove));
+  remove.setAttribute('aria-label', `移除 · ${project.title}`);
+  return h(
+    'li',
+    'project-card project-added',
+    h('p', 'project-meta', `${project.scenes.length} 个场景`),
+    h('h3', 'project-title', title),
+    project.description ? h('p', 'project-desc', project.description) : '',
+    h('div', due > 0 ? 'project-today' : 'project-today project-today-done', badge, start),
+    h('div', 'project-actions', project.scenes.length ? radio : '', remove),
+  );
 }
 
 function availableCard(entry: CatalogEntry, opts: LibraryOptions, rerender: () => void): HTMLElement {
-  const add = button('添加', 'btn btn-primary btn-add', async () => {
+  const add = button('添加', 'btn btn-add', async () => {
     add.disabled = true;
     add.textContent = '下载中…';
     try {
@@ -73,12 +87,12 @@ function availableCard(entry: CatalogEntry, opts: LibraryOptions, rerender: () =
     'project-card project-available',
     h(
       'div',
-      'project-open',
-      h('div', 'project-title', entry.title),
-      entry.description ? h('div', 'project-desc', entry.description) : '',
-      h('div', 'project-meta', `${entry.sceneCount} 个场景 · ${megabytes(entry.voiceBytes?.[opts.settings.myVoice] ?? entry.audioBytes)}`),
+      'project-info',
+      h('h3', 'project-title', entry.title),
+      entry.description ? h('p', 'project-desc', entry.description) : '',
+      h('p', 'project-meta', `${entry.sceneCount} 个场景 · ${megabytes(entry.voiceBytes?.[opts.settings.myVoice] ?? entry.audioBytes)}`),
     ),
-    h('div', 'project-side', add),
+    add,
   );
 }
 
@@ -97,7 +111,7 @@ export async function libraryPage(opts: LibraryOptions): Promise<HTMLElement> {
   const header = h(
     'header',
     'top page-top library-top',
-    h('div', 'page-title library-title', 'Sprechprobe'),
+    h('div', 'library-title', h('span', 'brand-mark', icon('waveform')), 'Sprechprobe'),
     sync.button,
     iconButton('settings', '设置', opts.onOpenSettings),
   );
@@ -122,15 +136,15 @@ export async function libraryPage(opts: LibraryOptions): Promise<HTMLElement> {
     const addedIds = new Set(added.map((p) => p.id));
     const available = catalog?.projects.filter((p) => !addedIds.has(p.id)) ?? [];
 
-    const sections: (Node | string)[] = [sync.status];
-    sections.push(h('h3', 'section-title', '我的项目'));
+    const sections: (Node | string)[] = [h('h1', 'display-title', '项目库'), sync.status];
+    sections.push(h('h2', 'section-title', '我的项目'));
     if (added.length) {
       sections.push(h('ul', 'project-list', ...(await Promise.all(added.map((p) => addedCard(p, opts, rerender))))));
     } else {
       sections.push(h('p', 'section-empty', '还没有添加项目。从下面选一个添加到手机上。'));
     }
     if (available.length || catalogProblem) {
-      sections.push(h('h3', 'section-title', '可添加'));
+      sections.push(h('h2', 'section-title', '可添加'));
       if (catalogProblem) sections.push(h('p', 'section-empty', catalogProblem));
       sections.push(h('ul', 'project-list', ...available.map((e) => availableCard(e, opts, rerender))));
     }

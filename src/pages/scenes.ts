@@ -40,11 +40,13 @@ function scriptView(project: ProjectData, scene: Scene, settings: Settings): HTM
   scene.lines.forEach((line, i) => {
     const who = line.role === 'me' ? '我' : (line.speaker ?? '对方');
     const audio = lineAudio(project, scene.id, i, settings.myVoice);
+    const text = h('span', 'script-de', line.de);
+    text.lang = 'de';
     const item = h(
       'li',
       `script-line script-${line.role}`,
       h('span', 'script-who', who),
-      h('span', 'script-de', line.de),
+      text,
     );
     if (line.role === 'me' && line.hint_zh) item.append(h('span', 'script-hint', line.hint_zh));
     if (audio) {
@@ -74,7 +76,7 @@ export function scenesPage(project: ProjectData, scheduler: Scheduler, settings:
     h('div', 'summary-item', h('b', '', String(count('new'))), '新'),
     h('div', 'summary-item', h('b', '', String(count('learning'))), '学习中'),
     h('div', 'summary-item', h('b', '', String(count('review'))), '复习中'),
-    h('div', 'summary-item', h('b', '', String(scheduler.remaining(now))), '今日待练'),
+    h('div', 'summary-item summary-today', h('b', '', String(scheduler.remaining(now))), '今日待练'),
   );
 
   const list = h('ul', 'scene-list');
@@ -85,6 +87,7 @@ export function scenesPage(project: ProjectData, scheduler: Scheduler, settings:
       'scene-head',
       h('div', 'scene-main', h('div', 'scene-title', scene.title), h('div', 'scene-context', scene.focus_zh)),
       h('div', 'scene-side', statusChip(statuses[i], now), h('span', 'scene-count', `我说 ${mine} 句`)),
+      h('span', 'scene-chevron', icon('down')),
     );
     head.type = 'button';
     const item = h('li', 'scene-item', head);
@@ -104,5 +107,5 @@ export function scenesPage(project: ProjectData, scheduler: Scheduler, settings:
     list.append(item);
   });
 
-  return pageShell(project.title, onBack, summary, scenes.length ? list : h('p', 'empty', '还没有场景'));
+  return pageShell(project.title, onBack, h('h1', 'display-title', '场景列表'), summary, scenes.length ? list : h('p', 'empty', '还没有场景'));
 }

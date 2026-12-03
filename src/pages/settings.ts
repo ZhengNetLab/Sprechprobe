@@ -14,6 +14,10 @@ function row(label: string, note: string, control: HTMLElement): HTMLElement {
   return h('label', 'setting', text, control);
 }
 
+function group(title: string, ...content: HTMLElement[]): HTMLElement {
+  return h('section', 'setting-group', h('h2', 'section-title', title), ...content);
+}
+
 function numberInput(settings: Settings, key: 'newPerDay' | 'reviewLimit', min: number, max: number): HTMLInputElement {
   const input = h('input', 'setting-number');
   input.type = 'number';
@@ -53,19 +57,22 @@ export function settingsPage(settings: Settings, store: Store, onBack: () => voi
   };
 
   return pageShell(
-    '设置',
+    'Sprechprobe',
     onBack,
-    h('h3', 'setting-group', '练习'),
-    row('每日新场景', '每个项目每天最多引入几个新场景', numberInput(settings, 'newPerDay', 0, 50)),
-    row('每日复习上限', '每个项目每天最多复习几个场景', numberInput(settings, 'reviewLimit', 0, 500)),
-    h('h3', 'setting-group', '声音'),
-    row('我的声音', '标准答案用男声还是女声朗读。只下载选中声音的音频，切换后点同步下载新声音', voice),
-    row('对方语音自动播放', '对方的消息到达时自动播放一次', checkbox('autoPlayOther')),
-    row('标准答案自动播放', '显示答案时自动播放一次标准音频', checkbox('autoPlayAnswer')),
-    h('h3', 'setting-group', '同步'),
-    h('div', 'setting-block', h('p', 'setting-note', '下载已添加项目的新场景和音频，并检查应用新版本。只在点按钮时联网。'), sync.button, sync.status),
-    h('h3', 'setting-group', '进度'),
-    backupBlock(store, onContentChanged),
+    h('h1', 'display-title', '设置'),
+    group(
+      '练习',
+      row('每日新场景', '每个项目每天最多引入几个新场景', numberInput(settings, 'newPerDay', 0, 50)),
+      row('每日复习上限', '每个项目每天最多复习几个场景', numberInput(settings, 'reviewLimit', 0, 500)),
+    ),
+    group(
+      '声音',
+      row('参考回答音色', '切换后点同步，下载对应音色的音频。', voice),
+      row('对方语音自动播放', '对方的消息到达时自动播放一次', checkbox('autoPlayOther')),
+      row('参考回答自动播放', '显示参考回答时自动播放一次', checkbox('autoPlayAnswer')),
+    ),
+    group('同步', h('div', 'setting-block', h('p', 'setting-note', '下载已添加项目的新场景和音频，并检查应用新版本。'), sync.button, sync.status)),
+    group('进度', backupBlock(store, onContentChanged)),
     h('p', 'setting-footer', '设置和学习进度只保存在这台设备上，换设备时用上面的导出和导入。'),
   );
 }
