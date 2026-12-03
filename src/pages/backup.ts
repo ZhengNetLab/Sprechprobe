@@ -31,6 +31,7 @@ async function saveFile(file: File): Promise<'shared' | 'downloaded' | 'cancelle
 export function backupBlock(store: Store, onChanged: () => void): HTMLElement {
   const status = h('div', 'sync-status');
   status.hidden = true;
+  status.setAttribute('role', 'status');
   const show = (text: string, kind: 'info' | 'ok' | 'error'): void => {
     status.hidden = false;
     status.dataset.kind = kind;

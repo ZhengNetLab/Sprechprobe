@@ -9,7 +9,7 @@
 //
 // Hold to talk: press and hold records, release sends, slide up cancels (§4.4).
 // Which scene comes next is decided by the FSRS scheduler (scheduler.ts).
-import type { Line, Scene } from './scene.ts';
+import type { Line, OtherLine, Scene } from './scene.ts';
 import type { ProjectData } from './project.ts';
 import { lineAudio } from './audio.ts';
 import * as player from './player.ts';
@@ -17,8 +17,8 @@ import * as recorder from './recorder.ts';
 import { onPress } from './press.ts';
 import type { Settings } from './settings.ts';
 import type { SceneRating, Scheduler } from './scheduler.ts';
-import { button, h } from './dom.ts';
-import { iconButton } from './icons.ts';
+import { button, h, sceneHeading } from './dom.ts';
+import { icon, iconButton } from './icons.ts';
 
 type Phase = 'other-speaking' | 'my-turn' | 'recorded' | 'answer-shown' | 'rating';
 
@@ -57,14 +57,12 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
   let micProblem: string | null = null;
 
   // --- Layout --------------------------------------------------------------
-  const speakerEl = h('div', 'top-speaker');
-  const titleEl = h('div', 'top-title');
   const remainingEl = h('div', 'top-remaining');
   const top = h(
     'header',
     'top top-practice',
     iconButton('back', '项目库', opts.onBack),
-    h('div', 'top-names', speakerEl, titleEl),
+    h('div', 'top-project', project.title),
     remainingEl,
     iconButton('list', '场景列表', opts.onOpenScenes),
     iconButton('settings', '设置', opts.onOpenSettings),
@@ -81,11 +79,14 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
 
   // --- Messages ------------------------------------------------------------
   function scrollToEnd(): void {
-    requestAnimationFrame(() => chat.scrollTo({ top: chat.scrollHeight, behavior: 'smooth' }));
+    requestAnimationFrame(() => chat.scrollTo({
+      top: chat.scrollHeight,
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+    }));
   }
 
-  function addSystem(text: string, kind: 'context' | 'hint'): void {
-    chat.append(h('div', `system system-${kind}`, text));
+  function addHint(text: string): void {
+    chat.append(h('div', 'system-hint', text));
     scrollToEnd();
   }
 
@@ -106,17 +107,23 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     let run = 0; // so a stopped earlier run can't clear the mark of a newer one
     el.tabIndex = 0;
     el.setAttribute('role', 'button');
+    el.setAttribute('aria-pressed', 'false');
+    const control = el.querySelector('.voice-control');
     const play = async (urls: (string | undefined)[]): Promise<player.PlayResult> => {
       const valid = urls.filter((u): u is string => Boolean(u));
       if (valid.length === 0) return 'failed';
       const myRun = ++run;
       const result = player.play(valid);
       el.classList.add('playing');
+      el.setAttribute('aria-pressed', 'true');
+      control?.replaceChildren(icon('pause'));
       playing = true;
       void result.then(() => {
         if (myRun !== run) return;
         playing = false;
         el.classList.remove('playing');
+        el.setAttribute('aria-pressed', 'false');
+        control?.replaceChildren(icon('play'));
       });
       return result;
     };
@@ -133,19 +140,30 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     return duration === undefined ? '–' : `${Math.max(1, Math.round(duration))}″`;
   }
 
-  function voiceBody(duration: number | undefined): HTMLElement {
-    const width = 64 + Math.min(duration ?? 2, 12) * 12;
-    const body = h('div', 'voice-body', h('span', 'voice-wave', h('i'), h('i'), h('i')), h('span', 'voice-len', lengthLabel(duration)));
-    body.style.minWidth = `${width}px`;
+  function voiceBody(duration: number | undefined, width?: number): HTMLElement {
+    const wave = h('span', 'voice-wave', h('i'), h('i'), h('i'), h('i'), h('i'));
+    wave.setAttribute('aria-hidden', 'true');
+    const body = h(
+      'div',
+      'voice-body',
+      h('span', 'voice-control', icon('play')),
+      wave,
+      h('span', 'voice-len', lengthLabel(duration)),
+    );
+    if (width !== undefined) body.style.width = `${width}px`;
     return body;
   }
 
-  function addOther(i: number, line: Line): () => Promise<player.PlayResult> {
+  function addOther(i: number, line: OtherLine): () => Promise<player.PlayResult> {
     const audio = lineAudio(project, scene.id, i, settings.myVoice);
-    const body = voiceBody(audio?.duration);
+    const duration = audio?.duration;
+    const body = voiceBody(duration, 92 + Math.min(duration ?? 2, 12) * 8);
     const transcript = h('div', 'transcript', line.de);
+    transcript.lang = 'de';
     transcript.hidden = true;
     const bubble = h('div', 'bubble bubble-other', body);
+    const speaker = line.speaker ?? '对方';
+    bubble.setAttribute('aria-label', `播放 ${speaker} 的语音`);
     const { play, toggle } = playable(bubble);
     onPress(bubble, {
       tap: () => void toggle([urlOf(i)]),
@@ -155,7 +173,7 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
         if (!transcript.hidden) scrollToEnd();
       },
     });
-    chat.append(h('div', 'msg msg-other', bubble, transcript));
+    chat.append(h('div', 'msg msg-other', h('div', 'message-speaker', speaker), bubble, transcript));
     scrollToEnd();
     return () => play([urlOf(i)]);
   }
@@ -163,12 +181,14 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
   /** Adds the standard-answer bubble; returns a function that plays it. */
   function addAnswer(i: number, line: Line): () => Promise<player.PlayResult> {
     const audio = lineAudio(project, scene.id, i, settings.myVoice);
+    const text = h('div', 'answer-text', line.de);
+    text.lang = 'de';
     const bubble = h(
       'div',
       'bubble bubble-answer',
-      h('span', 'answer-tag', '标准'),
-      h('div', 'answer-text', line.de),
-      h('div', 'answer-foot', h('span', 'voice-wave', h('i'), h('i'), h('i')), h('span', 'voice-len', lengthLabel(audio?.duration))),
+      h('span', 'answer-tag', '参考回答'),
+      text,
+      h('div', 'answer-foot', voiceBody(audio?.duration)),
     );
     const { play, toggle } = playable(bubble);
     onPress(bubble, {
@@ -186,7 +206,12 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     const old = recordings.get(i);
     if (old) URL.revokeObjectURL(old);
     recordings.set(i, rec.url);
-    const bubble = h('div', 'bubble bubble-mine', voiceBody(rec.duration));
+    const bubble = h(
+      'div',
+      'bubble bubble-mine',
+      h('span', 'recording-label', '我的录音'),
+      voiceBody(rec.duration),
+    );
     const { toggle } = playable(bubble);
     onPress(bubble, { tap: () => void toggle([recordings.get(i)]), longPress: () => undefined });
     const row = h('div', 'msg msg-me', bubble);
@@ -206,8 +231,8 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     recPanel.dataset.state = state;
     recHint.textContent = {
       starting: '正在打开麦克风…',
-      recording: '松开 发送 · 上滑 取消',
-      cancel: '松开 取消',
+      recording: '录音中 · 松开结束 · 上滑取消',
+      cancel: '松开取消',
       short: '说话时间太短',
     }[state];
   }
@@ -223,12 +248,12 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
       denied: '没有麦克风权限。可以在浏览器设置里允许，或直接看答案',
       failed: '麦克风打不开，可以直接看答案',
     }[kind];
-    addSystem(micProblem, 'hint');
+    addHint(micProblem);
     setPhase(phase);
   }
 
   function talkButton(label: string): HTMLButtonElement {
-    const btn = h('button', 'btn btn-talk', label);
+    const btn = h('button', 'btn btn-talk', icon('mic'), label);
     btn.type = 'button';
     if (micProblem) {
       btn.disabled = true;
@@ -329,13 +354,13 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     let content: HTMLElement[];
     switch (phase) {
       case 'other-speaking':
-        content = [h('div', 'bar-note', '对方正在说话… 点气泡可停止')];
+        content = [h('div', 'bar-note', icon('waveform'), '对方正在说话 · 点气泡可停止')];
         break;
       case 'my-turn':
-        content = [talkButton('按住 说话'), button('直接看答案', 'btn btn-small', showAnswer)];
+        content = [talkButton('按住说话'), button('直接看答案', 'btn btn-small', showAnswer)];
         break;
       case 'recorded':
-        content = [talkButton('按住 重录'), button('显示答案', 'btn btn-primary', showAnswer)];
+        content = [talkButton('按住重录'), button('显示答案', 'btn btn-primary', showAnswer)];
         break;
       case 'answer-shown':
         content = [button('继续', 'btn btn-primary btn-wide', advance)];
@@ -368,7 +393,7 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
       if (settings.autoPlayOther) void play().then(proceed);
       else proceed();
     } else {
-      if (line.hint_zh) addSystem(line.hint_zh, 'hint');
+      if (line.hint_zh) addHint(line.hint_zh);
       setPhase('my-turn');
     }
   }
@@ -415,12 +440,15 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     if (!next) return showDone();
     scene = next;
     lineIdx = 0;
-    speakerEl.textContent = scene.lines.find((l) => l.role === 'other')?.speaker ?? '';
-    titleEl.textContent = scene.title;
     updateRemaining();
-    chat.replaceChildren();
-    if (!scheduler.persistent) addSystem('这个浏览器不允许本地存储，进度在关闭后会丢失', 'hint');
-    addSystem(scene.context_zh, 'context');
+    chat.replaceChildren(h(
+      'div',
+      'practice-scene',
+      h('p', 'practice-meta', '练习'),
+      sceneHeading(scene.title),
+      h('p', 'practice-context', scene.context_zh),
+    ));
+    if (!scheduler.persistent) addHint('这个浏览器不允许本地存储，进度在关闭后会丢失');
     advance();
   }
 
@@ -428,8 +456,6 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     sceneToken++;
     player.stop();
     clearRecordings();
-    speakerEl.textContent = '';
-    titleEl.textContent = '';
     remainingEl.textContent = '剩 0';
     if (scheduler.sceneCount === 0) {
       chat.replaceChildren(h('div', 'done', h('div', 'done-title', '还没有场景'), h('div', 'done-sub', '这个项目里还没有场景，同步后再看看')));

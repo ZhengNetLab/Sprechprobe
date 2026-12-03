@@ -1,4 +1,4 @@
-// Renders the app icon (scripts/icon.svg, a microphone) into the PNGs in
+// Renders the app icon (scripts/icon.svg) into the PNGs in
 // public/icons/. Each size gets its own variant of the SVG: rounded corners
 // or full-bleed, and the artwork shrunk where the platform needs a margin.
 //   node scripts/make-icons.ts

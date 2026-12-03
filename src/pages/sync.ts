@@ -21,6 +21,7 @@ let running = false;
 export function syncControl(store: Store, settings: Settings, style: 'icon' | 'wide', onChanged: () => void): SyncControl {
   const status = h('div', 'sync-status');
   status.hidden = true;
+  status.setAttribute('role', 'status');
   const btn = h('button', style === 'icon' ? 'icon-button sync-button' : 'btn btn-primary btn-wide sync-button');
   btn.type = 'button';
   btn.setAttribute('aria-label', '同步');
