@@ -150,7 +150,6 @@ h1, h2, h3, p { margin: 0; }
 .text-action, .link-button {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
   min-height: 44px;
   padding: 0;
   border: 0;
@@ -158,13 +157,18 @@ h1, h2, h3, p { margin: 0; }
   color: var(--ink);
   font-size: 14px;
   line-height: 1.25;
-  text-decoration: underline;
-  text-underline-offset: 3px;
   cursor: pointer;
 }
 
-.link-button { padding-inline: 5px; color: var(--muted); }
+.link-button { padding-inline: 5px; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 .link-button:disabled { opacity: .46; cursor: default; }
+.action-label {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  border-bottom: 1px solid currentColor;
+  white-space: nowrap;
+}
 .action-arrow { font-size: 17px; }
 
 /* Projects */
