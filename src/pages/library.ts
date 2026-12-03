@@ -26,10 +26,10 @@ function megabytes(bytes: number): string {
 }
 
 function arrowButton(label: string, onClick: () => void): HTMLButtonElement {
-  const action = button(label, 'text-action', onClick);
+  const action = button('', 'text-action', onClick);
   const arrow = h('span', 'action-arrow', '→');
   arrow.setAttribute('aria-hidden', 'true');
-  action.append(arrow);
+  action.append(h('span', 'action-label', label, arrow));
   return action;
 }
 
