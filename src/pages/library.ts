@@ -14,6 +14,7 @@ export interface LibraryOptions {
   store: Store;
   settings: Settings;
   onOpenProject: (id: string) => void;
+  onOpenRadio: (id: string) => void;
   onOpenSettings: () => void;
   /** Projects were added, removed or updated: drop anything built from old data. */
   onContentChanged: () => void;
@@ -37,6 +38,8 @@ async function addedCard(project: ProjectData, opts: LibraryOptions, rerender: (
   open.type = 'button';
   open.addEventListener('click', () => opts.onOpenProject(project.id));
   const badge = h('div', due > 0 ? 'project-due' : 'project-due project-due-zero', due > 0 ? `今日 ${due}` : '已练完');
+  const radio = button('项目电台', 'project-radio', () => opts.onOpenRadio(project.id));
+  radio.setAttribute('aria-label', `项目电台 · ${project.title}`);
   const remove = button('移除', 'link-button', async () => {
     const ok = confirm(`移除「${project.title}」？\n\n剧本和音频会从手机上删除；学习记录会保留，重新添加后可以接着练。`);
     if (!ok) return;
@@ -45,7 +48,7 @@ async function addedCard(project: ProjectData, opts: LibraryOptions, rerender: (
     opts.onContentChanged();
     rerender();
   });
-  return h('li', 'project-card', open, h('div', 'project-side', badge, remove));
+  return h('li', 'project-card', open, h('div', 'project-side', badge, project.scenes.length ? radio : '', remove));
 }
 
 function availableCard(entry: CatalogEntry, opts: LibraryOptions, rerender: () => void): HTMLElement {
