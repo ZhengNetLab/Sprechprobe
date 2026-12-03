@@ -8,20 +8,24 @@ import { pageShell } from './page.ts';
 
 type Playback = 'idle' | 'playing' | 'paused' | 'failed';
 
+const cueUrl = `${import.meta.env.BASE_URL}radio/scene-cue.mp3`;
+const gapUrl = `${import.meta.env.BASE_URL}radio/scene-gap.mp3`;
+
 export function radioPage(project: ProjectData, settings: Settings, onBack: () => void): HTMLElement {
   const { scenes } = project;
-  const urls: string[] = [];
+  const tracks: { url: string; sceneIndex: number }[] = [];
   const sceneStarts: number[] = [];
-  const sceneForTrack: number[] = [];
   for (const [sceneIndex, scene] of scenes.entries()) {
-    sceneStarts.push(urls.length);
+    sceneStarts.push(tracks.length);
+    tracks.push({ url: cueUrl, sceneIndex });
     for (const lineIndex of scene.lines.keys()) {
       const clip = lineAudio(project, scene.id, lineIndex, settings.myVoice);
       if (!clip) return pageShell('项目电台', onBack, h('p', 'empty', '项目音频不完整，请同步项目。'));
-      urls.push(clip.url);
-      sceneForTrack.push(sceneIndex);
+      tracks.push({ url: clip.url, sceneIndex });
     }
+    tracks.push({ url: gapUrl, sceneIndex });
   }
+  const urls = tracks.map((track) => track.url);
   if (!urls.length) return pageShell('项目电台', onBack, h('p', 'empty', '还没有场景'));
 
   let sceneIndex = 0;
@@ -58,7 +62,7 @@ export function radioPage(project: ProjectData, settings: Settings, onBack: () =
       startAt: sceneStarts[sceneIndex],
       loop: true,
       onTrack(index) {
-        const nextScene = sceneForTrack[index];
+        const nextScene = tracks[index].sceneIndex;
         if (nextScene !== sceneIndex) showScene(nextScene);
       },
     }).then((result) => {
