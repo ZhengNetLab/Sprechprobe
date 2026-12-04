@@ -10,6 +10,8 @@ import type { Catalog, CatalogEntry, ProjectData } from './project.ts';
 import { audioFilesOf } from './project.ts';
 import { audioUrl } from './audio.ts';
 import type { MyVoice } from './audio.ts';
+import { LocalizedError, msg, t, uiLanguage } from './i18n.ts';
+import type { LocalizedText } from './i18n.ts';
 
 const CONTENT_CACHE = 'sprechprobe-content';
 const CATALOG_KEY = 'catalog';
@@ -34,7 +36,7 @@ navigator.serviceWorker?.addEventListener('controllerchange', () => {
 
 async function fetchJson<T>(path: string): Promise<T> {
   const res = await fetch(contentUrl(path), { cache: 'no-store' });
-  if (!res.ok) throw new Error(`下载失败（${res.status}）：${path}`);
+  if (!res.ok) throw new LocalizedError('downloadHttpError', { status: res.status, path });
   return (await res.json()) as T;
 }
 
@@ -66,7 +68,7 @@ async function downloadAudio(files: string[], onProgress?: Progress): Promise<vo
     for (let f = queue.shift(); f; f = queue.shift()) {
       const url = absolute(audioUrl(f));
       const res = await fetch(url, { cache: 'no-store' });
-      if (!res.ok) throw new Error(`音频下载失败（${res.status}）：${f}`);
+      if (!res.ok) throw new LocalizedError('audioHttpError', { status: res.status, path: f });
       await cache.put(url, res);
       onProgress?.(++done, missing.length);
     }
@@ -150,8 +152,8 @@ function diff(before: ProjectData, after: ProjectData): ProjectChange {
  * fills in missing audio (my lines only in `voice`, the voice set in settings), deletes unused audio, and checks for a new version
  * of the app itself. `onStatus` receives short progress texts.
  */
-export async function syncAll(store: Store, voice: MyVoice, onStatus: (text: string) => void): Promise<SyncResult> {
-  onStatus('正在检查更新…');
+export async function syncAll(store: Store, voice: MyVoice, onStatus: (text: LocalizedText) => void): Promise<SyncResult> {
+  onStatus(msg('syncChecking'));
   const previous = await savedCatalog(store);
   const catalog = await fetchCatalog(store);
   const known = new Set(previous?.projects.map((p) => p.id) ?? []);
@@ -166,22 +168,24 @@ export async function syncAll(store: Store, voice: MyVoice, onStatus: (text: str
     const entry = catalog.projects.find((p) => p.id === local.id);
     if (!entry) continue; // gone from the server: keep the phone's copy
     if (entry.version !== local.version) {
-      onStatus(`正在更新「${entry.title}」…`);
-      const fresh = await addProject(store, local.id, voice, (d, t) => t && onStatus(`正在更新「${entry.title}」音频 ${d}/${t}`));
+      onStatus(msg('syncProject', { title: entry.title }));
+      const fresh = await addProject(store, local.id, voice, (done, total) => {
+        if (total) onStatus(msg('syncProjectAudio', { title: entry.title, done, total }));
+      });
       result.updated.push(diff(local, fresh));
     } else {
       // Same version: make sure no audio went missing on the phone.
       let fixed = 0;
-      await downloadAudio(audioFilesOf(local, voice), (d, t) => {
-        fixed = t;
-        if (t) onStatus(`正在补全「${local.title}」音频 ${d}/${t}`);
+      await downloadAudio(audioFilesOf(local, voice), (done, total) => {
+        fixed = total;
+        if (total) onStatus(msg('syncRepairAudio', { title: local.title, done, total }));
       });
       result.repairedAudio += fixed;
     }
   }
   await pruneAudio(store);
 
-  onStatus('正在检查应用新版本…');
+  onStatus(msg('syncCheckingApp'));
   result.appUpdated = await updateApp();
   return result;
 }
@@ -217,11 +221,19 @@ async function updateApp(): Promise<boolean> {
 export function describeSync(r: SyncResult): string {
   const parts: string[] = [];
   for (const u of r.updated) {
-    const bits = [u.added && `新增 ${u.added}`, u.changed && `修改 ${u.changed}`, u.removed && `删除 ${u.removed}`].filter(Boolean);
-    parts.push(`「${u.title}」已更新${bits.length ? `（${bits.join('，')} 个场景）` : ''}`);
+    const project = t('syncUpdated', { title: u.title });
+    const changes = [
+      u.added && t('syncAdded', { count: u.added }),
+      u.changed && t('syncChanged', { count: u.changed }),
+      u.removed && t('syncRemoved', { count: u.removed }),
+    ].filter(Boolean);
+    parts.push(changes.length ? t('syncScenesChanged', { project, changes: changes.join(', ') }) : project);
   }
-  if (r.newProjects.length) parts.push(`新项目：${r.newProjects.map((p) => p.title).join('、')}`);
-  if (r.repairedAudio) parts.push(`下载了 ${r.repairedAudio} 个缺少的音频`);
-  if (r.appUpdated) parts.push('应用已更新到新版本');
-  return parts.length ? parts.join('；') : '已是最新';
+  if (r.newProjects.length) {
+    const titles = new Intl.ListFormat(uiLanguage()).format(r.newProjects.map((p) => p.title));
+    parts.push(t('syncNewProjects', { titles }));
+  }
+  if (r.repairedAudio) parts.push(t('syncRepaired', { count: r.repairedAudio }));
+  if (r.appUpdated) parts.push(t('syncAppUpdated'));
+  return parts.length ? parts.join(' · ') : t('syncUpToDate');
 }

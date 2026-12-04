@@ -23,9 +23,11 @@ import { scenesPage } from './pages/scenes.ts';
 import { settingsPage } from './pages/settings.ts';
 import * as player from './player.ts';
 import { h } from './dom.ts';
+import { setLanguage } from './i18n.ts';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
 const settings = loadSettings();
+setLanguage(settings.language);
 const store = await openStore();
 
 const practiceRoot = h('div', 'route route-practice');

@@ -10,35 +10,36 @@ import * as player from '../player.ts';
 import { h } from '../dom.ts';
 import { icon } from '../icons.ts';
 import { pageShell } from './page.ts';
+import { msg, setLabel, t, uiLanguage } from '../i18n.ts';
 
 function time(d: Date): string {
-  return d.toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' });
+  return d.toLocaleTimeString(uiLanguage(), { hour: '2-digit', minute: '2-digit' });
 }
 
-/** "今天" / "明天" / "3 天后" / "12月5日", counted in practice days. */
+/** A relative due date in practice days, or the calendar date for a longer wait. */
 function dayLabel(due: Date, now: Date): string {
   const days = Math.round((dayStart(due).getTime() - dayStart(now).getTime()) / 86_400_000);
-  if (days <= 0) return '今天';
-  if (days === 1) return '明天';
-  if (days < 30) return `${days} 天后`;
-  return due.toLocaleDateString('zh-CN', { month: 'long', day: 'numeric' });
+  if (days <= 0) return t('today');
+  if (days === 1) return t('tomorrow');
+  if (days < 30) return t('inDays', { days });
+  return due.toLocaleDateString(uiLanguage(), { month: 'long', day: 'numeric' });
 }
 
 function statusChip(status: SceneStatus, now: Date): HTMLElement {
   switch (status.kind) {
     case 'new':
-      return h('span', 'chip chip-new', '新');
+      return h('span', 'chip chip-new', msg('sceneNew'));
     case 'learning':
-      return h('span', 'chip chip-learning', `学习中 · ${status.due <= now ? '现在' : time(status.due)}`);
+      return h('span', 'chip chip-learning', () => `${t('sceneLearning')} · ${status.due <= now ? t('now') : time(status.due)}`);
     case 'review':
-      return h('span', 'chip chip-review', `复习 · ${dayLabel(status.due, now)}`);
+      return h('span', 'chip chip-review', () => `${t('sceneReviewing')} · ${dayLabel(status.due, now)}`);
   }
 }
 
 function scriptView(project: ProjectData, scene: Scene, settings: Settings): HTMLElement {
   const list = h('ol', 'script');
   scene.lines.forEach((line, i) => {
-    const who = line.role === 'me' ? '我' : (line.speaker ?? '对方');
+    const who = line.role === 'me' ? msg('me') : (line.speaker ?? msg('other'));
     const audio = lineAudio(project, scene.id, i, settings.myVoice);
     const text = h('span', 'script-de', line.de);
     text.lang = 'de';
@@ -48,11 +49,15 @@ function scriptView(project: ProjectData, scene: Scene, settings: Settings): HTM
       h('span', 'script-who', who),
       text,
     );
-    if (line.role === 'me' && line.hint_zh) item.append(h('span', 'script-hint', line.hint_zh));
+    if (line.role === 'me' && line.hint_zh) {
+      const hint = h('span', 'script-hint', line.hint_zh);
+      hint.lang = 'zh-CN';
+      item.append(hint);
+    }
     if (audio) {
       const playBtn = h('button', 'script-play', icon('play'));
       playBtn.type = 'button';
-      playBtn.setAttribute('aria-label', '播放');
+      setLabel(playBtn, 'aria-label', msg('play'));
       playBtn.addEventListener('click', (e) => {
         e.stopPropagation();
         void player.play([audio.url]);
@@ -72,11 +77,11 @@ export function scenesPage(project: ProjectData, scheduler: Scheduler, settings:
   const summary = h(
     'div',
     'summary',
-    h('div', 'summary-item', h('b', '', String(scenes.length)), '全部'),
-    h('div', 'summary-item', h('b', '', String(count('new'))), '新'),
-    h('div', 'summary-item', h('b', '', String(count('learning'))), '学习中'),
-    h('div', 'summary-item', h('b', '', String(count('review'))), '复习中'),
-    h('div', 'summary-item summary-today', h('b', '', String(scheduler.remaining(now))), '今日待练'),
+    h('div', 'summary-item', h('b', '', String(scenes.length)), msg('allScenes')),
+    h('div', 'summary-item', h('b', '', String(count('new'))), msg('sceneNew')),
+    h('div', 'summary-item', h('b', '', String(count('learning'))), msg('sceneLearning')),
+    h('div', 'summary-item', h('b', '', String(count('review'))), msg('sceneReviewing')),
+    h('div', 'summary-item summary-today', h('b', '', String(scheduler.remaining(now))), msg('dueToday')),
   );
 
   const list = h('ul', 'scene-list');
@@ -86,7 +91,7 @@ export function scenesPage(project: ProjectData, scheduler: Scheduler, settings:
       'button',
       'scene-head',
       h('div', 'scene-main', h('div', 'scene-title', scene.title), h('div', 'scene-context', scene.focus_zh)),
-      h('div', 'scene-side', statusChip(statuses[i], now), h('span', 'scene-count', `我说 ${mine} 句`)),
+      h('div', 'scene-side', statusChip(statuses[i], now), h('span', 'scene-count', msg('myLines', { count: mine }))),
       h('span', 'scene-chevron', icon('down')),
     );
     head.type = 'button';
@@ -107,5 +112,5 @@ export function scenesPage(project: ProjectData, scheduler: Scheduler, settings:
     list.append(item);
   });
 
-  return pageShell(project.title, onBack, h('h1', 'display-title', '场景列表'), summary, scenes.length ? list : h('p', 'empty', '还没有场景'));
+  return pageShell(project.title, onBack, h('h1', 'display-title', msg('scenes')), summary, scenes.length ? list : h('p', 'empty', msg('noScenes')));
 }

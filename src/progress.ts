@@ -7,6 +7,7 @@
 // progress: per scene the card with the later last review wins, and review
 // log entries are added unless the same review (scene + time) is already here.
 import type { CardRecord, ReviewRecord, Store } from './db.ts';
+import { LocalizedError, t, uiLanguage } from './i18n.ts';
 
 const APP = 'sprechprobe';
 const KIND = 'progress';
@@ -72,22 +73,22 @@ export function parseProgress(text: string): ProgressFile {
   try {
     data = JSON.parse(text);
   } catch {
-    throw new Error('文件不是有效的 JSON');
+    throw new LocalizedError('invalidJson');
   }
-  if (!isObject(data) || data.app !== APP || data.kind !== KIND) throw new Error('这不是 Sprechprobe 导出的进度文件');
+  if (!isObject(data) || data.app !== APP || data.kind !== KIND) throw new LocalizedError('invalidBackup');
   if (typeof data.version !== 'number' || data.version > FORMAT_VERSION) {
-    throw new Error('这个文件来自更新版本的应用，先同步更新应用再导入');
+    throw new LocalizedError('newerBackup');
   }
-  if (!Array.isArray(data.cards) || !Array.isArray(data.reviews)) throw new Error('文件内容不完整');
+  if (!Array.isArray(data.cards) || !Array.isArray(data.reviews)) throw new LocalizedError('incompleteBackup');
 
   for (const c of data.cards) {
     if (!isObject(c) || typeof c.sceneId !== 'string' || !isObject(c.card) || !reviveDates(c.card, CARD_DATES, 'due')) {
-      throw new Error('文件里有损坏的场景记录');
+      throw new LocalizedError('invalidCard');
     }
   }
   for (const r of data.reviews) {
     if (!isObject(r) || typeof r.sceneId !== 'string' || !reviveDates(r, REVIEW_DATES, 'review')) {
-      throw new Error('文件里有损坏的练习记录');
+      throw new LocalizedError('invalidReview');
     }
   }
   const projects = Array.isArray(data.projects)
@@ -131,10 +132,11 @@ export async function importProgress(store: Store, file: ProgressFile): Promise<
 export function describeImport(r: ImportResult): string {
   const parts =
     r.scenesUpdated || r.reviewsAdded
-      ? [`已导入：${r.scenesUpdated} 个场景的进度更新，新增 ${r.reviewsAdded} 条练习记录`]
-      : ['这台设备上的进度已经包含文件里的全部记录，没有变化'];
+      ? [t('imported', { scenes: r.scenesUpdated, reviews: r.reviewsAdded })]
+      : [t('importUnchanged')];
   if (r.missingProjects.length) {
-    parts.push(`还需要在项目库添加：${r.missingProjects.map((p) => `「${p.title}」`).join('、')}`);
+    const titles = new Intl.ListFormat(uiLanguage()).format(r.missingProjects.map((p) => p.title));
+    parts.push(t('importMissing', { titles }));
   }
-  return parts.join('。');
+  return parts.join(' · ');
 }
