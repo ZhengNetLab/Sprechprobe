@@ -1,4 +1,6 @@
 // Small inline SVG icons (stroke = currentColor), so they follow the theme.
+import { setLabel } from './i18n.ts';
+import type { LocalizedText } from './i18n.ts';
 
 const PATHS = {
   list: 'M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01',
@@ -36,12 +38,12 @@ export function icon(name: IconName): SVGSVGElement {
 }
 
 /** A round icon-only button with an accessible label. */
-export function iconButton(name: IconName, label: string, onClick: () => void): HTMLButtonElement {
+export function iconButton(name: IconName, label: LocalizedText, onClick: () => void): HTMLButtonElement {
   const b = document.createElement('button');
   b.type = 'button';
   b.className = 'icon-button';
-  b.setAttribute('aria-label', label);
-  b.title = label;
+  setLabel(b, 'aria-label', label);
+  setLabel(b, 'title', label);
   b.append(icon(name));
   b.addEventListener('click', onClick);
   return b;

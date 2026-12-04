@@ -19,6 +19,8 @@ import type { Settings } from './settings.ts';
 import type { SceneRating, Scheduler } from './scheduler.ts';
 import { button, h, sceneHeading } from './dom.ts';
 import { icon, iconButton } from './icons.ts';
+import { msg, setLabel, setText, t, uiLanguage } from './i18n.ts';
+import type { LocalizedText } from './i18n.ts';
 
 type Phase = 'other-speaking' | 'my-turn' | 'recorded' | 'answer-shown' | 'rating';
 
@@ -54,18 +56,18 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
   /** My recording bubble per line index, so a re-recording replaces it. */
   const recordingBubbles = new Map<number, HTMLElement>();
   /** Set once the microphone is refused or missing; the talk button is then disabled. */
-  let micProblem: string | null = null;
+  let micProblem: LocalizedText | null = null;
 
   // --- Layout --------------------------------------------------------------
   const remainingEl = h('div', 'top-remaining');
   const top = h(
     'header',
     'top top-practice',
-    iconButton('back', '项目库', opts.onBack),
+    iconButton('back', msg('library'), opts.onBack),
     h('div', 'top-project', project.title),
     remainingEl,
-    iconButton('list', '场景列表', opts.onOpenScenes),
-    iconButton('settings', '设置', opts.onOpenSettings),
+    iconButton('list', msg('scenes'), opts.onOpenScenes),
+    iconButton('settings', msg('settings'), opts.onOpenSettings),
   );
   const chat = h('main', 'chat');
   const bar = h('footer', 'bar');
@@ -85,8 +87,10 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     }));
   }
 
-  function addHint(text: string): void {
-    chat.append(h('div', 'system-hint', text));
+  function addHint(text: LocalizedText, lang?: string): void {
+    const hint = h('div', 'system-hint', text);
+    if (lang) hint.lang = lang;
+    chat.append(hint);
     scrollToEnd();
   }
 
@@ -162,8 +166,8 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     transcript.lang = 'de';
     transcript.hidden = true;
     const bubble = h('div', 'bubble bubble-other', body);
-    const speaker = line.speaker ?? '对方';
-    bubble.setAttribute('aria-label', `播放 ${speaker} 的语音`);
+    const speaker = line.speaker;
+    setLabel(bubble, 'aria-label', speaker ? msg('playSpeaker', { speaker }) : msg('playOther'));
     const { play, toggle } = playable(bubble);
     onPress(bubble, {
       tap: () => void toggle([urlOf(i)]),
@@ -173,7 +177,7 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
         if (!transcript.hidden) scrollToEnd();
       },
     });
-    chat.append(h('div', 'msg msg-other', h('div', 'message-speaker', speaker), bubble, transcript));
+    chat.append(h('div', 'msg msg-other', h('div', 'message-speaker', speaker ?? msg('other')), bubble, transcript));
     scrollToEnd();
     return () => play([urlOf(i)]);
   }
@@ -186,7 +190,7 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     const bubble = h(
       'div',
       'bubble bubble-answer',
-      h('span', 'answer-tag', '参考回答'),
+      h('span', 'answer-tag', msg('sampleAnswer')),
       text,
       h('div', 'answer-foot', voiceBody(audio?.duration)),
     );
@@ -209,7 +213,7 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     const bubble = h(
       'div',
       'bubble bubble-mine',
-      h('span', 'recording-label', '我的录音'),
+      h('span', 'recording-label', msg('myRecording')),
       voiceBody(rec.duration),
     );
     const { toggle } = playable(bubble);
@@ -229,12 +233,12 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
   function showRecPanel(state: 'starting' | 'recording' | 'cancel' | 'short'): void {
     recPanel.hidden = false;
     recPanel.dataset.state = state;
-    recHint.textContent = {
-      starting: '正在打开麦克风…',
-      recording: '录音中 · 松开结束 · 上滑取消',
-      cancel: '松开取消',
-      short: '说话时间太短',
-    }[state];
+    setText(recHint, msg(({
+      starting: 'microphoneStarting',
+      recording: 'recording',
+      cancel: 'recordingCancel',
+      short: 'recordingShort',
+    } as const)[state]));
   }
 
   function hideRecPanel(): void {
@@ -243,16 +247,16 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
 
   function showMicProblem(err: unknown): void {
     const kind = err instanceof recorder.RecorderError ? err.kind : 'failed';
-    micProblem = {
-      unsupported: '这个浏览器不能录音，可以直接看答案',
-      denied: '没有麦克风权限。可以在浏览器设置里允许，或直接看答案',
-      failed: '麦克风打不开，可以直接看答案',
-    }[kind];
+    micProblem = msg(({
+      unsupported: 'microphoneUnsupported',
+      denied: 'microphoneDenied',
+      failed: 'microphoneFailed',
+    } as const)[kind]);
     addHint(micProblem);
     setPhase(phase);
   }
 
-  function talkButton(label: string): HTMLButtonElement {
+  function talkButton(label: LocalizedText): HTMLButtonElement {
     const btn = h('button', 'btn btn-talk', icon('mic'), label);
     btn.type = 'button';
     if (micProblem) {
@@ -354,22 +358,22 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     let content: HTMLElement[];
     switch (phase) {
       case 'other-speaking':
-        content = [h('div', 'bar-note', icon('waveform'), '对方正在说话 · 点气泡可停止')];
+        content = [h('div', 'bar-note', icon('waveform'), msg('otherSpeaking'))];
         break;
       case 'my-turn':
-        content = [talkButton('按住说话'), button('直接看答案', 'btn btn-small', showAnswer)];
+        content = [talkButton(msg('holdToTalk')), button(msg('skipToAnswer'), 'btn btn-small', showAnswer)];
         break;
       case 'recorded':
-        content = [talkButton('按住重录'), button('显示答案', 'btn btn-primary', showAnswer)];
+        content = [talkButton(msg('holdToRetry')), button(msg('showAnswer'), 'btn btn-primary', showAnswer)];
         break;
       case 'answer-shown':
-        content = [button('继续', 'btn btn-primary btn-wide', advance)];
+        content = [button(msg('continue'), 'btn btn-primary btn-wide', advance)];
         break;
       case 'rating':
         content = [
-          button('重来', 'btn btn-again', () => rate('again')),
-          button('吃力', 'btn btn-hard', () => rate('hard')),
-          button('顺利', 'btn btn-good', () => rate('good')),
+          button(msg('again'), 'btn btn-again', () => rate('again')),
+          button(msg('hard'), 'btn btn-hard', () => rate('hard')),
+          button(msg('good'), 'btn btn-good', () => rate('good')),
         ];
         break;
     }
@@ -393,7 +397,7 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
       if (settings.autoPlayOther) void play().then(proceed);
       else proceed();
     } else {
-      if (line.hint_zh) addHint(line.hint_zh);
+      if (line.hint_zh) addHint(line.hint_zh, 'zh-CN');
       setPhase('my-turn');
     }
   }
@@ -413,7 +417,7 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
       await scheduler.rate(scene, rating);
     } catch (e) {
       console.error(e);
-      alert('进度保存失败，这次打分可能没有记下来。');
+      alert(t('ratingFailed'));
     }
     startScene();
   }
@@ -427,7 +431,7 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
   }
 
   function updateRemaining(): void {
-    remainingEl.textContent = `剩 ${scheduler.remaining()}`;
+    setText(remainingEl, msg('remaining', { count: scheduler.remaining() }));
   }
 
   /** Starts the next scheduled scene, or shows the done screen. */
@@ -441,14 +445,16 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     scene = next;
     lineIdx = 0;
     updateRemaining();
+    const context = h('p', 'practice-context', scene.context_zh);
+    context.lang = 'zh-CN';
     chat.replaceChildren(h(
       'div',
       'practice-scene',
-      h('p', 'practice-meta', '练习'),
+      h('p', 'practice-meta', msg('practice')),
       sceneHeading(scene.title),
-      h('p', 'practice-context', scene.context_zh),
+      context,
     ));
-    if (!scheduler.persistent) addHint('这个浏览器不允许本地存储，进度在关闭后会丢失');
+    if (!scheduler.persistent) addHint(msg('storageUnavailable'));
     advance();
   }
 
@@ -456,23 +462,24 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     sceneToken++;
     player.stop();
     clearRecordings();
-    remainingEl.textContent = '剩 0';
+    setText(remainingEl, msg('remaining', { count: 0 }));
     if (scheduler.sceneCount === 0) {
-      chat.replaceChildren(h('div', 'done', h('div', 'done-title', '还没有场景'), h('div', 'done-sub', '这个项目里还没有场景，同步后再看看')));
-      bar.replaceChildren(button('返回项目库', 'btn btn-wide', opts.onBack));
+      chat.replaceChildren(h('div', 'done', h('div', 'done-title', msg('noScenes')), h('div', 'done-sub', msg('noScenesSync'))));
+      bar.replaceChildren(button(msg('backToLibrary'), 'btn btn-wide', opts.onBack));
       return;
     }
     const later = scheduler.laterToday();
-    const sub = later.earliest
-      ? `还有 ${later.count} 个场景今天稍后再练，最早 ${later.earliest.toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' })}`
-      : '明天再来';
+    const earliest = later.earliest;
+    const sub = earliest
+      ? () => t('laterToday', { count: later.count, time: earliest.toLocaleTimeString(uiLanguage(), { hour: '2-digit', minute: '2-digit' }) })
+      : msg('comeBackTomorrow');
     chat.replaceChildren(
-      h('div', 'done', h('div', 'done-title', `「${project.title}」今天练完了`), h('div', 'done-sub', sub)),
+      h('div', 'done', h('div', 'done-title', msg('projectComplete', { title: project.title })), h('div', 'done-sub', sub)),
     );
     bar.dataset.phase = 'done';
     bar.replaceChildren(
-      ...(later.earliest ? [button('刷新', 'btn btn-primary', startScene)] : []),
-      button('返回项目库', later.earliest ? 'btn' : 'btn btn-primary btn-wide', opts.onBack),
+      ...(earliest ? [button(msg('refresh'), 'btn btn-primary', startScene)] : []),
+      button(msg('backToLibrary'), earliest ? 'btn' : 'btn btn-primary btn-wide', opts.onBack),
     );
   }
 

@@ -427,7 +427,7 @@ h1, h2, h3, p { margin: 0; }
 .radio-repeat { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; }
 .radio-repeat svg { width: 17px; height: 17px; }
 .radio-controls { display: grid; grid-template-columns: 1fr 1.2fr 1fr; gap: 7px; margin-top: 16px; }
-.radio-controls .btn { padding-inline: 5px; white-space: nowrap; }
+.radio-controls .btn { min-width: 0; padding-inline: 5px; overflow-wrap: anywhere; }
 .radio-status { margin-top: 12px; color: var(--accent); font-size: 14px; }
 .radio-status:empty { display: none; }
 
@@ -467,12 +467,12 @@ h1, h2, h3, p { margin: 0; }
 .scene-main { flex: 1; min-width: 0; }
 .scene-title { font-weight: 750; font-size: 16px; line-height: 1.3; overflow-wrap: anywhere; }
 .scene-context { margin-top: 3px; color: var(--muted); font-size: 13px; line-height: 1.4; overflow-wrap: anywhere; }
-.scene-side { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; flex-shrink: 0; }
+.scene-side { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; flex-shrink: 0; max-width: 43%; text-align: right; }
 .scene-count { color: var(--muted); font-size: 12px; }
 .scene-chevron { display: flex; color: var(--muted); }
 .scene-chevron svg { width: 16px; height: 16px; transition: transform .18s ease; }
 .scene-head[aria-expanded='true'] .scene-chevron svg { transform: rotate(180deg); }
-.chip { font-size: 12px; white-space: nowrap; border: 1px solid var(--line); padding: 2px 5px; }
+.chip { font-size: 12px; overflow-wrap: anywhere; border: 1px solid var(--line); padding: 2px 5px; }
 .chip-new { color: var(--accent); border-color: var(--accent); }
 .chip-learning { background: var(--wash); }
 .chip-review { color: var(--muted); }
@@ -498,10 +498,10 @@ h1, h2, h3, p { margin: 0; }
 .setting select, .setting-number { flex: none; min-height: 42px; padding: 4px 7px; border: 1px solid var(--line); border-radius: 0; background: var(--paper); color: var(--ink); }
 .setting-number { width: 4.5em; text-align: right; }
 .setting input[type='checkbox'] { flex: none; width: 22px; height: 22px; accent-color: var(--ink); }
-.setting-footer { margin-top: 22px; color: var(--muted); font-size: 13px; line-height: 1.5; }
-.setting-block { display: flex; flex-direction: column; gap: 10px; padding: 10px 0 5px; border-top: 1px solid var(--line); }
-.setting-actions { display: flex; gap: 8px; }
-.setting-block .sync-status { margin: 0; }
+.setting-action .setting { min-height: 60px; padding-block: 8px; }
+.setting-actions { display: flex; flex: none; gap: 6px; }
+.setting-button { flex: none; min-height: 44px; padding: 5px 8px; font-size: 14px; white-space: nowrap; }
+.setting-action .sync-status { margin: 0 0 6px; }
 
 .sync-button.spinning svg { animation: spin 1s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
