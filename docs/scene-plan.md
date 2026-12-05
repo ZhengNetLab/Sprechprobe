@@ -1,81 +1,81 @@
-# 场景规划
+# Scene plan
 
-按领域列出计划要写的场景，越靠前越先做。状态分三种：**计划**、**草稿**（在 `drafts/` 里）、**已入库**（在 `projects/` 里）。
-每批做完就更新状态；想到新场景，也加在对应领域下面。标题和 focus 都只是草案，写的时候可以改。
+Scenes planned for each topic, in order of priority. Each scene has one of three statuses: **planned**, **draft** (in `drafts/`) and **published** (in `projects/`).
+Update the status after each batch, and add new scene ideas under the right topic. Titles and focuses are only working drafts and can change during writing.
 
-除求职面试单独建项目 `bewerbung`（"德语求职面试"）外，其他领域都放进 `alltag`（"德语日常交际"）。
+Job interviews have their own project, `bewerbung` ("German job interviews"). Every other topic goes into `alltag` ("Everyday German").
 
-## 1. 购物 → alltag
+## 1. Shopping → alltag
 
-| 标题草案 | focus 草案 | 状态 |
+| Working title | Working focus | Status |
 |---|---|---|
-| Bäckerei · 点面包 | 点面包和数量 | 已入库 |
-| Bäckerei · 问这是什么 | 问不认识的点心 | 已入库 |
-| Bäckerei · 结账 | 刷卡还是现金、要不要袋子 | 已入库 |
-| Metzgerei · 按重量买肉 | 按重量点肉 | 已入库 |
-| Metzgerei · 切法和“还要别的吗” | 说火腿种类切法、结束点单 | 已入库 |
+| Bäckerei · Ordering bread | Ordering bread and saying how many | published |
+| Bäckerei · What's this? | Asking about an unfamiliar pastry | published |
+| Bäckerei · Paying | Card or cash, bag or no bag | published |
+| Metzgerei · Buying meat by weight | Ordering meat by weight | published |
+| Metzgerei · Slicing and “anything else?” | Saying the kind of ham and how to cut it, then wrapping up | published |
 
-## 2. 日常社交 → alltag
+## 2. Socializing → alltag
 
-| 标题草案 | focus 草案 | 状态 |
+| Working title | Working focus | Status |
 |---|---|---|
-| 认识新朋友 · 从哪来 | 说自己从哪来 | 已入库 |
-| 认识新朋友 · 来德国多久、为什么来 | 说来德国多久和原因 | 已入库 |
-| 认识新朋友 · 做什么工作 | 介绍自己的工作 | 已入库 |
-| 认识新朋友 · 爱好 | 聊爱好 | 已入库 |
-| 关于中国 · 来自哪里 | 介绍家乡 | 已入库 |
-| 关于中国 · 和德国最大的不同 | 比较中德差异 | 已入库 |
-| 关于中国 · 想不想家 | 聊想家 | 已入库 |
-| 闲聊 · 天气 | 聊天气 | 已入库 |
-| 闲聊 · 周末做了什么 | 说周末做了什么 | 已入库 |
-| 闲聊 · 假期计划 | 说假期计划 | 已入库 |
-| 邀约 · 约人骑车 | 主动约人 | 已入库 |
-| 邀约 · 接受邀请、约时间地点 | 接受邀请、定时间地点 | 已入库 |
-| 邀约 · 婉拒、改时间 | 婉拒并约别的时间 | 已入库 |
-| 邻居 · 楼道寒暄 | 回应邻居的天气寒暄 | 已入库 |
-| 邻居 · 取快递 | 去邻居家取快递 | 已入库 |
+| Meeting people · Where are you from? | Saying where you're from | published |
+| Meeting people · How long and why Germany | Saying how long you've been here and why | published |
+| Meeting people · What do you do? | Talking about your work | published |
+| Meeting people · Hobbies | Talking about hobbies | published |
+| About China · Your hometown | Describing your hometown | published |
+| About China · The biggest difference from Germany | Comparing China and Germany | published |
+| About China · Missing home | Talking about homesickness | published |
+| Small talk · The weather | Chatting about the weather | published |
+| Small talk · Your weekend | Saying what you did on the weekend | published |
+| Small talk · Vacation plans | Talking about vacation plans | published |
+| Making plans · Asking someone to go cycling | Making plans with someone | published |
+| Making plans · Saying yes, settling on a time and place | Accepting an invitation and settling on a time and place | published |
+| Making plans · Saying no and rescheduling | Turning down an invitation and suggesting another time | published |
+| Neighbors · Chatting in the stairwell | Responding to a neighbor's small talk about the weather | published |
+| Neighbors · Picking up a parcel | Collecting a parcel from a neighbor | published |
 
-## 3. 求职面试 → bewerbung
+## 3. Job interviews → bewerbung
 
-| 标题草案 | focus 草案 | 状态 |
+| Working title | Working focus | Status |
 |---|---|---|
-| Empfang · 前台报到 | 在前台说明来面试 | 已入库 |
-| 开场寒暄（找路、要不要喝点什么） | 应对开场寒暄 | 已入库 |
-| 自我介绍 1：学历 | 自我介绍：学历和博士后 | 已入库 |
-| 自我介绍 2：研究和技能 | 自我介绍：研究方向和工具 | 已入库 |
-| 自我介绍 3：想找的工作 | 自我介绍：目标职位 | 已入库 |
-| 德语水平：现在的水平、怎么学的 | 说明德语水平和学法 | 已入库 |
-| 德语水平：怎么继续学、工作里能否用德语 | 说明德语学习计划 | 已入库 |
-| 为什么来德国、慕尼黑 | 说明为什么选德国和慕尼黑 | 已入库 |
-| 为什么从学术界转业界 | 说明转行原因 | 已入库 |
-| 为什么这家公司、这个职位 | 说明为什么选中型企业 | 已入库 |
-| 你的优势 | 说自己的优势 | 已入库 |
-| 一句话介绍研究或项目 | 简述一个研究项目 | 已入库 |
-| 猎头电话 · 接电话 | 接猎头电话 | 已入库 |
-| 猎头电话 · 约面试时间 | 约面试时间 | 已入库 |
-| 猎头电话 · 确认细节 | 确认面试细节 | 已入库 |
-| 猎头电话 · 听不清 | 请对方重复、放慢、换英语 | 已入库 |
-| 结尾 · 我想问的问题（团队、下一步） | 向面试官提问 | 已入库 |
-| 结尾 · 问后续流程 | 问后续流程 | 已入库 |
+| Empfang · Checking in at reception | Telling reception you're here for an interview | published |
+| Opening small talk (finding the way, something to drink) | Handling small talk at the start | published |
+| Introducing yourself 1: education | Introducing yourself: PhD and postdoc | published |
+| Introducing yourself 2: research and skills | Introducing yourself: research areas and tools | published |
+| Introducing yourself 3: the job you want | Introducing yourself: the role you're after | published |
+| German level: where you are, how you learned | Describing your German level and how you learned it | published |
+| German level: how you'll keep learning, working in German | Explaining your plan for learning German | published |
+| Why Germany, why Munich | Explaining why you chose Germany and Munich | published |
+| Why move from academia to industry | Explaining why you're changing careers | published |
+| Why this company, this role | Explaining why you want a mid-sized company | published |
+| Your strengths | Talking about your strengths | published |
+| Describing a research project in a sentence or two | Summarizing a research project | published |
+| Recruiter call · Taking the call | Taking a call from a recruiter | published |
+| Recruiter call · Scheduling the interview | Arranging an interview time | published |
+| Recruiter call · Checking the details | Confirming interview details | published |
+| Recruiter call · Didn't catch that | Asking someone to repeat, slow down or switch to English | published |
+| Wrapping up · My questions (team, next steps) | Asking the interviewer questions | published |
+| Wrapping up · Next steps | Asking about next steps | published |
 
-## 4. 餐饮 → alltag
+## 4. Eating out → alltag
 
-| 标题草案 | focus 草案 | 状态 |
+| Working title | Working focus | Status |
 |---|---|---|
-| Restaurant · 问空位、入座 | 问有没有空位 | 已入库 |
-| Restaurant · 点饮料 | 点饮料 | 已入库 |
-| Restaurant · 点菜、问推荐 | 点菜和问推荐 | 已入库 |
-| Restaurant · 再要一杯 | 中途向服务员再要一杯 | 已入库 |
-| Restaurant · 结账 | 一起付、凑整给小费 | 已入库 |
+| Restaurant · Getting a table | Asking if there's a free table | published |
+| Restaurant · Ordering drinks | Ordering drinks | published |
+| Restaurant · Ordering and asking what's good | Ordering and asking for a recommendation | published |
+| Restaurant · Another one, please | Ordering another drink mid-meal | published |
+| Restaurant · Paying the bill | Paying together and rounding up for the tip | published |
 
-## 5. 医疗 → alltag
+## 5. Health → alltag
 
-| 标题草案 | focus 草案 | 状态 |
+| Working title | Working focus | Status |
 |---|---|---|
-| Apotheke · 描述症状 | 说症状多久、多严重 | 已入库 |
-| Apotheke · 确认用法和剂量 | 问用法用量 | 已入库 |
-| Apotheke · 凭处方取药、没货要订 | 取处方药、问何时来取 | 已入库 |
+| Apotheke · Describing symptoms | Saying how long and how bad | published |
+| Apotheke · Checking the dosage | Asking how to take a medicine | published |
+| Apotheke · Picking up a prescription, ordering what's out of stock | Filling a prescription and asking when to come back | published |
 
-## 以后再做
+## Later
 
-住房（有人上门）、工作沟通（找同事帮忙或确认一件事）、工作社交、兴趣、出行、行政与金融、应急。
+Housing (someone at the door), work communication (asking a colleague for help or confirming something), socializing at work, hobbies, getting around, admin and banking, emergencies.

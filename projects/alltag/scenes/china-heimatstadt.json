@@ -1,14 +1,17 @@
 {
   "id": "china-heimatstadt",
   "title": "China · 介绍家乡",
+  "title_en": "China · Your hometown",
   "context_zh": "Lena 没听说过广州，问你那是个什么地方。",
+  "context_en": "Lena has never heard of Guangzhou and asks what kind of place it is.",
   "focus_zh": "介绍家乡",
+  "focus_en": "Describing your hometown",
   "lines": [
     { "role": "other", "speaker": "Lena", "de": "Guangzhou? Wo liegt das denn?" },
-    { "role": "me", "hint_zh": "说方位和附近的大城市", "de": "Im Süden, nicht weit von Hongkong." },
+    { "role": "me", "hint_zh": "说方位和附近的大城市", "hint_en": "Say where it is and which big city is nearby", "de": "Im Süden, nicht weit von Hongkong." },
     { "role": "other", "speaker": "Lena", "de": "Ist das eine große Stadt?" },
-    { "role": "me", "hint_zh": "说城市有多大", "de": "Ja, sehr groß. Da wohnen fast zwanzig Millionen Menschen." },
+    { "role": "me", "hint_zh": "说城市有多大", "hint_en": "Say how big the city is", "de": "Ja, sehr groß. Da wohnen fast zwanzig Millionen Menschen." },
     { "role": "other", "speaker": "Lena", "de": "Wow! Und wofür ist Guangzhou bekannt?" },
-    { "role": "me", "hint_zh": "说最出名的是什么，举个例子", "de": "Vor allem fürs Essen, zum Beispiel Dim Sum." }
+    { "role": "me", "hint_zh": "说最出名的是什么，举个例子", "hint_en": "Say what it's best known for, with an example", "de": "Vor allem fürs Essen, zum Beispiel Dim Sum." }
   ]
 }

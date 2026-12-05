@@ -10,7 +10,7 @@ import type { Catalog, CatalogEntry, ProjectData } from './project.ts';
 import { audioFilesOf } from './project.ts';
 import { audioUrl } from './audio.ts';
 import type { MyVoice } from './audio.ts';
-import { LocalizedError, msg, t, uiLanguage } from './i18n.ts';
+import { LocalizedError, msg, t, titleOf, uiLanguage } from './i18n.ts';
 import type { LocalizedText } from './i18n.ts';
 
 const CONTENT_CACHE = 'sprechprobe-content';
@@ -144,7 +144,7 @@ function diff(before: ProjectData, after: ProjectData): ProjectChange {
     else if (old.get(id) !== text) changed++;
   }
   const removed = [...old.keys()].filter((id) => !now.has(id)).length;
-  return { title: after.title, added, removed, changed };
+  return { title: titleOf(after), added, removed, changed };
 }
 
 /**
@@ -168,9 +168,9 @@ export async function syncAll(store: Store, voice: MyVoice, onStatus: (text: Loc
     const entry = catalog.projects.find((p) => p.id === local.id);
     if (!entry) continue; // gone from the server: keep the phone's copy
     if (entry.version !== local.version) {
-      onStatus(msg('syncProject', { title: entry.title }));
+      onStatus(msg('syncProject', { title: titleOf(entry) }));
       const fresh = await addProject(store, local.id, voice, (done, total) => {
-        if (total) onStatus(msg('syncProjectAudio', { title: entry.title, done, total }));
+        if (total) onStatus(msg('syncProjectAudio', { title: titleOf(entry), done, total }));
       });
       result.updated.push(diff(local, fresh));
     } else {
@@ -178,7 +178,7 @@ export async function syncAll(store: Store, voice: MyVoice, onStatus: (text: Loc
       let fixed = 0;
       await downloadAudio(audioFilesOf(local, voice), (done, total) => {
         fixed = total;
-        if (total) onStatus(msg('syncRepairAudio', { title: local.title, done, total }));
+        if (total) onStatus(msg('syncRepairAudio', { title: titleOf(local), done, total }));
       });
       result.repairedAudio += fixed;
     }
@@ -230,7 +230,7 @@ export function describeSync(r: SyncResult): string {
     parts.push(changes.length ? t('syncScenesChanged', { project, changes: changes.join(', ') }) : project);
   }
   if (r.newProjects.length) {
-    const titles = new Intl.ListFormat(uiLanguage()).format(r.newProjects.map((p) => p.title));
+    const titles = new Intl.ListFormat(uiLanguage()).format(r.newProjects.map(titleOf));
     parts.push(t('syncNewProjects', { titles }));
   }
   if (r.repairedAudio) parts.push(t('syncRepaired', { count: r.repairedAudio }));

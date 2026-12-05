@@ -1,15 +1,18 @@
 {
   "id": "kennenlernen-beruf",
   "title": "Kennenlernen · 做什么工作",
+  "title_en": "Kennenlernen · What do you do?",
   "context_zh": "Lena 问你是做什么工作的。",
+  "context_en": "Lena asks what you do for a living.",
   "focus_zh": "介绍自己的工作",
+  "focus_en": "Talking about your work",
   "lines": [
     { "role": "other", "speaker": "Lena", "de": "Und was machst du beruflich?" },
-    { "role": "me", "hint_zh": "说以前的经历", "de": "Bis vor Kurzem habe ich an der Uni geforscht." },
+    { "role": "me", "hint_zh": "说以前的经历", "hint_en": "Say what you did until recently", "de": "Bis vor Kurzem habe ich an der Uni geforscht." },
     { "role": "other", "speaker": "Lena", "de": "Ah, in welchem Fach?" },
     { "role": "me", "de": "VWL." },
     { "role": "other", "speaker": "Lena", "de": "Und jetzt?" },
-    { "role": "me", "hint_zh": "说现在的状态和想做的方向", "de": "Jetzt bin ich auf Jobsuche, im Bereich Data Science." },
+    { "role": "me", "hint_zh": "说现在的状态和想做的方向", "hint_en": "Say where you are now and what field you're aiming for", "de": "Jetzt bin ich auf Jobsuche, im Bereich Data Science." },
     { "role": "other", "speaker": "Lena", "de": "Da gibt es in München ja einiges. Viel Glück!" }
   ]
 }

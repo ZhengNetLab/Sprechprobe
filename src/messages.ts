@@ -1,4 +1,5 @@
-// Chinese, German, English. The authored scripts and hints have their own text.
+// Chinese, German, English. Authored content (titles, contexts, hints) has its own
+// Chinese and English text in the project and scene files.
 export const messages = {
   back: ['返回', 'Zurück', 'Back'],
   settings: ['设置', 'Einstellungen', 'Settings'],
@@ -128,9 +129,9 @@ export const messages = {
   recording: ['录音中 · 松开结束 · 上滑取消', 'Aufnahme · Loslassen zum Beenden · Hochwischen zum Abbrechen', 'Recording · Release to stop · Swipe up to cancel'],
   recordingCancel: ['松开取消', 'Loslassen zum Abbrechen', 'Release to cancel'],
   recordingShort: ['说话时间太短', 'Aufnahme zu kurz', 'Recording too short'],
-  microphoneUnsupported: ['这个浏览器不能录音，可以直接看答案。', 'Dieser Browser unterstützt keine Aufnahmen. Du kannst dir die Antwort direkt ansehen.', 'This browser cannot record audio. You can view the answer directly.'],
-  microphoneDenied: ['没有麦克风权限。可以在浏览器设置里允许，或直接看答案。', 'Kein Mikrofonzugriff. Erlaube ihn in den Browsereinstellungen oder sieh dir die Antwort an.', 'Microphone access was denied. Allow it in your browser settings or view the answer.'],
-  microphoneFailed: ['麦克风打不开，可以直接看答案。', 'Das Mikrofon konnte nicht gestartet werden. Du kannst dir die Antwort direkt ansehen.', 'Could not start the microphone. You can view the answer directly.'],
+  microphoneUnsupported: ['这个浏览器不能录音，可以直接看答案。', 'Dieser Browser unterstützt keine Aufnahmen. Du kannst dir die Antwort direkt ansehen.', 'This browser can’t record audio. You can skip straight to the answer.'],
+  microphoneDenied: ['没有麦克风权限。可以在浏览器设置里允许，或直接看答案。', 'Kein Mikrofonzugriff. Erlaube ihn in den Browsereinstellungen oder sieh dir die Antwort an.', 'Microphone access is blocked. Allow it in your browser settings, or skip to the answer.'],
+  microphoneFailed: ['麦克风打不开，可以直接看答案。', 'Das Mikrofon konnte nicht gestartet werden. Du kannst dir die Antwort direkt ansehen.', 'Couldn’t start the microphone. You can skip straight to the answer.'],
   otherSpeaking: ['对方正在说话 · 点气泡可停止', 'Das Gegenüber spricht · Antippen zum Stoppen', 'Partner speaking · Tap the bubble to stop'],
   holdToTalk: ['按住说话', 'Zum Sprechen halten', 'Hold to speak'],
   holdToRetry: ['按住重录', 'Für neue Aufnahme halten', 'Hold to rerecord'],
@@ -142,9 +143,9 @@ export const messages = {
   ratingFailed: ['进度保存失败，这次打分可能没有记下来。', 'Der Lernstand konnte nicht gespeichert werden. Die Bewertung fehlt möglicherweise.', 'Could not save your progress. This rating may not have been recorded.'],
   remaining: ['剩 {count}', 'Noch {count}', '{count} left'],
   storageUnavailable: ['这个浏览器不允许本地存储，进度在关闭后会丢失。', 'Der Browser erlaubt keine lokale Speicherung. Beim Schließen geht der Fortschritt verloren.', 'This browser blocks local storage. Progress will be lost when you close the app.'],
-  noScenesSync: ['这个项目里还没有场景，同步后再看看。', 'Dieses Projekt hat noch keine Szenen. Synchronisiere und schau erneut nach.', 'This project has no scenes yet. Sync and check again.'],
+  noScenesSync: ['这个项目里还没有场景，同步后再看看。', 'Dieses Projekt hat noch keine Szenen. Synchronisiere und schau erneut nach.', 'This project has no scenes yet. Try syncing again later.'],
   backToLibrary: ['返回项目库', 'Zur Projektbibliothek', 'Back to project library'],
-  laterToday: ['今天稍后待练：{count}。最早 {time}', 'Später heute fällig: {count}. Frühestens um {time}', 'Due later today: {count}. From {time}'],
+  laterToday: ['今天稍后待练：{count}。最早 {time}', 'Später heute fällig: {count}. Frühestens um {time}', 'Due later today: {count}, starting at {time}'],
   comeBackTomorrow: ['明天再来', 'Morgen geht es weiter', 'Come back tomorrow'],
   projectComplete: ['「{title}」今天练完了', '„{title}“ ist für heute fertig', '“{title}” is done for today'],
   refresh: ['刷新', 'Aktualisieren', 'Refresh'],

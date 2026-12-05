@@ -44,7 +44,7 @@ function fail(message: string): never {
 
 // --- Load and validate all projects ----------------------------------------
 const loaded = loadProjects(root);
-if (loaded.errors.length > 0) fail(`校验失败，先修好再生成音频：\n  - ${loaded.errors.join('\n  - ')}`);
+if (loaded.errors.length > 0) fail(`Validation failed. Fix these before generating audio:\n  - ${loaded.errors.join('\n  - ')}`);
 const scenes = loaded.projects.flatMap((p) => p.scenes);
 
 // --- Decide voice(s) and file name(s) for every line ----------------------
@@ -58,7 +58,7 @@ const MY_VOICES = Object.keys(config.me) as MyVoice[];
 function clip(voice: string, written: string): Clip {
   const text = spoken(written);
   const voiceId = config.voices[voice];
-  if (!voiceId) fail(`scripts/voices.json 里没有声音 "${voice}"`);
+  if (!voiceId) fail(`scripts/voices.json has no voice "${voice}"`);
   const hash = createHash('sha256').update(`${config.model}\n${voiceId}\n${text}`).digest('hex').slice(0, 16);
   return { voice, text, file: `${hash}.mp3` };
 }
@@ -78,7 +78,7 @@ const plan: LinePlan[][] = scenes.map((scene) =>
   }),
 );
 if (unmapped.size > 0) {
-  console.warn(`提示：这些 speaker 没在 voices.json 里指定声音，用默认的 ${config.other_default}：${[...unmapped].join('、')}`);
+  console.warn(`Note: these speakers have no voice in voices.json, so they use the default ${config.other_default}: ${[...unmapped].join(', ')}`);
 }
 
 const allClips = plan.flat().flatMap(clipsOf);
@@ -89,7 +89,7 @@ for (const c of allClips) {
 
 if (dryRun) {
   const chars = [...todo.values()].reduce((n, t) => n + t.text.length, 0);
-  console.log(`需要生成 ${todo.size} 个音频，约 ${chars} 个字符`);
+  console.log(`${todo.size} audio files to generate, about ${chars} characters`);
   for (const [file, t] of todo) console.log(`  ${file}  [${t.voice}] ${t.text}`);
   process.exit(0);
 }
@@ -97,7 +97,7 @@ if (dryRun) {
 // --- Generate missing files -----------------------------------------------
 async function synthesize(voice: string, text: string): Promise<Buffer> {
   const key = process.env.ELEVEN_API_KEY;
-  if (!key) fail('.env 里没有 ELEVEN_API_KEY');
+  if (!key) fail('ELEVEN_API_KEY is missing from .env');
   const url = `https://api.elevenlabs.io/v1/text-to-speech/${config.voices[voice]}?output_format=${config.output_format}`;
   for (let attempt = 1; ; attempt++) {
     const res = await fetch(url, {
@@ -108,11 +108,11 @@ async function synthesize(voice: string, text: string): Promise<Buffer> {
     if (res.ok) return Buffer.from(await res.arrayBuffer());
     const body = (await res.text()).slice(0, 300);
     if ((res.status === 429 || res.status >= 500) && attempt < 4) {
-      console.warn(`  ${res.status}，${attempt * 2} 秒后重试`);
+      console.warn(`  ${res.status}, retrying in ${attempt * 2} s`);
       await new Promise((r) => setTimeout(r, attempt * 2000));
       continue;
     }
-    fail(`ElevenLabs 返回 ${res.status}：${body}`);
+    fail(`ElevenLabs returned ${res.status}: ${body}`);
   }
 }
 
@@ -131,7 +131,7 @@ function mp3Duration(buf: Buffer): number {
     offset = 10 + (((buf[6] & 0x7f) << 21) | ((buf[7] & 0x7f) << 14) | ((buf[8] & 0x7f) << 7) | (buf[9] & 0x7f));
   }
   const kbps = Number(config.output_format.split('_')[2]);
-  if (!kbps) fail(`无法从 output_format "${config.output_format}" 读出码率`);
+  if (!kbps) fail(`Can't read a bitrate from output_format "${config.output_format}"`);
   return Math.round(((buf.length - offset) * 8) / (kbps * 1000) * 10) / 10;
 }
 
@@ -154,9 +154,9 @@ const used = new Set(allClips.map((c) => c.file));
 const orphans = readdirSync(audioDir).filter((f) => f.endsWith('.mp3') && !used.has(f));
 if (prune) {
   for (const f of orphans) unlinkSync(join(audioDir, f));
-  if (orphans.length > 0) console.log(`已删除 ${orphans.length} 个不再使用的音频`);
+  if (orphans.length > 0) console.log(`Deleted ${orphans.length} unused audio files`);
 } else if (orphans.length > 0) {
-  console.log(`有 ${orphans.length} 个音频不再使用，运行 npm run audio:prune 删除`);
+  console.log(`${orphans.length} audio files are no longer used. Run npm run audio:prune to delete them`);
 }
 
-console.log(`完成：新生成 ${todo.size} 个，共 ${used.size} 个音频，manifest 已更新`);
+console.log(`Done: ${todo.size} new, ${used.size} audio files in total, manifest updated`);

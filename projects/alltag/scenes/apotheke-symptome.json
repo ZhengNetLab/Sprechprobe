@@ -1,8 +1,11 @@
 {
   "id": "apotheke-symptome",
   "title": "Apotheke · 描述症状",
+  "title_en": "Apotheke · Describing symptoms",
   "context_zh": "你胃疼了两天，不算厉害，但一直不好；没发烧，也没拉肚子。你去药店买药。",
+  "context_en": "You've had a stomachache for two days. It's not bad, but it won't go away. No fever, no diarrhea. You go to the pharmacy for something to help.",
   "focus_zh": "说症状多久、多严重",
+  "focus_en": "Saying how long and how bad",
   "lines": [
     { "role": "me", "de": "Haben Sie etwas gegen Magenschmerzen?" },
     { "role": "other", "speaker": "Apothekerin", "de": "Seit wann haben Sie die Beschwerden?" },

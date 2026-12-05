@@ -28,6 +28,48 @@ export function msg(key: MessageKey, values?: Values): () => string {
   return () => t(key, values);
 }
 
+/**
+ * Authored content (scene titles, contexts, hints, project names) is written
+ * in Chinese and English. The Chinese UI shows Chinese; the German and English
+ * UIs show English, falling back to Chinese where a translation is missing
+ * (for example a project cached before English text existed).
+ */
+export function pickContent(zh: string, en?: string): string {
+  return language === 'zh-CN' || !en ? zh : en;
+}
+
+/** Like pickContent, but follows later language switches. */
+export function localized(zh: string, en?: string): () => string {
+  return () => pickContent(zh, en);
+}
+
+/** A project's title in the current UI language. */
+export function titleOf(project: { title: string; title_en?: string }): string {
+  return pickContent(project.title, project.title_en);
+}
+
+/** A project's description in the current UI language. */
+export function descriptionOf(project: { description: string; description_en?: string }): string {
+  return pickContent(project.description, project.description_en);
+}
+
+/** The language of what pickContent returns, for the `lang` attribute. */
+export function contentLang(en?: string): () => string {
+  return () => (language === 'zh-CN' || !en ? 'zh-CN' : 'en');
+}
+
+/** First visit: follow the browser's language (Chinese, German, else English). */
+export function defaultLanguage(): Language {
+  const preferred = typeof navigator === 'undefined' ? [] : (navigator.languages ?? [navigator.language]);
+  for (const tag of preferred) {
+    const base = tag.toLowerCase().split('-')[0];
+    if (base === 'zh') return 'zh-CN';
+    if (base === 'de') return 'de';
+    if (base === 'en') return 'en';
+  }
+  return 'en';
+}
+
 export function sceneCount(count: number): string {
   return count === 1 ? t('oneScene') : t('sceneCount', { count });
 }
@@ -56,7 +98,7 @@ export function setText(element: Element, content: LocalizedText): void {
   element.replaceChildren(textNode(content));
 }
 
-export function setLabel(element: Element, attribute: 'aria-label' | 'title', content: LocalizedText): void {
+export function setLabel(element: Element, attribute: 'aria-label' | 'title' | 'lang', content: LocalizedText): void {
   const bindings = attributeBindings.get(element) ?? new Map<string, () => string>();
   if (typeof content === 'function') {
     bindings.set(attribute, content);

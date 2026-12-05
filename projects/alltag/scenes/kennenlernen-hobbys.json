@@ -1,15 +1,18 @@
 {
   "id": "kennenlernen-hobbys",
   "title": "Kennenlernen · 爱好",
+  "title_en": "Kennenlernen · Hobbies",
   "context_zh": "Jonas 问你平时有什么爱好。",
+  "context_en": "Jonas asks what you like to do in your free time.",
   "focus_zh": "聊爱好",
+  "focus_en": "Talking about hobbies",
   "lines": [
     { "role": "other", "speaker": "Jonas", "de": "Was machst du so in deiner Freizeit?" },
-    { "role": "me", "hint_zh": "说你的两个爱好", "de": "Ich koche gern und fahre viel Fahrrad." },
+    { "role": "me", "hint_zh": "说你的两个爱好", "hint_en": "Name your two hobbies", "de": "Ich koche gern und fahre viel Fahrrad." },
     { "role": "other", "speaker": "Jonas", "de": "Was kochst du denn so?" },
-    { "role": "me", "hint_zh": "说主要做哪种菜", "de": "Meistens kantonesisch, also Essen aus meiner Heimat." },
+    { "role": "me", "hint_zh": "说主要做哪种菜", "hint_en": "Say what kind of food you mostly cook", "de": "Meistens kantonesisch, also Essen aus meiner Heimat." },
     { "role": "other", "speaker": "Jonas", "de": "Klingt lecker!" },
-    { "role": "me", "hint_zh": "反问他喜欢做什么", "de": "Und was machst du gern?" },
+    { "role": "me", "hint_zh": "反问他喜欢做什么", "hint_en": "Ask what he likes to do", "de": "Und was machst du gern?" },
     { "role": "other", "speaker": "Jonas", "de": "Ich gehe oft klettern." }
   ]
 }

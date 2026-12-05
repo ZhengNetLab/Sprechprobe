@@ -7,7 +7,7 @@
 // progress: per scene the card with the later last review wins, and review
 // log entries are added unless the same review (scene + time) is already here.
 import type { CardRecord, ReviewRecord, Store } from './db.ts';
-import { LocalizedError, t, uiLanguage } from './i18n.ts';
+import { LocalizedError, t, titleOf, uiLanguage } from './i18n.ts';
 
 const APP = 'sprechprobe';
 const KIND = 'progress';
@@ -39,7 +39,7 @@ export async function exportProgress(store: Store): Promise<ProgressFile> {
     kind: KIND,
     version: FORMAT_VERSION,
     exportedAt: new Date().toISOString(),
-    projects: projects.map((p) => ({ id: p.id, title: p.title })),
+    projects: projects.map((p) => ({ id: p.id, title: titleOf(p) })),
     cards,
     reviews,
   };
