@@ -1,14 +1,17 @@
 {
   "id": "bewerbung-telefon-termin",
   "title": "Headhunter-Anruf · 约面试时间",
+  "title_en": "Headhunter-Anruf · Scheduling the interview",
   "context_zh": "几天后猎头又打来，说公司看了你的资料，想约你下周面试。你周一到周三都有空，但周二上午有事。",
+  "context_en": "A few days later the recruiter calls back: the company has looked at your profile and wants to interview you next week. You're free Monday to Wednesday, except Tuesday morning.",
   "focus_zh": "约面试时间",
+  "focus_en": "Arranging an interview time",
   "lines": [
     { "role": "other", "speaker": "Personalberaterin", "de": "Das Unternehmen möchte Sie gern kennenlernen. Wann hätten Sie nächste Woche Zeit?" },
-    { "role": "me", "hint_zh": "说哪几天有空", "de": "Montag bis Mittwoch geht bei mir." },
+    { "role": "me", "hint_zh": "说哪几天有空", "hint_en": "Say which days you're free", "de": "Montag bis Mittwoch geht bei mir." },
     { "role": "other", "speaker": "Personalberaterin", "de": "Wie wäre es mit Dienstag um 9 Uhr?" },
-    { "role": "me", "hint_zh": "说那天上午不行", "de": "Am Vormittag habe ich leider schon einen Termin." },
-    { "role": "me", "hint_zh": "问能不能改到下午", "de": "Wäre auch der Nachmittag möglich?" },
+    { "role": "me", "hint_zh": "说那天上午不行", "hint_en": "Say that morning doesn't work", "de": "Am Vormittag habe ich leider schon einen Termin." },
+    { "role": "me", "hint_zh": "问能不能改到下午", "hint_en": "Ask if the afternoon is possible", "de": "Wäre auch der Nachmittag möglich?" },
     { "role": "other", "speaker": "Personalberaterin", "de": "Ja, um 14 Uhr wäre auch möglich." },
     { "role": "me", "de": "Gut, dann Dienstag um 14 Uhr." }
   ]

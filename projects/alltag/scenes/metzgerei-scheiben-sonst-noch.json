@@ -1,15 +1,18 @@
 {
   "id": "metzgerei-scheiben-sonst-noch",
   "title": "Metzgerei · 切法和“还要别的吗”",
+  "title_en": "Metzgerei · Slicing and “anything else?”",
   "context_zh": "你在肉铺想买 200 克熟火腿，切成薄片。",
+  "context_en": "At the butcher's you want 200 grams of cooked ham, thinly sliced.",
   "focus_zh": "说火腿种类切法、结束点单",
+  "focus_en": "Saying the kind of ham and how to cut it, then wrapping up",
   "lines": [
     { "role": "me", "de": "200 Gramm Schinken, bitte." },
     { "role": "other", "speaker": "Verkäuferin", "de": "Gekochten oder rohen?" },
-    { "role": "me", "hint_zh": "要熟的", "de": "Gekochten, bitte." },
+    { "role": "me", "hint_zh": "要熟的", "hint_en": "You want cooked", "de": "Gekochten, bitte." },
     { "role": "other", "speaker": "Verkäuferin", "de": "Am Stück oder in Scheiben?" },
-    { "role": "me", "hint_zh": "切成薄片", "de": "In dünnen Scheiben, bitte." },
+    { "role": "me", "hint_zh": "切成薄片", "hint_en": "Thinly sliced", "de": "In dünnen Scheiben, bitte." },
     { "role": "other", "speaker": "Verkäuferin", "de": "Sonst noch etwas?" },
-    { "role": "me", "hint_zh": "不用了，就这些", "de": "Nein danke, das war's." }
+    { "role": "me", "hint_zh": "不用了，就这些", "hint_en": "No thanks, that's all", "de": "Nein danke, das war's." }
   ]
 }

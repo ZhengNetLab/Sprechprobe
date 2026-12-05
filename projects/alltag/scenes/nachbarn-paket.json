@@ -1,14 +1,17 @@
 {
   "id": "nachbarn-paket",
   "title": "Nachbarn · 取快递",
+  "title_en": "Nachbarn · Picking up a parcel",
   "context_zh": "你不在家时来了快递，通知单上说包裹放在楼上 Huber 太太家，你去敲门取。",
+  "context_en": "A parcel came while you were out. The delivery note says it's with Mrs. Huber upstairs, so you knock on her door.",
   "focus_zh": "去邻居家取快递",
+  "focus_en": "Collecting a parcel from a neighbor",
   "lines": [
-    { "role": "me", "hint_zh": "说明来意", "de": "Ich glaube, Sie haben ein Paket für mich angenommen." },
+    { "role": "me", "hint_zh": "说明来意", "hint_en": "Say why you're here", "de": "Ich glaube, Sie haben ein Paket für mich angenommen." },
     { "role": "other", "speaker": "Frau Huber", "de": "Ach ja, richtig. Warten Sie, ich hole es schnell." },
     { "role": "other", "speaker": "Frau Huber", "de": "So, bitte schön. Hier ist es." },
-    { "role": "me", "hint_zh": "道谢", "de": "Vielen Dank, das ist sehr nett von Ihnen." },
+    { "role": "me", "hint_zh": "道谢", "hint_en": "Thank her", "de": "Vielen Dank, das ist sehr nett von Ihnen." },
     { "role": "other", "speaker": "Frau Huber", "de": "Ach, das mache ich doch gern." },
-    { "role": "me", "hint_zh": "说她有需要也可以找你", "de": "Sagen Sie einfach Bescheid, wenn Sie mal was brauchen." }
+    { "role": "me", "hint_zh": "说她有需要也可以找你", "hint_en": "Tell her to come to you if she ever needs anything", "de": "Sagen Sie einfach Bescheid, wenn Sie mal was brauchen." }
   ]
 }

@@ -1,13 +1,16 @@
 {
   "id": "bewerbung-warum-deutschland",
   "title": "Vorstellungsgespräch · 为什么来德国、慕尼黑",
+  "title_en": "Vorstellungsgespräch · Why Germany, why Munich",
   "context_zh": "面试官问你为什么选择德国，又问为什么偏偏是慕尼黑。",
+  "context_en": "The interviewer asks why you chose Germany, and then why Munich in particular.",
   "focus_zh": "说明为什么选德国和慕尼黑",
+  "focus_en": "Explaining why you chose Germany and Munich",
   "lines": [
     { "role": "other", "speaker": "Interviewer", "de": "Warum haben Sie sich eigentlich für Deutschland entschieden?" },
-    { "role": "me", "hint_zh": "原因之一：开放包容", "de": "Ich finde Deutschland sehr weltoffen." },
+    { "role": "me", "hint_zh": "原因之一：开放包容", "hint_en": "One reason: it's open and tolerant", "de": "Ich finde Deutschland sehr weltoffen." },
     { "role": "other", "speaker": "Interviewer", "de": "Und warum gerade München?" },
-    { "role": "me", "hint_zh": "半开玩笑地说个私人原因", "de": "Ehrlich gesagt bin ich auch ein großer Bayern-Fan." },
+    { "role": "me", "hint_zh": "半开玩笑地说个私人原因", "hint_en": "Give a personal reason, half joking", "de": "Ehrlich gesagt bin ich auch ein großer Bayern-Fan." },
     { "role": "other", "speaker": "Interviewer", "de": "Na, dann sind Sie hier ja genau richtig!" }
   ]
 }

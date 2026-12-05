@@ -7,10 +7,10 @@ import { dayStart } from '../scheduler.ts';
 import type { Settings } from '../settings.ts';
 import { lineAudio } from '../audio.ts';
 import * as player from '../player.ts';
-import { h } from '../dom.ts';
+import { contentText, h } from '../dom.ts';
 import { icon } from '../icons.ts';
 import { pageShell } from './page.ts';
-import { msg, setLabel, t, uiLanguage } from '../i18n.ts';
+import { msg, setLabel, t, titleOf, uiLanguage } from '../i18n.ts';
 
 function time(d: Date): string {
   return d.toLocaleTimeString(uiLanguage(), { hour: '2-digit', minute: '2-digit' });
@@ -50,9 +50,7 @@ function scriptView(project: ProjectData, scene: Scene, settings: Settings): HTM
       text,
     );
     if (line.role === 'me' && line.hint_zh) {
-      const hint = h('span', 'script-hint', line.hint_zh);
-      hint.lang = 'zh-CN';
-      item.append(hint);
+      item.append(contentText('span', 'script-hint', line.hint_zh, line.hint_en));
     }
     if (audio) {
       const playBtn = h('button', 'script-play', icon('play'));
@@ -90,7 +88,12 @@ export function scenesPage(project: ProjectData, scheduler: Scheduler, settings:
     const head = h(
       'button',
       'scene-head',
-      h('div', 'scene-main', h('div', 'scene-title', scene.title), h('div', 'scene-context', scene.focus_zh)),
+      h(
+        'div',
+        'scene-main',
+        contentText('div', 'scene-title', scene.title, scene.title_en),
+        contentText('div', 'scene-context', scene.focus_zh, scene.focus_en),
+      ),
       h('div', 'scene-side', statusChip(statuses[i], now), h('span', 'scene-count', msg('myLines', { count: mine }))),
       h('span', 'scene-chevron', icon('down')),
     );
@@ -112,5 +115,5 @@ export function scenesPage(project: ProjectData, scheduler: Scheduler, settings:
     list.append(item);
   });
 
-  return pageShell(project.title, onBack, h('h1', 'display-title', msg('scenes')), summary, scenes.length ? list : h('p', 'empty', msg('noScenes')));
+  return pageShell(() => titleOf(project), onBack, h('h1', 'display-title', msg('scenes')), summary, scenes.length ? list : h('p', 'empty', msg('noScenes')));
 }

@@ -1,6 +1,6 @@
 // Library (home screen): the projects on this phone and the ones that can be
 // added. Tap an added project to practise it; projects are only downloaded
-// or updated when you tap 添加 or 同步 (no automatic syncing).
+// or updated when you tap Add or Sync (no automatic syncing).
 import type { Store } from '../db.ts';
 import type { Catalog, CatalogEntry, ProjectData } from '../project.ts';
 import type { Settings } from '../settings.ts';
@@ -9,7 +9,7 @@ import { addProject, fetchCatalog, removeProject, savedCatalog } from '../conten
 import { button, h } from '../dom.ts';
 import { icon, iconButton } from '../icons.ts';
 import { syncControl } from './sync.ts';
-import { msg, sceneCount, setLabel, setText, t, uiLanguage } from '../i18n.ts';
+import { descriptionOf, msg, sceneCount, setLabel, setText, t, titleOf, uiLanguage } from '../i18n.ts';
 import type { LocalizedText } from '../i18n.ts';
 
 export interface LibraryOptions {
@@ -40,29 +40,29 @@ async function addedCard(project: ProjectData, opts: LibraryOptions, rerender: (
   const scheduler = await createScheduler(project.scenes, opts.settings, opts.store);
   const due = scheduler.remaining();
   const open = () => opts.onOpenProject(project.id);
-  const title = button(project.title, 'project-open', open);
+  const title = button(() => titleOf(project), 'project-open', open);
   const start = arrowButton(msg('startPractice'), open);
-  setLabel(start, 'aria-label', () => `${t('startPractice')} · ${project.title}`);
+  setLabel(start, 'aria-label', () => `${t('startPractice')} · ${titleOf(project)}`);
   const badge = due > 0
     ? h('p', 'project-due', h('strong', '', msg('dueToday')), h('span', '', () => sceneCount(due)))
     : h('p', 'project-due', msg('doneForToday'));
   const radio = arrowButton(msg('radio'), () => opts.onOpenRadio(project.id));
-  setLabel(radio, 'aria-label', () => `${t('radio')} · ${project.title}`);
+  setLabel(radio, 'aria-label', () => `${t('radio')} · ${titleOf(project)}`);
   const remove = button(msg('remove'), 'link-button', async () => {
-    const ok = confirm([t('removeProject', { title: project.title }), t('removeProjectDetail')].join('\n\n'));
+    const ok = confirm([t('removeProject', { title: titleOf(project) }), t('removeProjectDetail')].join('\n\n'));
     if (!ok) return;
     remove.disabled = true;
     await removeProject(opts.store, project.id);
     opts.onContentChanged();
     rerender();
   });
-  setLabel(remove, 'aria-label', () => `${t('remove')} · ${project.title}`);
+  setLabel(remove, 'aria-label', () => `${t('remove')} · ${titleOf(project)}`);
   return h(
     'li',
     'project-card project-added',
     h('p', 'project-meta', () => sceneCount(project.scenes.length)),
     h('h3', 'project-title', title),
-    project.description ? h('p', 'project-desc', project.description) : '',
+    project.description ? h('p', 'project-desc', () => descriptionOf(project)) : '',
     h('div', due > 0 ? 'project-today' : 'project-today project-today-done', badge, start),
     h('div', 'project-actions', project.scenes.length ? radio : '', remove),
   );
@@ -82,7 +82,7 @@ function availableCard(entry: CatalogEntry, opts: LibraryOptions, rerender: () =
       console.error(e);
       add.disabled = false;
       setText(add, msg('retry'));
-      alert(t('projectDownloadFailed', { title: entry.title }));
+      alert(t('projectDownloadFailed', { title: titleOf(entry) }));
     }
   });
   return h(
@@ -91,8 +91,8 @@ function availableCard(entry: CatalogEntry, opts: LibraryOptions, rerender: () =
     h(
       'div',
       'project-info',
-      h('h3', 'project-title', entry.title),
-      entry.description ? h('p', 'project-desc', entry.description) : '',
+      h('h3', 'project-title', () => titleOf(entry)),
+      entry.description ? h('p', 'project-desc', () => descriptionOf(entry)) : '',
       h('p', 'project-meta', () => `${sceneCount(entry.sceneCount)} · ${megabytes(entry.voiceBytes?.[opts.settings.myVoice] ?? entry.audioBytes)}`),
     ),
     add,
@@ -121,7 +121,7 @@ export async function libraryPage(opts: LibraryOptions): Promise<HTMLElement> {
   root.append(header, body);
 
   async function fill(): Promise<void> {
-    const added = (await opts.store.getProjects()).sort((a, b) => a.title.localeCompare(b.title, uiLanguage()));
+    const added = (await opts.store.getProjects()).sort((a, b) => titleOf(a).localeCompare(titleOf(b), uiLanguage()));
     let catalog: Catalog | undefined = await savedCatalog(opts.store);
     let catalogProblem: LocalizedText | undefined;
     if (!catalog) {

@@ -1,13 +1,16 @@
 {
   "id": "restaurant-bezahlen",
   "title": "Restaurant · 结账",
+  "title_en": "Restaurant · Paying the bill",
   "context_zh": "吃完了，你请朋友，一起付；账单 38,60 欧，你想凑个整数给小费。",
+  "context_en": "You've finished eating and you're treating your friend, so it's one bill. It comes to €38.60, and you want to round up as a tip.",
   "focus_zh": "一起付、凑整给小费",
+  "focus_en": "Paying together and rounding up for the tip",
   "lines": [
-    { "role": "me", "hint_zh": "说要结账", "de": "Wir möchten bitte zahlen." },
+    { "role": "me", "hint_zh": "说要结账", "hint_en": "Ask for the bill", "de": "Wir möchten bitte zahlen." },
     { "role": "other", "speaker": "Kellnerin", "de": "Zusammen oder getrennt?" },
     { "role": "me", "de": "Zusammen, ich lade ihn ein." },
     { "role": "other", "speaker": "Kellnerin", "de": "Das macht dann 38,60 Euro." },
-    { "role": "me", "hint_zh": "凑到 42 欧", "de": "Machen Sie 42." }
+    { "role": "me", "hint_zh": "凑到 42 欧", "hint_en": "Round it up to 42 euros", "de": "Machen Sie 42." }
   ]
 }

@@ -1,15 +1,18 @@
 {
   "id": "bewerbung-telefon-nicht-verstanden",
   "title": "Headhunter-Anruf · 听不清",
+  "title_en": "Headhunter-Anruf · Didn't catch that",
   "context_zh": "猎头打电话来，信号不好，她说得又快，你一时没听懂。",
+  "context_en": "A recruiter calls. The line is bad and she talks fast, so you don't catch what she says.",
   "focus_zh": "请对方重复、放慢、换英语",
+  "focus_en": "Asking someone to repeat, slow down or switch to English",
   "lines": [
     { "role": "other", "speaker": "Personalberaterin", "de": "Hallo, hier ist Lisa Berger von der Personalberatung Keller, ich rufe wegen Ihrer Bewerbung an." },
-    { "role": "me", "hint_zh": "没听清，请她再说一遍", "de": "Entschuldigung, können Sie das bitte wiederholen?" },
+    { "role": "me", "hint_zh": "没听清，请她再说一遍", "hint_en": "You didn't catch it; ask her to say it again", "de": "Entschuldigung, können Sie das bitte wiederholen?" },
     { "role": "other", "speaker": "Personalberaterin", "de": "Natürlich. Lisa Berger, Personalberatung Keller. Es geht um eine Stelle als Data Scientist in München." },
-    { "role": "me", "hint_zh": "请她说慢一点", "de": "Könnten Sie bitte etwas langsamer sprechen?" },
+    { "role": "me", "hint_zh": "请她说慢一点", "hint_en": "Ask her to speak more slowly", "de": "Könnten Sie bitte etwas langsamer sprechen?" },
     { "role": "other", "speaker": "Personalberaterin", "de": "Klar, gerne. Haben Sie gerade ein paar Minuten Zeit?" },
-    { "role": "me", "hint_zh": "可以，但问能不能换成英语", "de": "Ja. Können wir vielleicht auf Englisch weitersprechen?" },
+    { "role": "me", "hint_zh": "可以，但问能不能换成英语", "hint_en": "Say yes, but ask if you could switch to English", "de": "Ja. Können wir vielleicht auf Englisch weitersprechen?" },
     { "role": "other", "speaker": "Personalberaterin", "de": "Selbstverständlich, kein Problem." }
   ]
 }

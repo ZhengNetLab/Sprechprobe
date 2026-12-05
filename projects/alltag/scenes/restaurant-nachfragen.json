@@ -1,10 +1,13 @@
 {
   "id": "restaurant-nachfragen",
   "title": "Restaurant · 再要一杯",
+  "title_en": "Restaurant · Another one, please",
   "context_zh": "吃到一半，你的 Spezi 喝完了，想再要一杯。",
+  "context_en": "Halfway through the meal you've finished your Spezi and want another.",
   "focus_zh": "中途向服务员再要一杯",
+  "focus_en": "Ordering another drink mid-meal",
   "lines": [
-    { "role": "me", "hint_zh": "叫服务员", "de": "Entschuldigung!" },
+    { "role": "me", "hint_zh": "叫服务员", "hint_en": "Get the server's attention", "de": "Entschuldigung!" },
     { "role": "other", "speaker": "Kellnerin", "de": "Ja, bitte?" },
     { "role": "me", "de": "Noch einmal das Gleiche, bitte." },
     { "role": "other", "speaker": "Kellnerin", "de": "Gerne. Schmeckt es Ihnen?" },

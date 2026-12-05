@@ -1,13 +1,16 @@
 {
   "id": "nachbarn-treppenhaus",
   "title": "Nachbarn · 楼道寒暄",
+  "title_en": "Nachbarn · Chatting in the stairwell",
   "context_zh": "你在楼道里碰到住楼上的 Huber 太太，她跟你聊起天气。",
+  "context_en": "You run into Mrs. Huber from upstairs in the stairwell, and she starts talking about the weather.",
   "focus_zh": "回应邻居的天气寒暄",
+  "focus_en": "Responding to a neighbor's small talk about the weather",
   "lines": [
     { "role": "other", "speaker": "Frau Huber", "de": "Grüß Gott! Heute ist es aber kalt, gell?" },
     { "role": "me", "de": "Ja, richtig kalt heute." },
     { "role": "other", "speaker": "Frau Huber", "de": "Und am Wochenende soll es sogar schneien, habe ich gehört." },
-    { "role": "me", "hint_zh": "说你很期待", "de": "Darauf freue ich mich schon." },
+    { "role": "me", "hint_zh": "说你很期待", "hint_en": "Say you're looking forward to it", "de": "Darauf freue ich mich schon." },
     { "role": "other", "speaker": "Frau Huber", "de": "Na, dann passen Sie aber auf, dass Sie nicht ausrutschen!" },
     { "role": "me", "de": "Danke, ich passe auf." }
   ]

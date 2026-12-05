@@ -1,8 +1,8 @@
 {
-  "name": "Sprechprobe · 德语对台词",
+  "name": "Sprechprobe · German speaking practice",
   "short_name": "Sprechprobe",
-  "description": "用记忆曲线排期的德语语音对台词训练器",
-  "lang": "zh-CN",
+  "description": "Practice speaking German through short dialogues, scheduled with spaced repetition",
+  "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

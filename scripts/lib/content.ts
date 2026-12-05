@@ -18,7 +18,7 @@ export interface BuiltContent {
 
 export function buildContent(root: string): BuiltContent {
   const { projects, errors } = loadProjects(root);
-  if (errors.length > 0) throw new Error(`projects/ 校验失败：\n  - ${errors.join('\n  - ')}`);
+  if (errors.length > 0) throw new Error(`projects/ failed validation:\n  - ${errors.join('\n  - ')}`);
 
   const audioDir = join(root, 'audio');
   const manifestPath = join(audioDir, 'manifest.json');
@@ -39,7 +39,9 @@ export function buildContent(root: string): BuiltContent {
     const body = {
       id: p.id,
       title: p.meta.title,
+      title_en: p.meta.title_en,
       description: p.meta.description ?? '',
+      description_en: p.meta.description_en ?? '',
       scenes: p.scenes,
       audio: audioMap,
     };
@@ -62,7 +64,9 @@ export function buildContent(root: string): BuiltContent {
     catalog.projects.push({
       id: p.id,
       title: data.title,
+      title_en: data.title_en,
       description: data.description,
+      description_en: data.description_en,
       version,
       sceneCount: p.scenes.length,
       audioBytes: bytes(audioFilesOf(data)),
@@ -71,7 +75,7 @@ export function buildContent(root: string): BuiltContent {
   }
 
   if (missing.length > 0) {
-    throw new Error(`这些场景或文件缺少音频，先运行 npm run audio：\n  - ${missing.join('\n  - ')}`);
+    throw new Error(`These scenes or files have no audio yet. Run npm run audio first:\n  - ${missing.join('\n  - ')}`);
   }
   json.set('catalog.json', JSON.stringify(catalog));
   return { json, audio };
