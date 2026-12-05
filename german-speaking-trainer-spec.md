@@ -1,236 +1,243 @@
-# 德语语音对台词训练器 · 项目规格 v1.4
+# German Speaking Trainer · Project Spec v1.5
 
-> 由30轮问答确定（2026-11-26），同日补充录音对比、聊天式界面和项目定位；v1.4 加入按规划预写场景和场景生产流水线。本文件是用 Claude Code 搭建和维护训练器的依据。
+> Settled through 30 rounds of questions and answers (2026-11-26). Recording comparison, the chat-style interface and the project's positioning were added the same day. v1.4 added pre-planned scenes and the scene production pipeline; v1.5 added English text alongside the Chinese. This file is the basis for building and maintaining the trainer with Claude Code.
 
-## 1. 定位与目标
+## 1. Positioning and goals
 
-### 1.1 一句话定位
+### 1.1 In one sentence
 
-> **一个用记忆曲线排期的语音对台词训练器：把我在慕尼黑真实要用的对话写成短剧本，用聊天的形式反复演练，直到张口就来。**
+> **A spaced-repetition trainer for running spoken lines: the conversations I actually need in Munich, written as short scripts and rehearsed as voice chats until they come out without thinking.**
 
-拆开来看，每个词都对应一项设计决定：
+Each part of that sentence maps to a design decision:
 
-| 定位里的词 | 对应的设计 | 见 |
+| Part of the sentence | Design | See |
 |---|---|---|
-| 用记忆曲线排期 | FSRS，以整个场景为复习单位 | §5 |
-| 语音对台词 | 对方按剧本发语音，我按住说话录音，再和标准音频对比 | §4 |
-| 真实要用的对话 | 按规划预写各领域的场景，生活中真实卡住的时刻随时补进来 | §2、§3 |
-| 短剧本 | 线性脚本，只写核心时刻，每个场景我一般说 3–5 句 | §2 |
-| 聊天的形式 | 语音气泡式界面 | §4、§9 |
-| 张口就来 | 只练提取，整块背，不教新知识、不讲语法 | §1.3、§2 |
+| Spaced repetition | FSRS, with the whole scene as the unit of review | §5 |
+| Running spoken lines | The other side sends scripted voice messages; I hold to speak and record, then compare with the reference audio | §4 |
+| Conversations I actually need | Scenes written ahead of time from a plan, plus real moments where I got stuck, added as they happen | §2, §3 |
+| Short scripts | Linear scripts covering only the core moment; I usually say 3–5 lines per scene | §2 |
+| Voice chats | Voice-bubble chat interface | §4, §9 |
+| Without thinking | Retrieval practice only, memorized as whole chunks; no new material, no grammar | §1.3, §2 |
 
-### 1.2 它是什么，不是什么
+### 1.2 What it is and isn't
 
-- **是**：一个陪我按剧本对台词的搭档。对方只说剧本里的固定台词，我练到能在真实场景里脱口而出。
-- **不是**：
-  - AI 陪练：运行时没有 AI，不即兴，不评判我说得好坏（只做自评）
-  - 课程或教材：不教新词、不讲语法；场景虽按规划预写，但只为练开口，不成体系地教
-  - 听力训练：听力另行练习
-  - 卡片软件：复习的是一段对话，不是一张卡
+- **It is** a partner who runs lines with me from a script. The other side only says the fixed lines in the script, and I practice until I can say mine without hesitation in real life.
+- **It isn't**:
+  - An AI conversation partner: there's no AI at runtime, no improvising, and no judging how well I spoke (self-rating only)
+  - A course or textbook: it doesn't teach new words or grammar. Scenes are planned ahead, but only to get me speaking, not to teach systematically
+  - Listening practice: that happens elsewhere
+  - Flashcard software: what gets reviewed is a conversation, not a card
 
-### 1.3 目标
+### 1.3 Goals
 
-- **核心瓶颈**：提取慢（意思有，词和句子出不来）。
-- **验收标准**
-  - 生活办事（买药、办事、电话预约、应付上门推销等）全程不切英语
-  - 能用德语完成面试自我介绍和简单问答
-- **覆盖的工作德语**：同事社交（闲聊、午饭、周末）、半正式沟通（会上表态、电话、简单邮件口吻）、求职面试。
-- **不在范围内**：听力训练、语法讲解、巴伐利亚方言。
+- **Core bottleneck**: slow retrieval (I know what I want to say, but the words and sentences don't come).
+- **Success criteria**
+  - Get through everyday errands (the pharmacy, admin, booking appointments by phone, dealing with door-to-door sales, etc.) without switching to English
+  - Give a self-introduction and handle simple questions in a job interview in German
+- **Work German covered**: socializing with colleagues (chatting, lunch, weekends), semi-formal communication (speaking up in meetings, phone calls, the tone of simple emails), and job interviews.
+- **Out of scope**: listening practice, grammar explanations, Bavarian dialect.
 
-## 2. 内容原则
+## 2. Content principles
 
-| 项 | 决定 |
+| Item | Decision |
 |---|---|
-| 语言 | 标准德语，不加巴伐利亚说法 |
-| du / Sie | 每句只给该场景最常见的一种 |
-| 准确度 | 能开口优先，不追求说得漂亮 |
-| 句子学法 | 整块背，不拆语法、不做句型替换 |
-| 场景结构 | 线性脚本，无分支 |
-| 场景大小 | 软约束：每个场景我一般说 3–5 句，按内容定；长内容拆成连续的几个场景（`...-1`、`...-2`）。超过 5 句校验时警告，不报错 |
-| 只写核心时刻 | 从关键那句开始、到关键那句结束；打招呼、道谢、再见不写，除非它本身就是要学的 |
-| 独白 | 允许连续几句都是我说（如面试自我介绍），按演员彩排的方式逐句练，每句配 `hint_zh` |
-| 去重 | 我说的每一句在所有项目、所有场景里都必须是新的；对方台词可以重复。通用句（请重复、说慢点、换英语等）全库只出现一次 |
-| 规模 | 第一版约 300 句为软上限，按需扩充 |
-| 内容来源 | **按规划预写**（`docs/scene-plan.md`，按领域排优先级），生活中真实卡住的时刻随时补进来 |
-| 写作细则 | 见仓库根目录 `STYLE.md` |
+| Language | Standard German, no Bavarian expressions |
+| du / Sie | Each line uses only the form most common in that scene |
+| Accuracy | Being able to speak comes first; elegance doesn't matter |
+| How lines are learned | Memorized as whole chunks; no grammar breakdowns or pattern drills |
+| Scene structure | Linear script, no branching |
+| Scene size | Soft limit: I usually say 3–5 lines per scene, depending on the content; long content is split into consecutive scenes (`...-1`, `...-2`). Validation warns above 5 lines but doesn't fail |
+| Only the core moment | Start at the key line and end at the key line; no greetings, thank-yous or goodbyes unless they are what's being learned |
+| Monologues | Several of my lines in a row are allowed (such as an interview self-introduction), practiced line by line like an actor rehearsing, each with a hint |
+| No repeats | Every line I say must be new across all projects and scenes; the other side's lines may repeat. General phrases (please repeat, speak more slowly, switch to English, etc.) appear only once in the whole library |
+| Size | About 300 lines as a soft cap for the first version, expanded as needed |
+| Source of content | **Written ahead from a plan** (`docs/scene-plan.md`, prioritized by topic), plus real moments where I got stuck, added as they happen |
+| Learner-facing language | Contexts, focuses, hints and titles in Chinese and English; the interface language decides which one is shown (§9) |
+| Writing details | See `STYLE.md` in the repository root |
 
-## 3. 内容生产流程（写剧本）
+## 3. Content production (writing scripts)
 
-场景由 Claude Code 按固定流水线生产，命令是 `/new-scenes <领域>`（定义在 `.claude/commands/new-scenes.md`）：
+Claude Code produces scenes through a fixed pipeline, run with `/new-scenes <topic>` (defined in `.claude/commands/new-scenes.md`):
 
-1. **列清单**：从 `docs/scene-plan.md` 取该领域状态为"计划"的场景（一批 5–10 个），对照 `docs/phrase-index.md`（`npm run index` 生成的句库索引）列出要点 → 我确认
-2. **写草稿**：按 `STYLE.md` 写成 JSON，放进 `drafts/<项目id>/`（打包和音频脚本不读这里）
-3. **自动检查**：`npm run validate -- --with-drafts`，草稿和已入库场景一起查重、查长度
-4. **独立审稿**：子代理只看 `STYLE.md`、草稿和句库索引，按审稿清单挑问题，主流程据此修改
-5. **终审**：我逐个通过或提出修改（台词是项目核心，我是最终把关人）
-6. **入库**：移进 `projects/<项目id>/scenes/` → 生成音频 → 打包校验 → commit；我试听后说 push 才 push（push 自动部署），手机上点"同步"
+1. **List**: take a batch of 5–10 scenes in that topic with the status "planned" from `docs/scene-plan.md`, check them against `docs/phrase-index.md` (the phrase index generated by `npm run index`), and list the key points → I approve
+2. **Draft**: write them as JSON following `STYLE.md` and put them in `drafts/<project-id>/` (the build and the audio script don't read this folder)
+3. **Automatic checks**: `npm run validate -- --with-drafts` checks drafts and published scenes together for repeats and length
+4. **Independent review**: a subagent that sees only `STYLE.md`, the drafts and the phrase index looks for problems using the review checklist, and the main process revises accordingly
+5. **Final approval**: I approve each scene or ask for changes (the lines are the heart of the project, so I have the final say)
+6. **Publish**: move into `projects/<project-id>/scenes/` → generate audio → build and validate → commit; push only after I've listened and said to push (pushing deploys automatically), then tap Sync on the phone
 
-生活中真实卡住的时刻，也走同样的流程补进来。已入库的场景要修改，走第 2–6 步。训练器本身不做内容录入。
+Real moments where I got stuck go through the same pipeline. Changes to published scenes go through steps 2–6. The trainer itself has no content editing.
 
-## 4. 训练交互：聊天式对台词
+## 4. Practice: running lines as a chat
 
-一个场景 = 一段语音聊天。对方和我都通过"语音消息"对话。
+One scene = one voice chat. The other side and I talk through voice messages.
 
-### 4.1 画面结构
+### 4.1 Screen layout
 
-- **顶栏**：对方角色名（`speaker`，如 Apothekerin）+ 场景标题；右侧显示今日剩余数量
-- **聊天区**：
-  - 开头一条居中的灰色系统消息：中文情境（`context_zh`）
-  - 对方的语音气泡在左，我的在右
-  - 中文意图提示（`hint_zh`）作为居中的灰色系统消息，出现在我该说话之前
-- **底栏**：随状态切换的操作按钮（见 4.3）
+- **Top bar**: the other side's role name (`speaker`, such as Apothekerin) + the scene title; today's remaining count on the right
+- **Chat area**:
+  - A centered gray system message at the start: the situation (`context_zh` / `context_en`)
+  - The other side's voice bubbles on the left, mine on the right
+  - The hint (`hint_zh` / `hint_en`) appears as a centered gray system message just before it's my turn
+- **Bottom bar**: action buttons that change with the state (see 4.3)
 
-### 4.2 语音气泡
+### 4.2 Voice bubbles
 
-**对方气泡（左）**
-- 显示语音时长（如 3″），**点击播放**，再点停止
-- **长按 → 转文字**：气泡下方展开德语原文，再次长按收起
-- 新消息到达时自动播放一次（设置里可关闭）
+**The other side's bubble (left)**
+- Shows the duration (such as 3″); **tap to play**, tap again to stop
+- **Long press → show text**: the German text expands below the bubble; long press again to collapse
+- Plays once automatically when a new message arrives (can be turned off in Settings)
 
-**我的录音气泡（右）**
-- 按住说话、松开后出现，点击播放我的录音
+**My recording bubble (right)**
+- Appears after I hold to speak and release; tap to play my recording
 
-**标准答案气泡（右，样式和我的录音区分开，如浅色加"标准"标记）**
-- 显示答案后出现，**直接显示德语文字**，并自动播放一次 TTS（设置里可关闭）；点击再播放
-- 长按 → 对比播放：先放我的录音，紧接着放标准音频
+**Reference answer bubble (right, styled differently from my recording, such as lighter with a "reference" label)**
+- Appears when the answer is shown, **with the German text visible right away**, and plays the TTS once automatically (can be turned off in Settings); tap to play again
+- Long press → comparison: plays my recording, immediately followed by the reference audio
 
-### 4.3 一轮的流程（底栏状态）
+### 4.3 One turn (bottom bar states)
 
-| 状态 | 底栏 | 说明 |
+| State | Bottom bar | Notes |
 |---|---|---|
-| 轮到我 | **[按住 说话]**，旁边一个小按钮 **[直接看答案]** | 录音可选 |
-| 已录音 | **[重录]** **[显示答案]** | 重录会替换右侧录音气泡 |
-| 已显示答案 | **[继续]** | 可以随意点各个气泡对比；点继续后对方下一条消息到达 |
-| 场景结束 | **[重来] [吃力] [顺利]** | 整场一个分 |
+| My turn | **[Hold to speak]**, with a small **[Skip to answer]** button beside it | Recording is optional |
+| Recorded | **[Rerecord]** **[Show answer]** | Rerecording replaces my bubble on the right |
+| Answer shown | **[Continue]** | I can tap any bubble to compare; Continue brings the other side's next message |
+| Scene finished | **[Again] [Hard] [Good]** | One rating for the whole scene |
 
-- 如果场景由我先开口，进入后直接是"轮到我"
-- 场景最后一句是我说的话，显示答案后直接进入打分状态；最后一句是对方的话，则对方消息播完后进入打分状态
-- 打分后自动进入下一个场景，**本场景所有录音清空**
+- If I speak first in a scene, it opens in the "my turn" state
+- If the last line is mine, showing the answer goes straight to rating; if the last line is the other side's, rating starts once that message has played
+- After rating, the next scene starts automatically and **all recordings from the scene are cleared**
 
-### 4.4 录音
+### 4.4 Recording
 
-- 用浏览器的 `getUserMedia` + `MediaRecorder`；首次使用需授予麦克风权限；必须 HTTPS（GitHub Pages 满足）
-- 录音**只存在内存里**：不写入 IndexedDB、不上传、不进复习日志；刷新或离开应用后丢失属于预期
-- 不同浏览器录出的格式不同（Android Chrome 多为 webm/opus，iOS Safari 多为 mp4/aac），只在本机回放，不做转码
-- 按住说话时，上滑取消本次录音
-- 同一时间只播一个音频；开始录音时停止正在播放的音频
+- Uses the browser's `getUserMedia` + `MediaRecorder`; needs microphone permission the first time; requires HTTPS (GitHub Pages provides it)
+- Recordings **stay in memory only**: not written to IndexedDB, not uploaded, not in the review log; losing them on refresh or when leaving the app is expected
+- Browsers record in different formats (Android Chrome mostly webm/opus, iOS Safari mostly mp4/aac); they're only played back on the device, with no transcoding
+- While holding to speak, swiping up cancels the recording
+- Only one audio plays at a time; starting a recording stops whatever is playing
 
-### 4.5 其它规则
+### 4.5 Other rules
 
-- 只做自评，不做语音识别、不自动判分
-- 不做免看屏幕模式
-- **新场景**：没有单独的"先学"环节，第一次就按上面的流程走，说不出来就直接看答案；当天内重复（FSRS 学习步）直到"顺利"后进入长期复习
-- **每日新场景数可在设置中调整**；建议同时提供每日复习上限
-- **复习单位只有场景一层**，不做单句复习；某句总卡住时，通过拆场景或改台词解决
+- Self-rating only; no speech recognition and no automatic scoring
+- No eyes-free mode
+- **New scenes**: there's no separate "learn first" step. The first time follows the same flow, and if I can't say it, I look at the answer. It repeats the same day (FSRS learning steps) until I rate it Good, then moves to long-term review
+- **The number of new scenes per day can be changed in Settings**, along with a daily review limit
+- **The scene is the only unit of review**; there's no per-line review. If one line keeps tripping me up, the fix is to split the scene or change the line
 
-## 5. 记忆曲线排期
+## 5. Spaced repetition scheduling
 
-- **FSRS**（建议用 `ts-fsrs` 库）
-- 三档评分映射：重来 → Again，吃力 → Hard，顺利 → Good（不设 Easy）
-- 起步使用默认参数；**本地保留完整复习日志**，积累足够后用自己的数据拟合个人参数
-- 学习步 10 分钟：新场景打"顺利"直接进入长期复习，"重来"/"吃力"当天稍后再练（排期允许提前 20 分钟取用，短时间练习不必干等）
-- 一天从凌晨 4 点算起；默认每日新场景 5 个、复习上限 50 个，可在设置中调整；新场景按 id 顺序引入
-- 修改了台词的场景如何处理进度：待定（见第 10 节）
+- **FSRS** (using the `ts-fsrs` library)
+- Three ratings: Again, Hard, Good (no Easy)
+- Starts with the default parameters; **the full review log is kept locally**, so once there's enough data, personal parameters can be fitted from it
+- 10-minute learning step: a new scene rated Good goes straight to long-term review; Again or Hard bring it back later the same day (the schedule lets scenes come up to 20 minutes early, so short sessions don't have to wait around)
+- A day starts at 4 a.m.; by default 5 new scenes and at most 50 reviews per day, both adjustable in Settings; new scenes are introduced in id order
+- What happens to progress when a scene's lines change: to be decided (see §10)
 
-## 6. 数据接口（剧本格式）
+## 6. Data format (scripts)
 
-场景按**项目**分组（如"德语日常交际""德语工作用语"）。每个项目一个文件夹 `projects/<项目id>/`，内有 `project.json`（`title`、可选 `description`、`order`）和 `scenes/`；每个场景一个 JSON 文件，放在该项目的 `scenes/` 目录。
+Scenes are grouped into **projects** (such as "Everyday German" and "Work German"). Each project has a folder `projects/<project-id>/` containing `project.json` (`title`, `title_en`, optional `description` + `description_en`, `order`) and `scenes/`. Each scene is one JSON file in that project's `scenes/` folder.
 
 ```json
 {
   "id": "apotheke-kopfschmerz",
   "title": "Apotheke · 买头疼药",
+  "title_en": "Apotheke · Buying headache tablets",
   "context_zh": "你头疼，走进药店想买药。",
+  "context_en": "You have a headache and go into a pharmacy to get something for it.",
   "focus_zh": "在药店说要买什么药",
+  "focus_en": "Saying what you need at the pharmacy",
   "lines": [
-    { "role": "me", "hint_zh": "说明来意", "de": "Ich hätte gern etwas gegen Kopfschmerzen." },
+    { "role": "me", "hint_zh": "说明来意", "hint_en": "Say why you're here", "de": "Ich hätte gern etwas gegen Kopfschmerzen." },
     { "role": "other", "speaker": "Apothekerin", "de": "Nehmen Sie sonst noch andere Medikamente?" },
-    { "role": "me", "hint_zh": "没有在吃别的药", "de": "Nein, sonst nehme ich nichts." }
+    { "role": "me", "hint_zh": "没有在吃别的药", "hint_en": "You're not taking anything else", "de": "Nein, sonst nehme ich nichts." }
   ]
 }
 ```
 
-| 字段 | 必填 | 说明 |
+| Field | Required | Notes |
 |---|---|---|
-| `id` | 是 | 唯一，小写连字符；进度按 id 记录 |
-| `title` | 是 | 顶栏和场景列表里显示 |
-| `context_zh` | 是 | 开场的灰色系统消息 |
-| `focus_zh` | 是 | 一句话说明这个场景学什么（15 字以内）；练习时不显示（会泄露答案），显示在场景列表里 |
-| `lines[].role` | 是 | `me` 或 `other` |
-| `lines[].de` | 是 | 德语台词 |
-| `lines[].speaker` | other 时建议 | 角色名，显示在顶栏，也用于选择 TTS 声音 |
-| `lines[].hint_zh` | 否 | 中文意图提示，只在必要时写 |
+| `id` | Yes | Unique, lowercase with hyphens; progress is stored by id |
+| `title` / `title_en` | Yes | Shown in the top bar and the scene list |
+| `context_zh` / `context_en` | Yes | The gray system message at the start |
+| `focus_zh` / `focus_en` | Yes | A short phrase on what the scene teaches (Chinese within 15 characters); not shown while practicing (it would give away the answer), shown in the scene list |
+| `lines[].role` | Yes | `me` or `other` |
+| `lines[].de` | Yes | The German line |
+| `lines[].speaker` | Recommended for `other` | Role name, shown in the top bar and used to pick the TTS voice |
+| `lines[].hint_zh` / `hint_en` | No | The hint, only where needed; the two always come as a pair |
 
-**校验规则**（`npm run validate`，构建前自动运行；加 `-- --with-drafts` 时把 `drafts/` 里的草稿一起检查）分两级：
+The Chinese interface shows the `_zh` fields (and `title`); the German and English interfaces show the `_en` fields. If an English field is missing (for example in a project cached before English existed), the Chinese is shown instead.
 
-- **错误**（校验失败，不能打包）：字段缺失或格式不对；场景 id 在所有项目中重复；至少要有一句 me；两句 me 台词规范化后（转小写、去标点和多余空格）完全相同，不论在哪个项目
-- **警告**（打印出来，不影响通过）：一个场景 me 超过 5 句；me 台词超过 12 个词；两句 me 台词高度相似（词集合重合 ≥ 0.7 或字符相似度 ≥ 0.85）；两个场景的 `focus_zh` 相同
+**Validation** (`npm run validate`, which runs automatically before the build; add `-- --with-drafts` to include the drafts in `drafts/`) has two levels:
 
-音频不写在场景文件里，由脚本根据台词文本自动生成和匹配（见第 7 节）。语音气泡的时长从音频文件读取。
+- **Errors** (validation fails and nothing can be built): missing or malformed fields, including one half of a Chinese/English pair; a scene id repeated in any project; no line with role `me`; two of my lines that are identical after normalizing (lowercase, punctuation and extra spaces removed), in any project
+- **Warnings** (printed, but validation passes): more than 5 of my lines in a scene; a line of mine longer than 12 words; two of my lines that are very similar (word-set overlap ≥ 0.7 or character similarity ≥ 0.85); two scenes with the same `focus_zh`
 
-## 7. 音频
+Audio isn't listed in the scene file; a script generates and matches it from the text of each line (see §7). The voice bubble's duration is read from the audio file.
 
-- **所有台词预先用 TTS 生成**，我的答案和对方台词都有音频
-- 一个生成脚本（Claude Code 运行）：扫描所有项目的场景，为没有音频的台词生成 mp3；码率用 ElevenLabs 输出的 128k，不另做压缩
-- 文件名建议用"声音 + 文本"的哈希，台词一改自动重新生成，旧文件可清理
-- 对方台词只分男女两个声音：女性角色在 `scripts/voices.json` 的 `speakers` 表里配女声 Sarah，男性角色不用配，用默认男声 George。不为每个角色单独挑声音
-- 我的台词男女声各生成一份，设置里选用哪个：男声 Brian、女声 Alice（与对方的声音都不重复，避免混淆）
-- TTS 服务商：**ElevenLabs，模型 `eleven_v4`**（2026-11-26 对比 Gemini、MiniMax 后选定）
+## 7. Audio
 
-## 8. 技术形态
+- **Every line is generated ahead of time with TTS**, both my answers and the other side's lines
+- A generation script (run by Claude Code) scans the scenes in all projects and generates an mp3 for every line without audio, at ElevenLabs' 128k output bitrate with no further compression
+- File names are a hash of "voice + text", so a changed line gets new audio automatically and old files can be cleaned up
+- The other side uses only two voices, one female and one male: female roles get Sarah in the `speakers` table of `scripts/voices.json`; male roles need no entry and use the default George. Roles don't get individually chosen voices
+- My lines are generated in both a male and a female voice, chosen in Settings: Brian (male) and Alice (female), distinct from the other side's voices to avoid confusion
+- TTS provider: **ElevenLabs, model `eleven_v4`** (chosen on 2026-11-26 after comparing Gemini and MiniMax)
 
-- **手机优先**的网页应用（PWA），可添加到主屏幕当 App 用，可离线
-- 内容和代码放在一个 GitHub 仓库，用静态托管（如 GitHub Pages）部署
-- **学习进度只存手机本地**（建议用 IndexedDB），不做云同步
-- 设置里可**导出/导入进度**（JSON 文件，含卡片和复习记录，不含设置和音频）。导入是合并：每个场景保留最近练过的那份，复习记录去重追加，旧备份不会覆盖新进度
-- **项目库**：主界面列出所有项目，按需"添加"到手机（下载该项目的剧本和全部音频）、"移除"（删除剧本和音频，学习记录保留）；每次选一个项目练习，每日上限按项目分别计算
-- **手动同步**：只在点"同步"时联网，下载已添加项目的新场景和音频、删除不再使用的音频，并检查应用新版本；不自动检查
-- 需要麦克风权限
-- 我不手写代码，通过 Claude Code 维护；代码结构要便于 AI 修改
+## 8. Technical form
 
-建议仓库结构：
+- A **mobile-first** web app (PWA) that can be added to the home screen and used offline like an app
+- Content and code live in one GitHub repository, deployed with static hosting (GitHub Pages)
+- **Learning progress is stored only on the phone** (IndexedDB), with no cloud sync
+- Settings can **export and import progress** (a JSON file with cards and review history, without settings or audio). Importing merges: each scene keeps whichever copy was practiced most recently, review records are deduplicated and appended, and an old backup never overwrites newer progress
+- **Project library**: the home screen lists all projects; you "Add" one to the phone when needed (downloading its scripts and all its audio) or "Remove" it (deleting scripts and audio but keeping learning progress). You practice one project at a time, and daily limits apply per project
+- **Manual sync**: the app only goes online when you tap Sync, which downloads new scenes and audio for added projects, deletes audio no longer used, and checks for a new app version; nothing is checked automatically
+- Needs microphone permission
+- I don't write code by hand; everything is maintained through Claude Code, so the code should be easy for AI to change
+
+Repository structure:
 
 ```
-projects/      按项目分组的剧本 JSON
-audio/         生成的 mp3
-scripts/       TTS 生成与校验脚本
-src/           应用代码
+projects/      scene JSON, grouped by project
+audio/         generated mp3s
+scripts/       TTS generation and validation scripts
+src/           app code
 ```
 
-## 9. 界面风格
+## 9. Interface style
 
-- 练习页是**聊天界面**（见第 4 节）：气泡、居中系统消息、底部按住说话
-- 整体保持极简：浅色/深色模式、大按钮、单手可操作；用通用的聊天样式，不照搬任何具体 App 的品牌配色和图标
-- 界面可在设置中切换中文、Deutsch 或 English，语言选择保存在本机。项目名称、剧本和提示按原文显示。
-- 主界面是项目库（见 §8）；其它页面：项目内的场景列表、设置（每日新场景数、复习上限、对方语音和标准答案是否自动播放、我的声音男/女、同步、进度导出/导入）
+- The practice page is a **chat interface** (see §4): bubbles, centered system messages, hold to speak at the bottom
+- Minimal overall: light and dark mode, big buttons, usable with one hand; a generic chat style that doesn't copy any particular app's brand colors or icons
+- The interface language can be set to 中文, Deutsch or English in Settings and is saved on the device. On first launch it follows the browser's language (Chinese, German, otherwise English). Project names, scene titles, contexts and hints appear in Chinese in the Chinese interface and in English in the German and English interfaces; the German lines are always shown as written.
+- The home screen is the project library (see §8); the other pages are the scene list within a project, and Settings (new scenes per day, review limit, whether the other side's audio and reference answers autoplay, male/female voice for my lines, sync, progress export/import)
 
-## 10. 待定事项
+## 10. Open questions
 
-- 托管方式是否就用 GitHub Pages
-- 修改已学场景的台词后：保留进度还是重置
-- 何时、用多少复习记录来拟合 FSRS 个人参数
-- 在自己手机上实测：添加到主屏幕后，麦克风权限是否每次启动都要重新授予
-- 实测长按和按住说话手势是否和浏览器自带的长按菜单（复制、选中文字）冲突，需要禁用
+- Whether to stay on GitHub Pages for hosting
+- After changing the lines of a scene already being learned: keep or reset its progress
+- When, and with how much review history, to fit personal FSRS parameters
+- Test on my own phone whether microphone permission has to be granted again on every launch after adding to the home screen
+- Test whether long press and hold-to-speak clash with the browser's own long-press menu (copy, select text) and need to be disabled
 
-## 附：决策变更记录
+## Appendix: decision log
 
-- 最初考虑 Anki 卡组 → 改为自建训练器（Anki 无法容纳连续的场景脚本，AI 角色扮演又不可重复）
-- 最初定"单句 + 场景两层记忆曲线" → 改为**只有场景一层**，用缩小场景代替单句复习
-- 场景长度从 4–6 个来回 → 压缩为**最多 3 轮**
-- 训练器内置收件箱 → 取消，内容在与 Claude 的对话中生成
-- 场景压到 3 轮后重新评估 Anki + 逐句揭晓模板 → 仍然自建（音频控制别扭，且无法加录音对比）
-- 新增**录音对比**：每句可录音，与 TTS 对比播放，换场景自动清空
-- 界面从卡片式改为**聊天式**：双方以语音消息对话，长按对方语音转文字，结束时显示打分按钮
-- 确定项目定位：**用记忆曲线排期的语音对台词训练器**（不是 AI 陪练、不是教材、不是卡片软件）
-- TTS 选定 ElevenLabs `eleven_v4`；我的声音可在设置里选男声（Brian）或女声（Alice），每句我的台词生成两份音频
-- 新增**项目库**：内容按项目组织（首个项目"德语日常交际"），主界面选项目练习；内容与应用分开发布，手机只下载已添加的项目，**只手动同步**
-- 考虑过提供 64k 音频选项 → 不做，直接用 v4 生成的 128k
-- （v1.4）内容来源从"只来自真实卡住的时刻"→ **按规划预写**（`docs/scene-plan.md`），真实卡点照样随时补
-- （v1.4）场景长度"me 最多 3 句"的硬上限 → **软约束**：一般 3–5 句，超过 5 句只警告；长内容拆成连续场景
-- （v1.4）允许**独白**（连续多句 me），每句配 `hint_zh`；场景只写核心时刻，不写寒暄告别
-- （v1.4）**我的台词全库不重复**（对方台词可重复），校验时查重；新增必填字段 `focus_zh`；校验分"错误""警告"两级
-- （v1.4）新增场景生产流水线：`STYLE.md`、`drafts/` 草稿区、`npm run index` 句库索引、`/new-scenes` 命令
-- （v1.4）对方角色不再逐个配声音，只按男女用 George / Sarah
-- （v1.4）领域优先级：购物 → 日常社交 → 求职面试 → 餐饮 → 医疗（求职面试较难，放到第三批）
-- 进度导出/导入从"待定"→ **做了**：文件导出、导入时合并而不是覆盖
-- 手机只下载设置里选中声音的我的台词音频（省空间）；切换声音后点同步补下载，已下载的另一个声音不删
+- First considered an Anki deck → built a custom trainer instead (Anki can't hold continuous scene scripts, and AI role-play isn't repeatable)
+- First planned "two levels of spaced repetition: single lines + scenes" → **scenes only**, using smaller scenes instead of per-line review
+- Scene length went from 4–6 exchanges → **at most 3 turns**
+- A built-in inbox in the trainer → dropped; content is created in conversations with Claude
+- After cutting scenes to 3 turns, reconsidered Anki with a line-by-line reveal template → still custom (audio control is awkward, and recording comparison isn't possible)
+- Added **recording comparison**: every line can be recorded and compared with the TTS; recordings clear when the scene changes
+- Interface changed from cards to **chat**: both sides talk in voice messages, long press on the other side's audio shows the text, and the rating buttons appear at the end
+- Settled the positioning: **a spaced-repetition trainer for running spoken lines** (not an AI conversation partner, not a textbook, not flashcard software)
+- Chose ElevenLabs `eleven_v4` for TTS; my voice can be male (Brian) or female (Alice) in Settings, so each of my lines gets two audio files
+- Added the **project library**: content is organized by project (the first being "Everyday German") and chosen on the home screen; content and app are published separately, the phone downloads only added projects, and **sync is manual only**
+- Considered offering a 64k audio option → not doing it; using v4's 128k output directly
+- (v1.4) Source of content changed from "only real moments where I got stuck" → **written ahead from a plan** (`docs/scene-plan.md`), with real sticking points still added as they happen
+- (v1.4) The hard limit of "at most 3 lines of mine" → a **soft limit**: usually 3–5, with only a warning above 5; long content is split into consecutive scenes
+- (v1.4) **Monologues** (several of my lines in a row) are allowed, each with a hint; scenes cover only the core moment, without greetings or goodbyes
+- (v1.4) **My lines never repeat in the library** (the other side's may), checked by validation; new required field `focus_zh`; validation split into errors and warnings
+- (v1.4) Added the scene production pipeline: `STYLE.md`, the `drafts/` area, the `npm run index` phrase index and the `/new-scenes` command
+- (v1.4) The other side's roles no longer get individual voices, just George / Sarah by gender
+- (v1.4) Topic priority: shopping → socializing → job interviews → eating out → health (job interviews are harder, so they're in the third batch)
+- Progress export/import moved from "to be decided" → **done**: export to a file, and import merges instead of overwriting
+- The phone downloads my lines' audio only in the voice chosen in Settings (to save space); after switching voices, Sync fetches the missing audio, and the other voice's files aren't deleted
+- (v1.5) **English alongside Chinese**: every learner-facing field (titles, contexts, focuses, hints, project names and descriptions) has an English version, shown in the German and English interfaces; the interface language defaults to the browser's language; docs, code comments and script output are in English

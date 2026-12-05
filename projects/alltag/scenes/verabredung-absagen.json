@@ -1,12 +1,15 @@
 {
   "id": "verabredung-absagen",
   "title": "Verabredung · 婉拒、改时间",
+  "title_en": "Verabredung · Saying no and rescheduling",
   "context_zh": "Jonas 约你周五晚上看电影，可你那天已经有安排了。",
+  "context_en": "Jonas asks you to a movie on Friday night, but you already have plans.",
   "focus_zh": "婉拒并约别的时间",
+  "focus_en": "Turning down an invitation and suggesting another time",
   "lines": [
     { "role": "other", "speaker": "Jonas", "de": "Wollen wir am Freitagabend ins Kino gehen?" },
-    { "role": "me", "hint_zh": "婉拒，说明原因", "de": "Am Freitag kann ich leider nicht, da habe ich schon was vor." },
-    { "role": "me", "hint_zh": "问能不能改到下周", "de": "Geht es auch nächste Woche?" },
+    { "role": "me", "hint_zh": "婉拒，说明原因", "hint_en": "Say no politely and give the reason", "de": "Am Freitag kann ich leider nicht, da habe ich schon was vor." },
+    { "role": "me", "hint_zh": "问能不能改到下周", "hint_en": "Ask if next week works", "de": "Geht es auch nächste Woche?" },
     { "role": "other", "speaker": "Jonas", "de": "Klar, wie wäre es mit Dienstag?" },
     { "role": "me", "de": "Dienstag passt mir gut." }
   ]

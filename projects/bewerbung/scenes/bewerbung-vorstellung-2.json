@@ -1,12 +1,15 @@
 {
   "id": "bewerbung-vorstellung-2",
   "title": "Vorstellungsgespräch · 自我介绍 2：研究和技能",
+  "title_en": "Vorstellungsgespräch · Introducing yourself 2: research and skills",
   "context_zh": "自我介绍接着讲：你的研究方向、成果和常用工具。",
+  "context_en": "You continue your introduction: your research areas, publications and the tools you use.",
   "focus_zh": "自我介绍：研究方向和工具",
+  "focus_en": "Introducing yourself: research areas and tools",
   "lines": [
-    { "role": "me", "hint_zh": "研究重点（前两个方向）", "de": "Meine Schwerpunkte sind theoretische Ökonometrie und Causal Inference." },
-    { "role": "me", "hint_zh": "第三个研究方向", "de": "Außerdem beschäftige ich mich mit Netzwerkdaten." },
-    { "role": "me", "hint_zh": "发表情况", "de": "Ich habe in Top-Journals veröffentlicht." },
-    { "role": "me", "hint_zh": "常用的工具", "de": "Ich arbeite mit Python, R und Stata." }
+    { "role": "me", "hint_zh": "研究重点（前两个方向）", "hint_en": "Your research focus (first two areas)", "de": "Meine Schwerpunkte sind theoretische Ökonometrie und Causal Inference." },
+    { "role": "me", "hint_zh": "第三个研究方向", "hint_en": "Your third research area", "de": "Außerdem beschäftige ich mich mit Netzwerkdaten." },
+    { "role": "me", "hint_zh": "发表情况", "hint_en": "Your publications", "de": "Ich habe in Top-Journals veröffentlicht." },
+    { "role": "me", "hint_zh": "常用的工具", "hint_en": "The tools you use", "de": "Ich arbeite mit Python, R und Stata." }
   ]
 }

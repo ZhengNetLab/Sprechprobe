@@ -12,13 +12,16 @@ import type { ManifestLine, MyVoice } from './audio.ts';
 
 export interface CatalogEntry {
   id: string;
+  /** Chinese title; English in title_en (missing in catalogs built before it existed). */
   title: string;
+  title_en?: string;
   description: string;
+  description_en?: string;
   version: string;
   sceneCount: number;
   /** Total size of the project's audio files (both voices of my lines). */
   audioBytes: number;
-  /** Download size with one voice for my lines, for "约 2.3 MB". Missing in catalogs built before it existed. */
+  /** Download size with one voice for my lines, for "about 2.3 MB". Missing in catalogs built before it existed. */
   voiceBytes?: Record<MyVoice, number>;
 }
 
@@ -29,7 +32,9 @@ export interface Catalog {
 export interface ProjectData {
   id: string;
   title: string;
+  title_en?: string;
   description: string;
+  description_en?: string;
   version: string;
   scenes: Scene[];
   /** Per scene id: one entry per line, same order as scene.lines. */

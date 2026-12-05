@@ -1,13 +1,16 @@
 {
   "id": "bewerbung-projekt",
   "title": "Vorstellungsgespräch · 介绍一个研究",
+  "title_en": "Vorstellungsgespräch · A research project",
   "context_zh": "面试官请你简单介绍一个你做过的研究。",
+  "context_en": "The interviewer asks you to briefly describe a research project you've worked on.",
   "focus_zh": "简述一个研究项目",
+  "focus_en": "Summarizing a research project",
   "lines": [
     { "role": "other", "speaker": "Interviewer", "de": "Können Sie uns kurz ein Forschungsprojekt vorstellen?" },
-    { "role": "me", "hint_zh": "说研究的主题", "de": "In einem Projekt ging es um randomisierte Experimente." },
-    { "role": "me", "hint_zh": "说其中有个常见问题", "de": "Da gibt es ein häufiges Problem bei der Causal Inference." },
-    { "role": "me", "hint_zh": "说你的贡献", "de": "Dafür habe ich eine Lösung entwickelt." },
-    { "role": "me", "hint_zh": "说这和公司有什么关系", "de": "Das Problem gibt es auch bei A/B-Tests in Firmen." }
+    { "role": "me", "hint_zh": "说研究的主题", "hint_en": "Say what it was about", "de": "In einem Projekt ging es um randomisierte Experimente." },
+    { "role": "me", "hint_zh": "说其中有个常见问题", "hint_en": "Mention a common problem in that area", "de": "Da gibt es ein häufiges Problem bei der Causal Inference." },
+    { "role": "me", "hint_zh": "说你的贡献", "hint_en": "Say what you contributed", "de": "Dafür habe ich eine Lösung entwickelt." },
+    { "role": "me", "hint_zh": "说这和公司有什么关系", "hint_en": "Say how it relates to the company", "de": "Das Problem gibt es auch bei A/B-Tests in Firmen." }
   ]
 }

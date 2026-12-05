@@ -1,13 +1,16 @@
 {
   "id": "restaurant-bestellen",
   "title": "Restaurant · 点菜、问推荐",
+  "title_en": "Restaurant · Ordering and asking what's good",
   "context_zh": "你在德国餐馆看不太懂菜单，想请服务员推荐。",
+  "context_en": "You can't quite make sense of the menu at a German restaurant and want the server to recommend something.",
   "focus_zh": "点菜和问推荐",
+  "focus_en": "Ordering and asking for a recommendation",
   "lines": [
-    { "role": "me", "hint_zh": "问她今天什么好吃", "de": "Was würden Sie heute empfehlen?" },
+    { "role": "me", "hint_zh": "问她今天什么好吃", "hint_en": "Ask what's good today", "de": "Was würden Sie heute empfehlen?" },
     { "role": "other", "speaker": "Kellnerin", "de": "Der Schweinsbraten mit Knödel ist heute sehr gut." },
-    { "role": "me", "hint_zh": "问那个不认识的配菜是什么", "de": "Was genau ist ein Knödel?" },
+    { "role": "me", "hint_zh": "问那个不认识的配菜是什么", "hint_en": "Ask what that unfamiliar side dish is", "de": "Was genau ist ein Knödel?" },
     { "role": "other", "speaker": "Kellnerin", "de": "Das ist eine Kugel aus Kartoffelteig, typisch bayerisch." },
-    { "role": "me", "hint_zh": "决定点这道", "de": "Gut, den nehme ich." }
+    { "role": "me", "hint_zh": "决定点这道", "hint_en": "Decide to order it", "de": "Gut, den nehme ich." }
   ]
 }

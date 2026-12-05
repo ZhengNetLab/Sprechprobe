@@ -1,8 +1,8 @@
 // FSRS scheduling with the whole scene as the review unit (spec §5).
 //
-// Ratings: 重来 → Again, 吃力 → Hard, 顺利 → Good (no Easy).
-// Learning step is 10 minutes: a new scene rated 顺利 goes straight to
-// long-term review; 重来 / 吃力 bring it back later the same day until 顺利
+// Ratings: Again, Hard, Good (no Easy).
+// Learning step is 10 minutes: a new scene rated Good goes straight to
+// long-term review; Again / Hard bring it back later the same day until Good
 // (spec §4.5). A lapsed review scene relearns the same way.
 //
 // Order of the next scene:

@@ -1,14 +1,17 @@
 {
   "id": "verabredung-einladen",
   "title": "Verabredung · 约人骑车",
+  "title_en": "Verabredung · Asking someone to go cycling",
   "context_zh": "天气不错，你想约 Jonas 周末一起骑车。",
+  "context_en": "The weather is nice, and you want to ask Jonas to go cycling with you this weekend.",
   "focus_zh": "主动约人",
+  "focus_en": "Making plans with someone",
   "lines": [
-    { "role": "me", "hint_zh": "问他周末有没有空", "de": "Hast du am Wochenende Zeit?" },
+    { "role": "me", "hint_zh": "问他周末有没有空", "hint_en": "Ask if he's free this weekend", "de": "Hast du am Wochenende Zeit?" },
     { "role": "other", "speaker": "Jonas", "de": "Ich glaube schon. Was hast du vor?" },
-    { "role": "me", "hint_zh": "说你想去骑车", "de": "Wollen wir zusammen eine Radtour machen?" },
+    { "role": "me", "hint_zh": "说你想去骑车", "hint_en": "Say you'd like to go for a bike ride", "de": "Wollen wir zusammen eine Radtour machen?" },
     { "role": "other", "speaker": "Jonas", "de": "Gute Idee! Wohin denn?" },
-    { "role": "me", "hint_zh": "提议去伊萨尔河边骑", "de": "Zum Beispiel an der Isar entlang." },
+    { "role": "me", "hint_zh": "提议去伊萨尔河边骑", "hint_en": "Suggest riding along the Isar", "de": "Zum Beispiel an der Isar entlang." },
     { "role": "other", "speaker": "Jonas", "de": "Super, da bin ich dabei!" }
   ]
 }

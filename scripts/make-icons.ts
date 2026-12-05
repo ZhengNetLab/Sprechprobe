@@ -9,7 +9,7 @@ import { Resvg } from '@resvg/resvg-js';
 const source = readFileSync(join(import.meta.dirname, 'icon.svg'), 'utf8');
 
 function replaceOnce(svg: string, find: RegExp, replace: string): string {
-  if (!find.test(svg)) throw new Error(`scripts/icon.svg: 找不到 ${find}`);
+  if (!find.test(svg)) throw new Error(`scripts/icon.svg: ${find} not found`);
   return svg.replace(find, replace);
 }
 

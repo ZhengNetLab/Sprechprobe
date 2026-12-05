@@ -1,12 +1,15 @@
 {
   "id": "bewerbung-staerken",
   "title": "Vorstellungsgespräch · 你的优势",
+  "title_en": "Vorstellungsgespräch · Your strengths",
   "context_zh": "面试官问你最大的优势是什么。",
+  "context_en": "The interviewer asks what your greatest strengths are.",
   "focus_zh": "说自己的优势",
+  "focus_en": "Talking about your strengths",
   "lines": [
     { "role": "other", "speaker": "Interviewer", "de": "Was sind Ihre größten Stärken?" },
-    { "role": "me", "hint_zh": "第一点：方法功底", "de": "Ich habe eine solide methodische Ausbildung." },
-    { "role": "me", "hint_zh": "第二点：做事的态度", "de": "Und ich arbeite sehr sorgfältig und genau." },
+    { "role": "me", "hint_zh": "第一点：方法功底", "hint_en": "First: your methods training", "de": "Ich habe eine solide methodische Ausbildung." },
+    { "role": "me", "hint_zh": "第二点：做事的态度", "hint_en": "Second: how you work", "de": "Und ich arbeite sehr sorgfältig und genau." },
     { "role": "other", "speaker": "Interviewer", "de": "Das ist für uns sehr wichtig." }
   ]
 }

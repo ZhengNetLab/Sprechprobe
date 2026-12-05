@@ -6,7 +6,7 @@ import * as player from '../player.ts';
 import type { ProjectData } from '../project.ts';
 import type { Settings } from '../settings.ts';
 import { pageShell } from './page.ts';
-import { msg, setText } from '../i18n.ts';
+import { msg, setText, titleOf } from '../i18n.ts';
 
 type Playback = 'idle' | 'playing' | 'paused' | 'failed';
 const playbackLabel = { idle: 'play', playing: 'pause', paused: 'resume', failed: 'retry' } as const;
@@ -40,7 +40,7 @@ export function radioPage(project: ProjectData, settings: Settings, onBack: () =
   const current = h(
     'div',
     'radio-current',
-    h('p', 'radio-project', project.title),
+    h('p', 'radio-project', () => titleOf(project)),
     title,
     h(
       'div',
@@ -60,7 +60,7 @@ export function radioPage(project: ProjectData, settings: Settings, onBack: () =
 
   function showScene(index: number): void {
     sceneIndex = index;
-    title.replaceChildren(sceneHeading(scenes[index].title));
+    title.replaceChildren(sceneHeading(scenes[index].title, scenes[index].title_en));
     position.textContent = String(index + 1).padStart(2, '0');
   }
 

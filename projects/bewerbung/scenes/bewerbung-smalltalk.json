@@ -1,13 +1,16 @@
 {
   "id": "bewerbung-smalltalk",
   "title": "Vorstellungsgespräch · 开场寒暄",
+  "title_en": "Vorstellungsgespräch · Opening small talk",
   "context_zh": "面试官到前台接你，一边带你去会议室一边和你寒暄。",
+  "context_en": "The interviewer picks you up at reception and makes small talk on the way to the meeting room.",
   "focus_zh": "应对开场寒暄",
+  "focus_en": "Handling small talk at the start",
   "lines": [
     { "role": "other", "speaker": "Interviewer", "de": "Haben Sie gut zu uns gefunden?" },
     { "role": "me", "de": "Ja, ohne Probleme." },
     { "role": "other", "speaker": "Interviewer", "de": "Möchten Sie etwas trinken? Kaffee, Wasser?" },
-    { "role": "me", "hint_zh": "要一杯水", "de": "Gerne ein Glas Wasser, danke." },
+    { "role": "me", "hint_zh": "要一杯水", "hint_en": "You'd like a glass of water", "de": "Gerne ein Glas Wasser, danke." },
     { "role": "other", "speaker": "Interviewer", "de": "Kommt sofort. Nehmen Sie doch schon mal Platz." }
   ]
 }

@@ -1,13 +1,16 @@
 {
   "id": "smalltalk-wetter",
   "title": "Smalltalk · 天气",
+  "title_en": "Smalltalk · The weather",
   "context_zh": "雨下了好几天，今天终于出太阳了。你在楼下碰到 Jonas。",
+  "context_en": "After days of rain, the sun is finally out. You run into Jonas outside your building.",
   "focus_zh": "聊天气",
+  "focus_en": "Chatting about the weather",
   "lines": [
-    { "role": "me", "hint_zh": "感叹今天天气好", "de": "Heute ist echt schönes Wetter, oder?" },
+    { "role": "me", "hint_zh": "感叹今天天气好", "hint_en": "Say what a nice day it is", "de": "Heute ist echt schönes Wetter, oder?" },
     { "role": "other", "speaker": "Jonas", "de": "Ja, endlich! Gestern hat es noch den ganzen Tag geregnet." },
-    { "role": "me", "hint_zh": "感叹这里天气多变", "de": "In München ändert sich das Wetter echt schnell." },
+    { "role": "me", "hint_zh": "感叹这里天气多变", "hint_en": "Say how quickly the weather changes here", "de": "In München ändert sich das Wetter echt schnell." },
     { "role": "other", "speaker": "Jonas", "de": "Typisch München. Morgen soll es schon wieder regnen." },
-    { "role": "me", "hint_zh": "说要趁今天出去", "de": "Dann muss ich heute unbedingt raus." }
+    { "role": "me", "hint_zh": "说要趁今天出去", "hint_en": "Say you have to get out today", "de": "Dann muss ich heute unbedingt raus." }
   ]
 }

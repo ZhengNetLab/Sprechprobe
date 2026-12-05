@@ -1,15 +1,18 @@
 {
   "id": "apotheke-dosierung",
   "title": "Apotheke · 确认用法和剂量",
+  "title_en": "Apotheke · Checking the dosage",
   "context_zh": "药剂师给你拿了胃药，你想问清楚怎么吃。",
+  "context_en": "The pharmacist has handed you something for your stomach, and you want to be clear on how to take it.",
   "focus_zh": "问用法用量",
+  "focus_en": "Asking how to take a medicine",
   "lines": [
     { "role": "other", "speaker": "Apothekerin", "de": "Diese Tabletten helfen gut gegen Magenschmerzen." },
-    { "role": "me", "hint_zh": "问次数", "de": "Wie oft am Tag soll ich die nehmen?" },
+    { "role": "me", "hint_zh": "问次数", "hint_en": "Ask how many times a day", "de": "Wie oft am Tag soll ich die nehmen?" },
     { "role": "other", "speaker": "Apothekerin", "de": "Dreimal täglich eine Tablette." },
-    { "role": "me", "hint_zh": "问什么时候吃", "de": "Vor oder nach dem Essen?" },
+    { "role": "me", "hint_zh": "问什么时候吃", "hint_en": "Ask when to take it", "de": "Vor oder nach dem Essen?" },
     { "role": "other", "speaker": "Apothekerin", "de": "Am besten eine halbe Stunde vor dem Essen." },
-    { "role": "me", "hint_zh": "问能吃几天", "de": "Wie lange darf ich sie nehmen?" },
+    { "role": "me", "hint_zh": "问能吃几天", "hint_en": "Ask how many days you can take it", "de": "Wie lange darf ich sie nehmen?" },
     { "role": "other", "speaker": "Apothekerin", "de": "Höchstens drei, vier Tage. Wenn es dann nicht besser ist, gehen Sie bitte zum Arzt." }
   ]
 }

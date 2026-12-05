@@ -1,12 +1,15 @@
 {
   "id": "bewerbung-vorstellung-1",
   "title": "Vorstellungsgespräch · 自我介绍 1：学历",
+  "title_en": "Vorstellungsgespräch · Introducing yourself 1: education",
   "context_zh": "面试官请你用德语简单介绍一下自己，你先讲学历和经历。",
+  "context_en": "The interviewer asks you to briefly introduce yourself in German. You start with your education and background.",
   "focus_zh": "自我介绍：学历和博士后",
+  "focus_en": "Introducing yourself: PhD and postdoc",
   "lines": [
     { "role": "other", "speaker": "Interviewer", "de": "Können Sie sich bitte kurz auf Deutsch vorstellen?" },
-    { "role": "me", "hint_zh": "答应，引出介绍", "de": "Gerne, ich stelle mich kurz vor." },
-    { "role": "me", "hint_zh": "学历：哪一年、什么博士", "de": "Ich habe 2020 in Ökonometrie promoviert." },
-    { "role": "me", "hint_zh": "之后的经历：多久、做什么、在哪", "de": "Danach war ich drei Jahre Postdoc an einer Universität in China." }
+    { "role": "me", "hint_zh": "答应，引出介绍", "hint_en": "Agree and lead into it", "de": "Gerne, ich stelle mich kurz vor." },
+    { "role": "me", "hint_zh": "学历：哪一年、什么博士", "hint_en": "Education: which year, what PhD", "de": "Ich habe 2020 in Ökonometrie promoviert." },
+    { "role": "me", "hint_zh": "之后的经历：多久、做什么、在哪", "hint_en": "Afterwards: how long, what, and where", "de": "Danach war ich drei Jahre Postdoc an einer Universität in China." }
   ]
 }

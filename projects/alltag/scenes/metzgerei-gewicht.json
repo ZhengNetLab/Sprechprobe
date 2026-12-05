@@ -1,13 +1,16 @@
 {
   "id": "metzgerei-gewicht",
   "title": "Metzgerei · 按重量买肉",
+  "title_en": "Metzgerei · Buying meat by weight",
   "context_zh": "你在肉铺想买牛腱子肉，先问价格，再按重量买。",
+  "context_en": "At the butcher's you want some beef shank. First you ask the price, then you order by weight.",
   "focus_zh": "按重量点肉",
+  "focus_en": "Ordering meat by weight",
   "lines": [
-    { "role": "me", "hint_zh": "问牛腱子肉的价格", "de": "Was kostet das Kilo Rinderwade?" },
+    { "role": "me", "hint_zh": "问牛腱子肉的价格", "hint_en": "Ask the price of beef shank", "de": "Was kostet das Kilo Rinderwade?" },
     { "role": "other", "speaker": "Verkäuferin", "de": "19,90 Euro das Kilo." },
-    { "role": "me", "hint_zh": "要一公斤", "de": "Dann nehme ich ein Kilo." },
+    { "role": "me", "hint_zh": "要一公斤", "hint_en": "You'll take a kilo", "de": "Dann nehme ich ein Kilo." },
     { "role": "other", "speaker": "Verkäuferin", "de": "Es sind 1,1 Kilo geworden. Passt das?" },
-    { "role": "me", "hint_zh": "可以", "de": "Ja, das passt." }
+    { "role": "me", "hint_zh": "可以", "hint_en": "That's fine", "de": "Ja, das passt." }
   ]
 }
