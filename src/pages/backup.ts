@@ -1,4 +1,4 @@
-// The 进度 block on the settings page: export progress to a file and import
+// The Progress block on the settings page: export progress to a file and import
 // it on another device (see src/progress.ts).
 import type { Store } from '../db.ts';
 import { button, h } from '../dom.ts';

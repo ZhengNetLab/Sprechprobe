@@ -1,51 +1,59 @@
-# 场景写作规范
+# Scene writing guide
 
-写新场景、改旧场景都按这份规范来。数据格式见规格 §6，流程见 `.claude/commands/new-scenes.md`。
+Follow this guide when writing new scenes or editing existing ones. The data format is in spec §6; the workflow is in `.claude/commands/new-scenes.md`.
 
-## 场景
+## Scenes
 
-- **只写核心时刻**：从关键的那句开始，到关键的那句结束。打招呼、道谢、再见一律不写，除非这句本身就是要学的内容。
-- **长度**：一般每个场景我说 3–5 句，按内容来定，不硬凑。内容长就拆成连续的几个场景（`...-1`、`...-2`、`...-3`）。超过 5 句时校验会警告。
-- **独白**：可以连续几句都是我说（中间没有对方），用于自我介绍这类内容，像演员彩排一样一句一句练。独白的每句都写 `hint_zh`。
-- `id`：用小写英文或德语转写（ä→ae、ö→oe、ü→ue、ß→ss），加领域前缀，如 `bewerbung-...`、`baeckerei-...`
-- `title`：格式为"地点或对象 · 做什么"，如"Apotheke · 买头疼药"
-- `context_zh`：一行，用第二人称"你……"交代处境
-- `focus_zh`：一句话，15 字以内，写这个场景学什么（如"按重量点肉"）。练习时不显示，只出现在场景列表里
+- **Only the core moment**: start at the key line and end at the key line. Leave out greetings, thank-yous and goodbyes unless that line is itself what the scene teaches.
+- **Length**: usually 3–5 lines of mine per scene, depending on the content. Don't pad. If the content is long, split it into consecutive scenes (`...-1`, `...-2`, `...-3`). Validation warns above 5.
+- **Monologues**: several of my lines in a row (with nothing from the other side in between) are fine for things like a self-introduction. They are practiced line by line, like an actor rehearsing. Every line of a monologue gets a hint.
+- `id`: lowercase English or transliterated German (ä→ae, ö→oe, ü→ue, ß→ss) with a topic prefix, such as `bewerbung-...` or `baeckerei-...`
+- `title` / `title_en`: "place or subject · what you do", with the German place name first, such as "Apotheke · 买头疼药" / "Apotheke · Buying headache tablets"
+- `context_zh` / `context_en`: one line, in the second person ("You…"), setting up the situation
+- `focus_zh` / `focus_en`: a short phrase on what the scene teaches (Chinese within 15 characters, English within about 8 words), such as "按重量点肉" / "Ordering meat by weight". It isn't shown while practicing, only in the scene list.
 
-## 我说的句子（me）
+## Chinese and English text
 
-- **短**：一般不超过 12 个词（超过时校验会警告）
-- **常用**：日常真会这么说；宁可简单，不要漂亮
-- A2–B1 词汇，标准德语，不加巴伐利亚说法
-- 每个意思只给一种说法；du/Sie 按该场合最常见的用法
-- **全库不重复**：我说的每一句在所有项目、所有场景里都必须是新的。"请重复、说慢点、换英语"这类通用句，全库只在最自然的那个场景里出现一次。对方的台词可以重复。
-- **什么算重复**：两句几乎一样、练了学不到新东西才算（如只换了一个名词的同一句式）。意思相近但说法明显不同的两句不算重复，都可以保留。
+- Every learner-facing field comes as a pair: `title`/`title_en`, `context_zh`/`context_en`, `focus_zh`/`focus_en`, `hint_zh`/`hint_en`. Validation fails if one half is missing.
+- Write the English the way a native speaker would put it, not as a word-for-word translation of the Chinese. Keep the same meaning and the same level of detail.
+- Keep German names and terms as they are (Apotheke, Spezi, Mittelstand), and explain them briefly in the context if a learner might not know them.
 
-## 对方的台词（other）
+## My lines (me)
 
-- 写德国人在这个场合的真实说法，可以比我的句子稍复杂
-- 符合慕尼黑的实际情况（面包店、肉铺、Apotheke 里常见的问法）
-- `speaker` 用角色名，如 Verkäuferin、Interviewer
-- **声音**：不用费心配声音。女性角色在 `scripts/voices.json` 的 `speakers` 里填 Sarah；男性角色不用填，自动用默认的 George。不能用"我"的声音（Brian、Alice）
+- **Short**: usually no more than 12 words (validation warns above that)
+- **Common**: what people really say day to day. Simple beats elegant.
+- A2–B1 vocabulary, standard German, no Bavarian expressions
+- One way of saying each thing; du/Sie as is most common in that setting
+- **No repeats in the whole library**: every line of mine must be new across all projects and scenes. General phrases like "please repeat that", "please speak more slowly" and "can we switch to English" appear only once, in the scene where they fit most naturally. The other side's lines may repeat.
+- **What counts as a repeat**: two lines that are nearly the same, so practicing the second teaches nothing new (such as the same pattern with one noun swapped). Two lines with a similar meaning but clearly different wording are not repeats, and both can stay.
 
-## 中文提示（hint_zh）
+## The other side's lines (other)
 
-- 只写意图，不写翻译，也不能用提示泄露答案里的词
-- 只有光看对方台词判断不出该说什么时才写；独白每句都写
+- Write what Germans actually say in that situation. These can be a bit more complex than my lines.
+- Match how things really go in Munich (the usual questions at a bakery, a butcher's or an Apotheke).
+- `speaker` is the role name, such as Verkäuferin or Interviewer.
+- **Voices**: no need to pick voices. Add female roles to `speakers` in `scripts/voices.json` with Sarah; male roles need nothing and use the default George. Never use "my" voices (Brian, Alice).
 
-## 面试场景
+## Hints (hint_zh / hint_en)
 
-- 内容必须符合我的真实经历（见 `docs/scene-plan.md` 里的"我的背景"），不编造。背景里没有的内容，先问我。
-- 仓库和网站是公开的：剧本里不写我的名字、学校名和论文题目
-- 专业术语按业界实际说法，如 Causal Inference 直接用英文
-- 德语缩写（VWL、BWL、WG…）照常写，但要在 `scripts/pronunciation.json` 里加德语读法，否则 TTS 可能按英语字母读
+- Give the intent, not a translation, and don't give away words from the answer.
+- Only add a hint when the other side's line alone doesn't make it clear what to say. Every line of a monologue gets one.
+- The English hint is a short imperative cue, such as "Ask how many times a day" or "Say you'd like a glass of water".
 
-## 审稿清单
+## Interview scenes
 
-1. 母语者在这个场合会不会这么说
-2. 语法和语域（du/Sie）对不对
-3. 有没有和已有的我的台词重复或高度相似（对照 `docs/phrase-index.md`）
-4. 我的台词够不够短、够不够常用
-5. 有没有多余的寒暄或告别
-6. 中文提示是不是多余，或者泄露了答案
-7. `focus_zh` 准不准确，有没有和已有场景重复
+- The content must match my real background (see "My background" in `docs/scene-plan.md`). Don't invent anything. If something isn't in the background, ask me first.
+- The repository and website are public: the scripts never include my name, my university or the titles of my papers.
+- Use technical terms the way the industry does, such as Causal Inference in English.
+- Write German abbreviations (VWL, BWL, WG…) as usual, but add the German reading to `scripts/pronunciation.json`, or TTS may read them as English letters.
+
+## Review checklist
+
+1. Would a native speaker say this in this situation?
+2. Are the grammar and register (du/Sie) right?
+3. Does any of my lines repeat or closely resemble an existing one (check `docs/phrase-index.md`)?
+4. Are my lines short and common enough?
+5. Is there unnecessary small talk or a goodbye?
+6. Is a hint unnecessary, or does it give away the answer?
+7. Is the focus accurate, and does it duplicate an existing scene's?
+8. Do the Chinese and English versions say the same thing, and does the English read naturally?

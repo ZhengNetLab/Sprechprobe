@@ -1,7 +1,7 @@
 // Reads and checks everything under projects/. Shared by the validate and
 // audio scripts and by the build (vite.config.ts).
 //
-//   projects/<project-id>/project.json      { title, description?, order? }
+//   projects/<project-id>/project.json      { title, title_en, description?, description_en?, order? }
 //   projects/<project-id>/scenes/<id>.json  one scene per file (spec §6)
 //
 // Scene ids must be unique across all projects: learning progress on the
@@ -12,8 +12,11 @@ import { validateScene } from '../../src/scene.ts';
 import type { Scene } from '../../src/scene.ts';
 
 export interface ProjectMeta {
+  /** Chinese title and description; English in the _en fields (spec §6). */
   title: string;
+  title_en: string;
   description?: string;
+  description_en?: string;
   /** Position in the library; lower comes first. */
   order?: number;
 }
@@ -25,7 +28,7 @@ export interface LoadedProject {
 }
 
 const ID_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
-const KNOWN_META_KEYS = new Set(['title', 'description', 'order']);
+const KNOWN_META_KEYS = new Set(['title', 'title_en', 'description', 'description_en', 'order']);
 
 export const projectsDir = (root: string): string => join(root, 'projects');
 
@@ -33,22 +36,28 @@ function readJson(path: string, errors: string[], label: string): unknown {
   try {
     return JSON.parse(readFileSync(path, 'utf8'));
   } catch (e) {
-    errors.push(`${label}: JSON 格式错误 — ${(e as Error).message}`);
+    errors.push(`${label}: invalid JSON — ${(e as Error).message}`);
     return undefined;
   }
 }
 
 function checkMeta(data: unknown, label: string, errors: string[]): data is ProjectMeta {
   if (typeof data !== 'object' || data === null || Array.isArray(data)) {
-    errors.push(`${label}: 必须是一个 JSON 对象`);
+    errors.push(`${label}: must be a JSON object`);
     return false;
   }
   const m = data as Record<string, unknown>;
   const before = errors.length;
-  for (const key of Object.keys(m)) if (!KNOWN_META_KEYS.has(key)) errors.push(`${label}: 未知字段 "${key}"`);
-  if (typeof m.title !== 'string' || !m.title.trim()) errors.push(`${label}: 缺少 title`);
-  if ('description' in m && typeof m.description !== 'string') errors.push(`${label}: description 必须是文字`);
-  if ('order' in m && typeof m.order !== 'number') errors.push(`${label}: order 必须是数字`);
+  for (const key of Object.keys(m)) if (!KNOWN_META_KEYS.has(key)) errors.push(`${label}: unknown field "${key}"`);
+  for (const key of ['title', 'title_en']) {
+    const v = m[key];
+    if (typeof v !== 'string' || !v.trim()) errors.push(`${label}: missing ${key}`);
+  }
+  for (const key of ['description', 'description_en']) {
+    if (key in m && typeof m[key] !== 'string') errors.push(`${label}: ${key} must be a string`);
+  }
+  if (('description' in m) !== ('description_en' in m)) errors.push(`${label}: description and description_en go together`);
+  if ('order' in m && typeof m.order !== 'number') errors.push(`${label}: order must be a number`);
   return errors.length === before;
 }
 
@@ -56,7 +65,7 @@ function checkMeta(data: unknown, label: string, errors: string[]): data is Proj
 export function loadProjects(root: string): { projects: LoadedProject[]; errors: string[] } {
   const errors: string[] = [];
   const dir = projectsDir(root);
-  if (!existsSync(dir)) return { projects: [], errors: ['找不到 projects/ 目录'] };
+  if (!existsSync(dir)) return { projects: [], errors: ['projects/ folder not found'] };
 
   const projects: LoadedProject[] = [];
   const sceneOwner = new Map<string, string>();
@@ -65,11 +74,11 @@ export function loadProjects(root: string): { projects: LoadedProject[]; errors:
     const pdir = join(dir, id);
     if (!statSync(pdir).isDirectory()) continue;
     const label = `projects/${id}`;
-    if (!ID_PATTERN.test(id)) errors.push(`${label}: 文件夹名只能用小写字母、数字和连字符`);
+    if (!ID_PATTERN.test(id)) errors.push(`${label}: folder name may only contain lowercase letters, digits and hyphens`);
 
     const metaPath = join(pdir, 'project.json');
     if (!existsSync(metaPath)) {
-      errors.push(`${label}: 缺少 project.json`);
+      errors.push(`${label}: missing project.json`);
       continue;
     }
     const meta = readJson(metaPath, errors, `${label}/project.json`);
@@ -86,9 +95,9 @@ export function loadProjects(root: string): { projects: LoadedProject[]; errors:
       for (const p of problems) errors.push(`${where}: ${p}`);
       if (problems.length > 0) continue;
       const scene = data as Scene;
-      if (file !== `${scene.id}.json`) errors.push(`${where}: 文件名应为 ${scene.id}.json`);
+      if (file !== `${scene.id}.json`) errors.push(`${where}: file should be named ${scene.id}.json`);
       const owner = sceneOwner.get(scene.id);
-      if (owner) errors.push(`${where}: 场景 id "${scene.id}" 与 ${owner} 重复（所有项目里都不能重复）`);
+      if (owner) errors.push(`${where}: scene id "${scene.id}" is also used by ${owner} (ids must be unique across all projects)`);
       else sceneOwner.set(scene.id, where);
       scenes.push(scene);
     }
@@ -122,7 +131,7 @@ export function loadDrafts(root: string): { drafts: DraftScene[]; errors: string
   for (const project of readdirSync(dir).sort()) {
     const pdir = join(dir, project);
     if (!statSync(pdir).isDirectory()) continue;
-    if (!ID_PATTERN.test(project)) errors.push(`drafts/${project}: 文件夹名只能用小写字母、数字和连字符`);
+    if (!ID_PATTERN.test(project)) errors.push(`drafts/${project}: folder name may only contain lowercase letters, digits and hyphens`);
     for (const file of readdirSync(pdir).filter((f) => f.endsWith('.json')).sort()) {
       const where = `drafts/${project}/${file}`;
       const data = readJson(join(pdir, file), errors, where);
@@ -131,7 +140,7 @@ export function loadDrafts(root: string): { drafts: DraftScene[]; errors: string
       for (const p of problems) errors.push(`${where}: ${p}`);
       if (problems.length > 0) continue;
       const scene = data as Scene;
-      if (file !== `${scene.id}.json`) errors.push(`${where}: 文件名应为 ${scene.id}.json`);
+      if (file !== `${scene.id}.json`) errors.push(`${where}: file should be named ${scene.id}.json`);
       drafts.push({ project, where, scene });
     }
   }

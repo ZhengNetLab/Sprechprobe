@@ -2,10 +2,10 @@
 //
 // Flow of a scene (bottom bar per phase, §4.3):
 //   other-speaking  the other side's message arrived and is playing
-//   my-turn         [按住 说话] [直接看答案]
-//   recorded        [按住 重录] [显示答案]     a new recording replaces my bubble
-//   answer-shown    [继续]
-//   rating          [重来] [吃力] [顺利]       → next scene, recordings cleared
+//   my-turn         [Hold to speak] [Skip to answer]
+//   recorded        [Hold to rerecord] [Show answer]   a new recording replaces my bubble
+//   answer-shown    [Continue]
+//   rating          [Again] [Hard] [Good]               → next scene, recordings cleared
 //
 // Hold to talk: press and hold records, release sends, slide up cancels (§4.4).
 // Which scene comes next is decided by the FSRS scheduler (scheduler.ts).
@@ -17,9 +17,9 @@ import * as recorder from './recorder.ts';
 import { onPress } from './press.ts';
 import type { Settings } from './settings.ts';
 import type { SceneRating, Scheduler } from './scheduler.ts';
-import { button, h, sceneHeading } from './dom.ts';
+import { button, contentText, h, sceneHeading } from './dom.ts';
 import { icon, iconButton } from './icons.ts';
-import { msg, setLabel, setText, t, uiLanguage } from './i18n.ts';
+import { contentLang, localized, msg, setLabel, setText, t, titleOf, uiLanguage } from './i18n.ts';
 import type { LocalizedText } from './i18n.ts';
 
 type Phase = 'other-speaking' | 'my-turn' | 'recorded' | 'answer-shown' | 'rating';
@@ -64,7 +64,7 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     'header',
     'top top-practice',
     iconButton('back', msg('library'), opts.onBack),
-    h('div', 'top-project', project.title),
+    h('div', 'top-project', () => titleOf(project)),
     remainingEl,
     iconButton('list', msg('scenes'), opts.onOpenScenes),
     iconButton('settings', msg('settings'), opts.onOpenSettings),
@@ -87,9 +87,9 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     }));
   }
 
-  function addHint(text: LocalizedText, lang?: string): void {
+  function addHint(text: LocalizedText, lang?: LocalizedText): void {
     const hint = h('div', 'system-hint', text);
-    if (lang) hint.lang = lang;
+    if (lang) setLabel(hint, 'lang', lang);
     chat.append(hint);
     scrollToEnd();
   }
@@ -397,7 +397,7 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
       if (settings.autoPlayOther) void play().then(proceed);
       else proceed();
     } else {
-      if (line.hint_zh) addHint(line.hint_zh, 'zh-CN');
+      if (line.hint_zh) addHint(localized(line.hint_zh, line.hint_en), contentLang(line.hint_en));
       setPhase('my-turn');
     }
   }
@@ -445,13 +445,12 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     scene = next;
     lineIdx = 0;
     updateRemaining();
-    const context = h('p', 'practice-context', scene.context_zh);
-    context.lang = 'zh-CN';
+    const context = contentText('p', 'practice-context', scene.context_zh, scene.context_en);
     chat.replaceChildren(h(
       'div',
       'practice-scene',
       h('p', 'practice-meta', msg('practice')),
-      sceneHeading(scene.title),
+      sceneHeading(scene.title, scene.title_en),
       context,
     ));
     if (!scheduler.persistent) addHint(msg('storageUnavailable'));
@@ -474,7 +473,7 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
       ? () => t('laterToday', { count: later.count, time: earliest.toLocaleTimeString(uiLanguage(), { hour: '2-digit', minute: '2-digit' }) })
       : msg('comeBackTomorrow');
     chat.replaceChildren(
-      h('div', 'done', h('div', 'done-title', msg('projectComplete', { title: project.title })), h('div', 'done-sub', sub)),
+      h('div', 'done', h('div', 'done-title', () => t('projectComplete', { title: titleOf(project) })), h('div', 'done-sub', sub)),
     );
     bar.dataset.phase = 'done';
     bar.replaceChildren(

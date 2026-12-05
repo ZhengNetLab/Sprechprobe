@@ -61,7 +61,7 @@ export function checkAll(entries: CheckedScene[]): { errors: string[]; warnings:
   for (const e of entries) {
     const other = ids.get(e.scene.id);
     if (!other) ids.set(e.scene.id, e);
-    else if (e.draft || other.draft) errors.push(`${e.where}: 场景 id "${e.scene.id}" 与 ${other.where} 重复`);
+    else if (e.draft || other.draft) errors.push(`${e.where}: scene id "${e.scene.id}" is also used by ${other.where}`);
   }
 
   for (const e of entries) for (const w of sceneWarnings(e.scene)) warnings.push(`${e.where}: ${w}`);
@@ -69,7 +69,7 @@ export function checkAll(entries: CheckedScene[]): { errors: string[]; warnings:
   for (const e of entries) {
     for (const line of e.scene.lines) {
       for (const w of unlistedAbbreviations(line.de)) {
-        warnings.push(`${e.where}: 缩写 "${w}" 没在 scripts/pronunciation.json 里写读法，TTS 可能按英语字母读`);
+        warnings.push(`${e.where}: abbreviation "${w}" has no reading in scripts/pronunciation.json, so TTS may spell it out in English`);
       }
     }
   }
@@ -78,7 +78,7 @@ export function checkAll(entries: CheckedScene[]): { errors: string[]; warnings:
   for (const e of entries) {
     const key = e.scene.focus_zh.trim();
     const other = focus.get(key);
-    if (other) warnings.push(`${e.where}: focus_zh "${key}" 与 ${other} 相同`);
+    if (other) warnings.push(`${e.where}: focus_zh "${key}" is the same as in ${other}`);
     else focus.set(key, e.where);
   }
 
@@ -93,14 +93,14 @@ export function checkAll(entries: CheckedScene[]): { errors: string[]; warnings:
       const a = mine[i];
       const b = mine[j];
       if (a.norm === b.norm) {
-        errors.push(`${a.at}: 我的台词与 ${b.at} 重复："${a.de}"`);
+        errors.push(`${a.at}: my line duplicates ${b.at}: "${a.de}"`);
         continue;
       }
       const words = wordOverlap(a.norm, b.norm);
       const chars = charSimilarity(a.norm, b.norm);
       if (words >= WORD_OVERLAP_LIMIT || chars >= CHAR_SIMILARITY_LIMIT) {
         warnings.push(
-          `${a.at}: 我的台词与 ${b.at} 很像（词重合 ${words.toFixed(2)}，字符相似 ${chars.toFixed(2)}）："${a.de}" ↔ "${b.de}"`,
+          `${a.at}: my line is very close to ${b.at} (word overlap ${words.toFixed(2)}, character similarity ${chars.toFixed(2)}): "${a.de}" ↔ "${b.de}"`,
         );
       }
     }

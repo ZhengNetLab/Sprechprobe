@@ -17,14 +17,14 @@ const checked = checkAll(collectScenes(projects, drafts));
 errors.push(...checked.errors);
 
 if (checked.warnings.length > 0) {
-  console.warn(`警告（${checked.warnings.length} 条，不影响通过）：`);
+  console.warn(`Warnings (${checked.warnings.length}, these don't fail validation):`);
   for (const w of checked.warnings) console.warn(`  - ${w}`);
 }
 if (errors.length > 0) {
-  console.error(`校验失败（${errors.length} 个问题）：`);
+  console.error(`Validation failed (${errors.length} problem${errors.length === 1 ? '' : 's'}):`);
   for (const e of errors) console.error(`  - ${e}`);
   process.exit(1);
 }
 const total = projects.reduce((n, p) => n + p.scenes.length, 0);
-console.log(`校验通过：${projects.length} 个项目，${total} 个场景${withDrafts ? `，${drafts.length} 个草稿` : ''}`);
-for (const p of projects) console.log(`  ${p.id}  ${p.meta.title}（${p.scenes.length} 个场景）`);
+console.log(`Validation passed: ${projects.length} projects, ${total} scenes${withDrafts ? `, ${drafts.length} drafts` : ''}`);
+for (const p of projects) console.log(`  ${p.id}  ${p.meta.title_en} (${p.scenes.length} scenes)`);
