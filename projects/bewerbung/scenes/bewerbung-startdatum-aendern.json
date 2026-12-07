@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-startdatum-aendern",
+  "title": "人事 · 协商推迟开始日期",
+  "title_en": "HR · Asking to start a week later",
+  "context_zh": "已经谈过入职日期，但你只能晚一周开始。",
+  "context_en": "You have discussed a start date, but you can only start a week later.",
+  "focus_zh": "协商新的入职日期",
+  "focus_en": "Negotiating a new start date",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Wir hatten den Ersten als Starttermin festgehalten."
+    },
+    {
+      "role": "me",
+      "de": "Wäre ein Start eine Woche später möglich?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Das könnte klappen. Am Achten dann?"
+    },
+    {
+      "role": "me",
+      "de": "Ja, ab dem Achten bin ich verfügbar."
+    }
+  ]
+}

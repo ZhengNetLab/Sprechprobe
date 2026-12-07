@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-gehalt-rahmen",
+  "title": "招聘方 · 问薪资范围",
+  "title_en": "Recruiter · Asking about the salary range",
+  "context_zh": "对方问你的薪资预期，你想先了解公司为岗位设的范围。",
+  "context_en": "You are asked about your salary expectations and want to hear the company's range for the position first.",
+  "focus_zh": "开口询问薪资区间",
+  "focus_en": "Asking about the salary range",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Was stellen Sie sich beim Gehalt vor?"
+    },
+    {
+      "role": "me",
+      "de": "Welchen Gehaltsrahmen haben Sie für die Stelle vorgesehen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Das hängt von der Erfahrung ab."
+    },
+    {
+      "role": "me",
+      "de": "Können Sie mir trotzdem eine ungefähre Spanne nennen?"
+    }
+  ]
+}

@@ -1209,6 +1209,246 @@
       "duration": 2.1
     }
   ],
+  "bewerbung-absage-feedback": [
+    {
+      "file": "f52b5b5b1b941d0c.mp3",
+      "duration": 3.4
+    },
+    {
+      "male": {
+        "file": "6aa09dade66a0e75.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "e643bb15bc800335.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "f8fa03d398dc3887.mp3",
+      "duration": 2.9
+    },
+    {
+      "male": {
+        "file": "03c1e7259b35a742.mp3",
+        "duration": 4.5
+      },
+      "female": {
+        "file": "62fe1c25ca17175b.mp3",
+        "duration": 4.5
+      }
+    }
+  ],
+  "bewerbung-angebot-ablehnen": [
+    {
+      "file": "c66f7f6700b87bf6.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "e14f5cf19e0c56c4.mp3",
+        "duration": 4.1
+      },
+      "female": {
+        "file": "73b0604cf047bf1d.mp3",
+        "duration": 4
+      }
+    },
+    {
+      "file": "dc03889fbfd1c125.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "279d6d7091396c07.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "b243a3968190a4da.mp3",
+        "duration": 3.7
+      }
+    }
+  ],
+  "bewerbung-angebot-annehmen": [
+    {
+      "file": "d678bbf0cf696744.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "f4d20e6f122465f9.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "588dff79f48adcbf.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "15556a8d1eec64af.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "18e4b1cbde518529.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "4e9f46525774dce5.mp3",
+        "duration": 2.9
+      }
+    }
+  ],
+  "bewerbung-angebot-bedenkzeit": [
+    {
+      "file": "644e30db0af7d021.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "3356da53e389e69f.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "8f2d715f92177367.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "9e472b98ff5037bc.mp3",
+      "duration": 4
+    },
+    {
+      "male": {
+        "file": "c55ad0158943a671.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "8af5c477d6a4fe7a.mp3",
+        "duration": 3
+      }
+    }
+  ],
+  "bewerbung-angebot-schriftlich": [
+    {
+      "file": "f450051c4bb4678f.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "5ee642165990d83d.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "0018f4d4c2e3abc3.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "53c39b8982d2cb5b.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "db7edda76eef4424.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "0a6bd09bc2b0ddba.mp3",
+        "duration": 2.5
+      }
+    }
+  ],
+  "bewerbung-arbeit-schwerpunkt": [
+    {
+      "file": "67e308dd459a574b.mp3",
+      "duration": 2.9
+    },
+    {
+      "male": {
+        "file": "921c328177b23d80.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "2a3b3ba2c469da67.mp3",
+        "duration": 3.5
+      }
+    },
+    {
+      "file": "2473f73f5e47f264.mp3",
+      "duration": 3.4
+    },
+    {
+      "male": {
+        "file": "834261fe78542549.mp3",
+        "duration": 3.9
+      },
+      "female": {
+        "file": "b3964b661d4dd971.mp3",
+        "duration": 3.9
+      }
+    }
+  ],
+  "bewerbung-arbeitsort-wechsel": [
+    {
+      "file": "06713757183ed0ee.mp3",
+      "duration": 3.8
+    },
+    {
+      "male": {
+        "file": "cbb40d39ea281e81.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "7b719a6b8dfe33a6.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "db2c25069e7a7fe6.mp3",
+      "duration": 3.5
+    },
+    {
+      "male": {
+        "file": "5284acf88f3678ce.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "d86b5eddeaf04f15.mp3",
+        "duration": 2.9
+      }
+    }
+  ],
+  "bewerbung-buero-tage": [
+    {
+      "file": "31619723e4951db6.mp3",
+      "duration": 3.2
+    },
+    {
+      "male": {
+        "file": "0bc633b418132c6f.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "eb5ac541beba21ad.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "a792a5c3ed327c27.mp3",
+      "duration": 3.7
+    },
+    {
+      "male": {
+        "file": "01f5a9498e172171.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "26159440ff7a7ea5.mp3",
+        "duration": 2.7
+      }
+    }
+  ],
   "bewerbung-deutsch-niveau": [
     {
       "file": "105aac07222a0b42.mp3",
@@ -1303,6 +1543,36 @@
       }
     }
   ],
+  "bewerbung-einstieg-praesenz": [
+    {
+      "file": "9f63073c3d9656ce.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "32b3c3f05056cbf5.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "f7fe30fbe7077d6e.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "dcdea0520d1d172b.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "8691eb0769b462d6.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "7862e18a8ef69695.mp3",
+        "duration": 2.5
+      }
+    }
+  ],
   "bewerbung-empfang": [
     {
       "male": {
@@ -1331,6 +1601,96 @@
     {
       "file": "25bc2530b2287e36.mp3",
       "duration": 3.5
+    }
+  ],
+  "bewerbung-erster-tag": [
+    {
+      "file": "3cf6abda6f5eeb54.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "a0a3c5b5121ed85f.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "c337aa89f7846f3d.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "d8ac609630a272c0.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "2458009f65e401fd.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "f481d52d29e90fee.mp3",
+        "duration": 2.7
+      }
+    }
+  ],
+  "bewerbung-forschung-alltag": [
+    {
+      "file": "d36e1dc6c939569e.mp3",
+      "duration": 3.6
+    },
+    {
+      "male": {
+        "file": "fbb0c98199df29dc.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "a3144ad3eff5315a.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "2976a60b4107596a.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "25f92510d95a48ef.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "deb9aede5ffeeb11.mp3",
+        "duration": 3.9
+      }
+    }
+  ],
+  "bewerbung-frage-eingrenzen": [
+    {
+      "file": "cbbd5bf80fe18b8e.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "12fd4d302696f68e.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "a91ad830357be6f4.mp3",
+        "duration": 3.4
+      }
+    },
+    {
+      "file": "6eedba3db74a5936.mp3",
+      "duration": 3.5
+    },
+    {
+      "male": {
+        "file": "e1443c402b28053f.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "d545ce34ad64d679.mp3",
+        "duration": 2.7
+      }
     }
   ],
   "bewerbung-fragen": [
@@ -1381,6 +1741,156 @@
       "duration": 4.1
     }
   ],
+  "bewerbung-gehalt-rahmen": [
+    {
+      "file": "3490fdc8685de589.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "7c1fa89c13e4bfcf.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "2655241775be0e0a.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "3e2d053cbdecaa4b.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "22844a0bb1bc17f3.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "eaccd5e55b1e9ba5.mp3",
+        "duration": 3.3
+      }
+    }
+  ],
+  "bewerbung-interview-link": [
+    {
+      "file": "e33e8dca1fcc89f6.mp3",
+      "duration": 3.6
+    },
+    {
+      "male": {
+        "file": "ab6b6b3aae4a4c13.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "0b1e962c6912f4e4.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "750ad3bd81938b37.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "04848230dc798f08.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "1a1bd02484146f6b.mp3",
+        "duration": 2.9
+      }
+    }
+  ],
+  "bewerbung-interview-verschieben": [
+    {
+      "file": "fb7cf754e0f93b6a.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "e287f7780a4ab45b.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "ed666036e451dad9.mp3",
+        "duration": 3.6
+      }
+    },
+    {
+      "file": "a229f28156b4fe77.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "f3a97cf57ce5b060.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "186ac3471813e731.mp3",
+        "duration": 2.1
+      }
+    }
+  ],
+  "bewerbung-interview-verspaetung": [
+    {
+      "file": "6c431a1a6d28f4d3.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "1690160c120e262a.mp3",
+        "duration": 3.4
+      },
+      "female": {
+        "file": "8901451020863bea.mp3",
+        "duration": 3.4
+      }
+    },
+    {
+      "file": "58a1e5bf0b52b397.mp3",
+      "duration": 3.4
+    },
+    {
+      "male": {
+        "file": "3a43afc03d6ff6ec.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "fc00843bbd0c653b.mp3",
+        "duration": 3.3
+      }
+    }
+  ],
+  "bewerbung-kontakt-herstellen": [
+    {
+      "file": "d3b65b4c14b077c2.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "cb400810efb95ebd.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "a47c5dc38f2e2e34.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "a605569620df767a.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "ed1b849c329dd3c3.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "a22cc6bc5ab7afa3.mp3",
+        "duration": 3.3
+      }
+    }
+  ],
   "bewerbung-naechste-schritte": [
     {
       "male": {
@@ -1418,6 +1928,66 @@
       "female": {
         "file": "fa72e7005eb7d447.mp3",
         "duration": 2.4
+      }
+    }
+  ],
+  "bewerbung-onboarding-kontakt": [
+    {
+      "file": "2a1e3a4fda200b1e.mp3",
+      "duration": 2.9
+    },
+    {
+      "male": {
+        "file": "829681acf1eab21f.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "f9233924f73d7c1f.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "5c6ee6994b0826da.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "457bdc5b90bf4846.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "665d44239a316a7f.mp3",
+        "duration": 2.5
+      }
+    }
+  ],
+  "bewerbung-parallel-bewerbungen": [
+    {
+      "file": "179ee64da3bce0dd.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "2658daff2d9828e1.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "9615aae8f798ad76.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "3206d6b4120edfc6.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "b1060bb030e712d6.mp3",
+        "duration": 2.3
+      },
+      "female": {
+        "file": "d462c6bd3755d0cb.mp3",
+        "duration": 2.3
       }
     }
   ],
@@ -1467,6 +2037,96 @@
       }
     }
   ],
+  "bewerbung-promotion-zeitlinie": [
+    {
+      "file": "91207627452eefda.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "4512f30dc9a631a8.mp3",
+        "duration": 3.6
+      },
+      "female": {
+        "file": "22075a98f284f224.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "e08191322f6c7fcd.mp3",
+      "duration": 1.7
+    },
+    {
+      "male": {
+        "file": "3aa775b5b9a1c80d.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "f1f86a20706908c3.mp3",
+        "duration": 3.7
+      }
+    }
+  ],
+  "bewerbung-rueckmeldung-nachfragen": [
+    {
+      "file": "d58688967d4e400d.mp3",
+      "duration": 1.3
+    },
+    {
+      "male": {
+        "file": "44a2957d3653f4b5.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "49b185ee6b359fa9.mp3",
+        "duration": 3.1
+      }
+    },
+    {
+      "file": "e478ab72d26322c7.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "0d28daf597eaa737.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "6444f1fcaa6608ab.mp3",
+        "duration": 2.9
+      }
+    }
+  ],
+  "bewerbung-rueckruf": [
+    {
+      "file": "ce1a6cffb0c41e5a.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "57bc900ee45b6891.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "9b4badef14bc7a13.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "a4ccaf6af9fb2a4e.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "959aaf60471aa52d.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "43dd560e66177828.mp3",
+        "duration": 2.1
+      }
+    }
+  ],
   "bewerbung-smalltalk": [
     {
       "file": "091b807d08792f83.mp3",
@@ -1501,6 +2161,36 @@
       "duration": 2.9
     }
   ],
+  "bewerbung-sprache-team": [
+    {
+      "file": "ae5a4f0257b6dd3e.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "480be79c90aad35a.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "9da34bb8f11ca9cd.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "8df52bfa252e697e.mp3",
+      "duration": 3.6
+    },
+    {
+      "male": {
+        "file": "6c7a4f73e1cab2ba.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "cebadbc51074c758.mp3",
+        "duration": 3
+      }
+    }
+  ],
   "bewerbung-staerken": [
     {
       "file": "107d4faf349eed98.mp3",
@@ -1529,6 +2219,126 @@
     {
       "file": "883dd721210a58b0.mp3",
       "duration": 2.2
+    }
+  ],
+  "bewerbung-startdatum-aendern": [
+    {
+      "file": "fa59c6f09bdbb951.mp3",
+      "duration": 3.4
+    },
+    {
+      "male": {
+        "file": "f6fb6e52d5911440.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "c9cb48edde6f4cde.mp3",
+        "duration": 2.6
+      }
+    },
+    {
+      "file": "4b93112fc1390081.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "7dd69f225415d1a4.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "b8dbdac0c39302a6.mp3",
+        "duration": 2.6
+      }
+    }
+  ],
+  "bewerbung-stelle-noch-offen": [
+    {
+      "file": "e402ad6882e6f593.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "a8cfb092bba3c125.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "01212de3f361fbc9.mp3",
+        "duration": 3.1
+      }
+    },
+    {
+      "file": "149787ac407360f2.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "564ed388da52a808.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "d4963d8c866acb5b.mp3",
+        "duration": 1.9
+      }
+    }
+  ],
+  "bewerbung-stellen-umfang": [
+    {
+      "file": "9d364fabafbb5359.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "53b535c833011156.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "2a31037402dd1266.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "7d02af4607cc7f44.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "a211e2d3ab531a7a.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "08c5825988ac8ccb.mp3",
+        "duration": 2.5
+      }
+    }
+  ],
+  "bewerbung-stellenhinweis": [
+    {
+      "file": "8dae7fa2f2419c51.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "c7e83259a8d5a4f0.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "529494b1d2d41e55.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "c0fdc334f99308c4.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "ce5abd829d027c9f.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "4a3f645c70d3f102.mp3",
+        "duration": 3
+      }
     }
   ],
   "bewerbung-telefon-annehmen": [
@@ -1729,6 +2539,156 @@
       }
     }
   ],
+  "bewerbung-unterlagen-eingang": [
+    {
+      "file": "871378189b932cd7.mp3",
+      "duration": 1.5
+    },
+    {
+      "male": {
+        "file": "ba5fb962a5cb44db.mp3",
+        "duration": 4.2
+      },
+      "female": {
+        "file": "f7e3225d9a67a1d2.mp3",
+        "duration": 4.4
+      }
+    },
+    {
+      "file": "2ab839e142e16c83.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "76b550862022be31.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "62252ea738a8bd3d.mp3",
+        "duration": 2.8
+      }
+    }
+  ],
+  "bewerbung-unterlagen-fehlt": [
+    {
+      "file": "328bf83f393942d8.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "57f18bc223ef8527.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "ad08286e7552e5b6.mp3",
+        "duration": 2.2
+      }
+    },
+    {
+      "file": "57b6b1dce9627b51.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "94fcfbb889bba1dc.mp3",
+        "duration": 1.7
+      },
+      "female": {
+        "file": "ecb0a894ee4dbb29.mp3",
+        "duration": 1.9
+      }
+    }
+  ],
+  "bewerbung-unterlagen-sicher": [
+    {
+      "file": "86dc684ae28f4915.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "099aca28b8cb67a2.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "10f9a6a94e5aec44.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "eec8ddff720f57f5.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "69afd0257d692eb2.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "51b8e1e384c2c2c0.mp3",
+        "duration": 2.5
+      }
+    }
+  ],
+  "bewerbung-unterlagen-spaeter": [
+    {
+      "file": "c953504a75b89f1e.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "3195b27276c5339b.mp3",
+        "duration": 3.4
+      },
+      "female": {
+        "file": "81b8882b4d59fd36.mp3",
+        "duration": 3.5
+      }
+    },
+    {
+      "file": "2161c344f050dfbb.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "1559a01c89b9a650.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "fee23990395f9dde.mp3",
+        "duration": 3
+      }
+    }
+  ],
+  "bewerbung-unterlagen-weg": [
+    {
+      "file": "902721907fd3c427.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "71ff13b4a4243029.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "10bd1facbea1baaa.mp3",
+        "duration": 3.9
+      }
+    },
+    {
+      "file": "63f24e17c20225c7.mp3",
+      "duration": 1.7
+    },
+    {
+      "male": {
+        "file": "0566c2670cd386c2.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "93a82f289356ff0b.mp3",
+        "duration": 2.2
+      }
+    }
+  ],
   "bewerbung-vorstellung-1": [
     {
       "file": "c49ebeca1033ed96.mp3",
@@ -1839,6 +2799,36 @@
       }
     }
   ],
+  "bewerbung-vorstellung-heute": [
+    {
+      "file": "28e81090440851cb.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "63927ef0e88d90df.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "4e7a23503a34d9d3.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "aa0f1a18c89f796b.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "cf72fae90f97a79b.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "4320dfad4cee1fdf.mp3",
+        "duration": 3.1
+      }
+    }
+  ],
   "bewerbung-warum-deutschland": [
     {
       "file": "849c4467954e4b34.mp3",
@@ -1936,6 +2926,36 @@
       "female": {
         "file": "2f5fe389cb3e451c.mp3",
         "duration": 3
+      }
+    }
+  ],
+  "bewerbung-weitere-unterlagen": [
+    {
+      "file": "5fdd999155e23fbd.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "8c5fbcee245a2e3b.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "fa4a7a8cde39fbe1.mp3",
+        "duration": 1.9
+      }
+    },
+    {
+      "file": "e0b2c39dfcfc6fe5.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "aeb11c9d4129cf93.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "7a37b2990c82738a.mp3",
+        "duration": 2.5
       }
     }
   ],

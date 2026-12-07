@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-rueckmeldung-nachfragen",
+  "title": "招聘方 · 过了约定时间后跟进",
+  "title_en": "Recruiter · Following up on a decision",
+  "context_zh": "招聘方说上周会答复，到现在还没有消息。你打电话询问。",
+  "context_en": "The recruiter said you would hear back last week. You have not heard anything and call to check.",
+  "focus_zh": "礼貌询问招聘进度",
+  "focus_en": "Asking politely for a hiring update",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Worum geht es?"
+    },
+    {
+      "role": "me",
+      "de": "Ich hatte letzte Woche mit einer Rückmeldung gerechnet."
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Wir haben uns noch nicht entschieden."
+    },
+    {
+      "role": "me",
+      "de": "Können Sie schon sagen, wann ich wieder von Ihnen höre?"
+    }
+  ]
+}

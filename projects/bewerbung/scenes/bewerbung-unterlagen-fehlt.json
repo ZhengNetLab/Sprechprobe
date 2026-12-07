@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-unterlagen-fehlt",
+  "title": "招聘方 · 问清缺的是哪份材料",
+  "title_en": "Recruiter · Identifying a missing document",
+  "context_zh": "对方说你的申请少了一份材料，你想确认具体缺什么。",
+  "context_en": "You are told that a document is missing from your application. You want to find out exactly which one.",
+  "focus_zh": "确认缺失的材料",
+  "focus_en": "Checking exactly which document is missing",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "In Ihrer Bewerbung fehlt noch ein Nachweis."
+    },
+    {
+      "role": "me",
+      "de": "Welchen Nachweis brauchen Sie genau?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Den Nachweis über Ihren Abschluss."
+    },
+    {
+      "role": "me",
+      "de": "Reicht Ihnen eine Kopie?"
+    }
+  ]
+}

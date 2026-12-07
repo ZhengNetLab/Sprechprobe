@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-weitere-unterlagen",
+  "title": "面试官 · 问怎样补发材料",
+  "title_en": "Interviewer · Sending a document after the interview",
+  "context_zh": "面试快结束了，对方说还想看你的一份材料。",
+  "context_en": "As the interview wraps up, the interviewer asks to see a document you mentioned.",
+  "focus_zh": "确认面试后补发资料",
+  "focus_en": "Confirming where to send a follow-up document",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Schicken Sie uns gern noch den Nachweis, den Sie erwähnt haben."
+    },
+    {
+      "role": "me",
+      "de": "An wen soll ich ihn schicken?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Am besten direkt an mich."
+    },
+    {
+      "role": "me",
+      "de": "Dann sende ich Ihnen heute noch eine Kopie."
+    }
+  ]
+}

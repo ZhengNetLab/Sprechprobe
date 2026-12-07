@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-angebot-ablehnen",
+  "title": "招聘方 · 婉拒录用",
+  "title_en": "Recruiter · Turning down an offer",
+  "context_zh": "你考虑过后决定婉拒，因为目前想找另一类工作。",
+  "context_en": "You have decided to decline the offer because you are looking for a different kind of job.",
+  "focus_zh": "礼貌拒绝录用",
+  "focus_en": "Turning down an offer politely",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Wir würden gern wissen, wie Sie sich entschieden haben."
+    },
+    {
+      "role": "me",
+      "de": "Vielen Dank für das Angebot. Ich werde es leider nicht annehmen."
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Darf ich fragen, warum?"
+    },
+    {
+      "role": "me",
+      "de": "Ich suche im Moment eine Stelle mit einem anderen Schwerpunkt."
+    }
+  ]
+}

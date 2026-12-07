@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-erster-tag",
+  "title": "人事 · 问第一天到哪报到",
+  "title_en": "HR · Checking in on the first day",
+  "context_zh": "人事告诉你第一天九点到，但你不知道去哪、找谁。",
+  "context_en": "HR tells you to arrive at nine on your first day. You need to find out where to go and whom to ask for.",
+  "focus_zh": "确认首日报到方式",
+  "focus_en": "Confirming where to report on day one",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Am ersten Tag kommen Sie bitte um neun."
+    },
+    {
+      "role": "me",
+      "de": "Wo soll ich mich am ersten Morgen melden?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Am Empfang. Fragen Sie nach Frau Roth."
+    },
+    {
+      "role": "me",
+      "de": "Brauche ich für den Eingang einen Ausweis?"
+    }
+  ]
+}

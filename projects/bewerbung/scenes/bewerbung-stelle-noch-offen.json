@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-stelle-noch-offen",
+  "title": "招聘方 · 问岗位还招不招",
+  "title_en": "Recruiter · Checking if a position is open",
+  "context_zh": "你看到一则发布有一阵子的招聘信息，想确认还能不能申请。",
+  "context_en": "You found an older job posting and want to make sure you can still apply.",
+  "focus_zh": "确认招聘是否仍开放",
+  "focus_en": "Checking whether applications are still open",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Für welche Stelle interessieren Sie sich?"
+    },
+    {
+      "role": "me",
+      "de": "Für die Stelle im Datenteam. Ist sie noch frei?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Ja, wir nehmen noch Bewerbungen an."
+    },
+    {
+      "role": "me",
+      "de": "Bis wann kann ich mich bewerben?"
+    }
+  ]
+}

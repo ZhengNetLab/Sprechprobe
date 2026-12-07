@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-promotion-zeitlinie",
+  "title": "面试官 · 澄清博士后时间",
+  "title_en": "Interviewer · Clarifying the timeline after your doctorate",
+  "context_zh": "面试官把你的博士毕业和博士后经历弄混了，你要简短说清先后。",
+  "context_en": "The interviewer has mixed up when you finished your doctorate and what you did afterward. Briefly clarify the timeline.",
+  "focus_zh": "按时间说明学历和经历",
+  "focus_en": "Putting your doctorate and research in order",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Haben Sie bis 2023 promoviert?"
+    },
+    {
+      "role": "me",
+      "de": "2020 habe ich meine Promotion abgeschlossen."
+    },
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Und was kam danach?"
+    },
+    {
+      "role": "me",
+      "de": "Danach habe ich drei Jahre an einer Universität geforscht."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-arbeitsort-wechsel",
+  "title": "招聘方 · 问是否必须搬家",
+  "title_en": "Recruiter · Asking about relocation",
+  "context_zh": "招聘方说团队在斯图加特，你想知道能否继续住在慕尼黑。",
+  "context_en": "The recruiter says the team is in Stuttgart. You want to know if you can keep living in Munich.",
+  "focus_zh": "确认能否留在慕尼黑",
+  "focus_en": "Checking whether you can stay in Munich",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Das Team sitzt in Stuttgart. Wäre das für Sie machbar?"
+    },
+    {
+      "role": "me",
+      "de": "Ich wohne in München. Müsste ich für die Stelle umziehen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Nein, Sie müssten nur einmal im Monat hier sein."
+    },
+    {
+      "role": "me",
+      "de": "Einmal im Monat kann ich nach Stuttgart kommen."
+    }
+  ]
+}

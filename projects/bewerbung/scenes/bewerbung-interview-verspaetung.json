@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-interview-verspaetung",
+  "title": "招聘方 · 通知面试会迟到",
+  "title_en": "Recruiter · Calling to say you will be late",
+  "context_zh": "你在路上，预计会比约定时间晚十分钟。",
+  "context_en": "You are on your way to the interview and expect to arrive about ten minutes late.",
+  "focus_zh": "提前通知并确认能否继续",
+  "focus_en": "Reporting a delay and checking the arrangements",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Sind Sie schon auf dem Weg zu uns?"
+    },
+    {
+      "role": "me",
+      "de": "Ja, aber ich komme etwa zehn Minuten später."
+    },
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Das sollte gehen. Geben Sie uns unten kurz Bescheid."
+    },
+    {
+      "role": "me",
+      "de": "Mache ich. Soll ich mich direkt am Empfang melden?"
+    }
+  ]
+}

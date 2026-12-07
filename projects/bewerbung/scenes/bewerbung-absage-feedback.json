@@ -1,0 +1,31 @@
+{
+  "id": "bewerbung-absage-feedback",
+  "title": "招聘方 · 被拒后请对方给反馈",
+  "title_en": "Recruiter · Asking for feedback after a rejection",
+  "context_zh": "招聘方来电说这次没有选你，你想听一点具体反馈。",
+  "context_en": "The recruiter calls to say you were not selected. You would like some specific feedback.",
+  "focus_zh": "询问下次可以改进什么",
+  "focus_en": "Asking what to improve next time",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Wir haben uns diesmal für eine andere Person entschieden."
+    },
+    {
+      "role": "me",
+      "de": "Können Sie mir sagen, was im Gespräch gefehlt hat?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Uns hätten mehr konkrete Beispiele geholfen."
+    },
+    {
+      "role": "me",
+      "de": "Verstehe. Ein konkretes Beispiel pro Antwort wäre also besser?",
+      "hint_zh": "确认对方建议更具体",
+      "hint_en": "Check that they wanted more specific examples"
+    }
+  ]
+}

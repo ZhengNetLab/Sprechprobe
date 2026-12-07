@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-vorstellung-heute",
+  "title": "面试官 · 问自我介绍从哪里开始",
+  "title_en": "Interviewer · Checking where to begin",
+  "context_zh": "面试官请你介绍自己，你想先确认对方更想听哪一段经历。",
+  "context_en": "The interviewer asks you to introduce yourself. You want to check which part of your background they would like to hear about first.",
+  "focus_zh": "确认自我介绍的起点",
+  "focus_en": "Checking where to start your introduction",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Erzählen Sie uns kurz etwas über sich."
+    },
+    {
+      "role": "me",
+      "de": "Soll ich zuerst etwas zu meinem Studium sagen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Lieber dazu, was Sie zuletzt gemacht haben."
+    },
+    {
+      "role": "me",
+      "de": "Zuletzt habe ich an einer Universität geforscht."
+    }
+  ]
+}

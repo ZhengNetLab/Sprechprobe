@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-forschung-alltag",
+  "title": "面试官 · 说研究能力怎么用",
+  "title_en": "Interviewer · Applying research experience",
+  "context_zh": "面试官想知道，你做研究的经验怎么用到公司里。",
+  "context_en": "The interviewer asks how you could use your research experience at the company.",
+  "focus_zh": "解释研究经验的实际用途",
+  "focus_en": "Explaining a practical use of research experience",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Was aus Ihrer Forschung wäre für uns im Alltag hilfreich?"
+    },
+    {
+      "role": "me",
+      "de": "Ich kann prüfen, wie sicher ein Ergebnis ist."
+    },
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Was wäre dafür ein erster Schritt?"
+    },
+    {
+      "role": "me",
+      "de": "Ich würde mir zuerst anschauen, wie die Daten entstanden sind."
+    }
+  ]
+}

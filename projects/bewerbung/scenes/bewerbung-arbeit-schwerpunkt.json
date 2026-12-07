@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-arbeit-schwerpunkt",
+  "title": "猎头 · 说明你想做的工作",
+  "title_en": "Headhunter · Explaining the work you want",
+  "context_zh": "猎头介绍了一份偏报表的岗位，你想确认是否也有实验分析。",
+  "context_en": "A recruiter mentions a job focused on reporting. You want to know whether it also involves analyzing experiments.",
+  "focus_zh": "说明感兴趣的具体工作",
+  "focus_en": "Describing the work you want to do",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Bei der Stelle geht es vor allem um Berichte."
+    },
+    {
+      "role": "me",
+      "de": "Gehört die Auswertung von Experimenten auch zur Stelle?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Nur selten. Ist Ihnen das besonders wichtig?"
+    },
+    {
+      "role": "me",
+      "de": "Ja, ich würde gern regelmäßig mit Experimenten arbeiten."
+    }
+  ]
+}

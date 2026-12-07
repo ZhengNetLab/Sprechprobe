@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-angebot-bedenkzeit",
+  "title": "Jobangebot · 请求考虑时间",
+  "title_en": "Jobangebot · Asking for time to decide",
+  "context_zh": "你收到了录用通知，想等到周五再答复。",
+  "context_en": "You have received a job offer and would like to respond on Friday.",
+  "focus_zh": "争取考虑录用的时间",
+  "focus_en": "Asking for time to consider an offer",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Können Sie uns bis morgen Bescheid geben?"
+    },
+    {
+      "role": "me",
+      "de": "Könnte ich das Angebot bis Freitag in Ruhe prüfen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Ja, Freitag geht. Ich bräuchte Ihre Antwort bis zwölf."
+    },
+    {
+      "role": "me",
+      "de": "In Ordnung, ich melde mich bis Freitagmittag."
+    }
+  ]
+}

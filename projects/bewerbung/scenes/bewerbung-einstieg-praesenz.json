@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-einstieg-praesenz",
+  "title": "面试官 · 面试前问能否做笔记",
+  "title_en": "Interviewer · Asking to take notes",
+  "context_zh": "面试刚开始，你想记下几条重要信息。",
+  "context_en": "The interview is just beginning, and you want to write down a few important details.",
+  "focus_zh": "礼貌请求做笔记",
+  "focus_en": "Asking politely to take notes",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Dann starten wir mit ein paar Fragen."
+    },
+    {
+      "role": "me",
+      "de": "Darf ich mir zwischendurch ein paar Notizen machen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Natürlich. Brauchen Sie Papier?"
+    },
+    {
+      "role": "me",
+      "de": "Nein, ich habe einen Block dabei."
+    }
+  ]
+}

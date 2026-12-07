@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-angebot-schriftlich",
+  "title": "招聘方 · 请发书面录用条件",
+  "title_en": "Recruiter · Requesting a written offer",
+  "context_zh": "对方在电话里口头说了录用和薪资。你想先收到书面信息。",
+  "context_en": "You heard the offer and salary over the phone. You would like to receive the details in writing first.",
+  "focus_zh": "索要书面录用信息",
+  "focus_en": "Requesting the offer in writing",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Wir würden Ihnen die Stelle gern anbieten."
+    },
+    {
+      "role": "me",
+      "de": "Könnten Sie mir das Angebot schriftlich schicken?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Ja, ich schicke es Ihnen später per E-Mail."
+    },
+    {
+      "role": "me",
+      "de": "Steht der Starttermin dann auch in der E-Mail?"
+    }
+  ]
+}

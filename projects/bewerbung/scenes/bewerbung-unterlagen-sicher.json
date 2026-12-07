@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-unterlagen-sicher",
+  "title": "人事 · 问入职材料的提交渠道",
+  "title_en": "HR · Asking how to submit documents securely",
+  "context_zh": "人事请你发入职资料。因为里面有个人信息，你想确认可用的提交方式。",
+  "context_en": "HR needs your onboarding documents. They contain personal information, so you want to confirm how to submit them.",
+  "focus_zh": "确认个人资料怎么交",
+  "focus_en": "Checking how to submit personal documents",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Wir brauchen vorab noch Ihre Unterlagen."
+    },
+    {
+      "role": "me",
+      "de": "Gibt es dafür einen sicheren Weg zum Hochladen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Ja, wir schicken Ihnen einen Link zum Portal."
+    },
+    {
+      "role": "me",
+      "de": "Muss ich mir dort selbst ein Konto anlegen?"
+    }
+  ]
+}

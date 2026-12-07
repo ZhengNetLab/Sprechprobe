@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-parallel-bewerbungen",
+  "title": "招聘方 · 说明同时在看机会",
+  "title_en": "Recruiter · Discussing other applications",
+  "context_zh": "招聘方问你是否还在和其他公司谈。你也投了别的岗位，目前没有确定的结果。",
+  "context_en": "The recruiter asks whether you are also talking to other companies. You have applied elsewhere and are still waiting for a decision.",
+  "focus_zh": "说明是否还有别的申请",
+  "focus_en": "Explaining where your other applications stand",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Sind Sie auch mit anderen Firmen im Gespräch?"
+    },
+    {
+      "role": "me",
+      "de": "Ich habe mich auch bei anderen Firmen beworben."
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Gibt es dort schon eine Entscheidung?"
+    },
+    {
+      "role": "me",
+      "de": "Bis jetzt ist noch nichts entschieden."
+    }
+  ]
+}

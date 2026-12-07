@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-interview-verschieben",
+  "title": "招聘方 · 改已约好的面试",
+  "title_en": "Recruiter · Rescheduling an interview",
+  "context_zh": "面试已约好，但你当天突然有事，周四能参加。",
+  "context_en": "Something has come up on the day of your scheduled interview. You can attend on Thursday.",
+  "focus_zh": "提前请求改面试时间",
+  "focus_en": "Asking to reschedule an interview",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Es geht um Ihren Termin am Mittwoch, richtig?"
+    },
+    {
+      "role": "me",
+      "de": "Genau. Könnten wir den Termin auf Donnerstag verschieben?"
+    },
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Da hätten wir noch um elf Zeit."
+    },
+    {
+      "role": "me",
+      "de": "Um elf kann ich da sein."
+    }
+  ]
+}

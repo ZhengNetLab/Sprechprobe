@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-unterlagen-weg",
+  "title": "招聘方 · 问投递方式",
+  "title_en": "Recruiter · Asking where to submit an application",
+  "context_zh": "你准备投递，想先弄清应通过网站还是发邮件。",
+  "context_en": "You are getting ready to apply and want to know whether to use the website or send your application by email.",
+  "focus_zh": "确认申请材料的投递渠道",
+  "focus_en": "Confirming how to submit your application",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Sie möchten sich bei uns bewerben?"
+    },
+    {
+      "role": "me",
+      "de": "Schicke ich meine Unterlagen per E-Mail oder über das Portal?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Bitte über das Portal."
+    },
+    {
+      "role": "me",
+      "de": "Muss ich mich dort zuerst anmelden?"
+    }
+  ]
+}

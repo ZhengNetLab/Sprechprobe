@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-unterlagen-eingang",
+  "title": "招聘方 · 确认材料已收到",
+  "title_en": "Recruiter · Confirming receipt of an application",
+  "context_zh": "你昨天提交了申请，但没有收到确认消息。",
+  "context_en": "You submitted your application yesterday but have not received a confirmation.",
+  "focus_zh": "核对申请是否送达",
+  "focus_en": "Checking whether your application arrived",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Wie kann ich Ihnen helfen?"
+    },
+    {
+      "role": "me",
+      "de": "Ich habe gestern meine Bewerbung abgeschickt und keine Bestätigung bekommen."
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Ich sehe gern nach. Unter welchem Namen?"
+    },
+    {
+      "role": "me",
+      "de": "Ich buchstabiere Ihnen gern meinen Nachnamen."
+    }
+  ]
+}

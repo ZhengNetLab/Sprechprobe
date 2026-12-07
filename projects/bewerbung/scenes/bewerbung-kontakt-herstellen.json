@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-kontakt-herstellen",
+  "title": "熟人 · 请帮忙引荐",
+  "title_en": "Acquaintance · Asking for an introduction",
+  "context_zh": "熟人说认识招聘团队的人，你想请他先帮忙介绍一下。",
+  "context_en": "Someone you know has a contact on the hiring team. You want to ask for an introduction.",
+  "focus_zh": "请熟人介绍联系人",
+  "focus_en": "Asking someone to put you in touch",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Ich kenne jemanden aus dem Team."
+    },
+    {
+      "role": "me",
+      "de": "Könntest du mich der Person kurz vorstellen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Klar. Darf ich deine E-Mail-Adresse weitergeben?"
+    },
+    {
+      "role": "me",
+      "de": "Ja, meine E-Mail-Adresse kannst du gern weitergeben."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-onboarding-kontakt",
+  "title": "人事 · 确认入职联系人",
+  "title_en": "HR · Identifying your pre-start contact",
+  "context_zh": "入职前你还有几项准备工作，想确认这些问题该问谁。",
+  "context_en": "You have a few things to get ready before starting and want to know whom to contact with questions.",
+  "focus_zh": "找到入职前的联系人",
+  "focus_en": "Finding your point of contact before starting",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Wenn noch etwas offen ist, melden Sie sich gern."
+    },
+    {
+      "role": "me",
+      "de": "Wer ist vor dem ersten Arbeitstag meine Ansprechperson?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Für die Unterlagen ist Frau Roth zuständig."
+    },
+    {
+      "role": "me",
+      "de": "Könnten Sie mir ihre E-Mail-Adresse geben?"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-stellenhinweis",
+  "title": "朋友 · 请留意岗位",
+  "title_en": "Friend · Asking for job leads",
+  "context_zh": "朋友问你在找什么样的工作，你想请他看到合适的消息时告诉你。",
+  "context_en": "A friend asks what kind of job you are looking for. You want them to let you know if they see something suitable.",
+  "focus_zh": "请熟人帮忙留意岗位",
+  "focus_en": "Asking a friend to pass on job leads",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Was für eine Stelle suchst du gerade?"
+    },
+    {
+      "role": "me",
+      "de": "Ich suche eine Stelle, in der ich mit Daten arbeite."
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Bei uns habe ich gerade nichts gesehen."
+    },
+    {
+      "role": "me",
+      "de": "Sag mir gern Bescheid, wenn du etwas Passendes siehst."
+    }
+  ]
+}

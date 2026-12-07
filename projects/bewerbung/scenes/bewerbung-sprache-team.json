@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-sprache-team",
+  "title": "面试官 · 问团队实际用什么语言",
+  "title_en": "Interviewer · Asking what language the team uses",
+  "context_zh": "岗位介绍是英文，你想知道培训和日常交流用什么语言。",
+  "context_en": "The job posting is in English. You want to know which languages the team uses day to day and during onboarding.",
+  "focus_zh": "了解团队日常工作用语",
+  "focus_en": "Asking about the team's working language",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Haben Sie noch eine Frage zum Arbeitsalltag?"
+    },
+    {
+      "role": "me",
+      "de": "Welche Sprache spricht das Team im Alltag?"
+    },
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Meistens Englisch. Manche Termine sind auf Deutsch."
+    },
+    {
+      "role": "me",
+      "de": "Und in welcher Sprache läuft die Einarbeitung?"
+    }
+  ]
+}

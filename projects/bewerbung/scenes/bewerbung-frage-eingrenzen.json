@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-frage-eingrenzen",
+  "title": "面试官 · 确认要哪类例子",
+  "title_en": "Interviewer · Clarifying what example to give",
+  "context_zh": "面试官只说要听一个例子，你不确定是指独立完成还是合作的项目。",
+  "context_en": "The interviewer asks for an example. You want to know whether they mean an individual or a team project.",
+  "focus_zh": "澄清面试提问的范围",
+  "focus_en": "Clarifying the scope of an interview question",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Können Sie uns dazu ein Beispiel geben?"
+    },
+    {
+      "role": "me",
+      "de": "Meinen Sie ein eigenes Projekt oder eins im Team?"
+    },
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Gern eins, bei dem Sie selbst viel entschieden haben."
+    },
+    {
+      "role": "me",
+      "de": "Dann nehme ich ein Beispiel aus meiner Forschung."
+    }
+  ]
+}

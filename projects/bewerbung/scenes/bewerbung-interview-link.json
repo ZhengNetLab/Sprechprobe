@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-interview-link",
+  "title": "招聘方 · 请重发面试链接",
+  "title_en": "Recruiter · Requesting a new interview link",
+  "context_zh": "线上面试快开始了，原邀请里的链接打不开。",
+  "context_en": "Your online interview is about to start, but the link in the invitation does not work.",
+  "focus_zh": "解决线上面试链接失效",
+  "focus_en": "Getting a replacement interview link",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Das Gespräch beginnt gleich. Sind Sie schon im Warteraum?"
+    },
+    {
+      "role": "me",
+      "de": "Der Link in der Einladung funktioniert bei mir nicht."
+    },
+    {
+      "role": "other",
+      "speaker": "Interviewer",
+      "de": "Ich kann Ihnen einen neuen schicken."
+    },
+    {
+      "role": "me",
+      "de": "Schicken Sie ihn bitte an dieselbe E-Mail-Adresse."
+    }
+  ]
+}

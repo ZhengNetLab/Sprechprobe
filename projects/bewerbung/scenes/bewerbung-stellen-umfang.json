@@ -1,0 +1,31 @@
+{
+  "id": "bewerbung-stellen-umfang",
+  "title": "招聘方 · 问岗位是否接受兼职",
+  "title_en": "Recruiter · Asking about part-time work",
+  "context_zh": "你想知道这个职位能否以兼职形式申请。",
+  "context_en": "You want to find out whether you can apply for the position on a part-time basis.",
+  "focus_zh": "确认岗位接受兼职",
+  "focus_en": "Checking whether part-time work is possible",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Sie hatten eine Frage zur Stelle?"
+    },
+    {
+      "role": "me",
+      "de": "Kann man die Stelle auch in Teilzeit machen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Ja. Wie viele Stunden stellen Sie sich vor?"
+    },
+    {
+      "role": "me",
+      "de": "Wären dreißig Stunden pro Woche möglich?",
+      "hint_zh": "提出每周三十小时",
+      "hint_en": "Suggest thirty hours per week"
+    }
+  ]
+}

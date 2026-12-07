@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-unterlagen-spaeter",
+  "title": "招聘方 · 协商晚点补交",
+  "title_en": "Recruiter · Arranging to send a document later",
+  "context_zh": "对方今天要材料，但你明天才拿得到。",
+  "context_en": "You have been asked for a document today, but you will not receive it until tomorrow.",
+  "focus_zh": "协商补交材料的时间",
+  "focus_en": "Agreeing when to send a missing document",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Können Sie uns das Dokument noch heute schicken?"
+    },
+    {
+      "role": "me",
+      "de": "Ich bekomme es erst morgen. Kann ich es dann nachreichen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Ja, bis morgen Abend reicht es."
+    },
+    {
+      "role": "me",
+      "de": "Gut, ich schicke es Ihnen, sobald ich es habe."
+    }
+  ]
+}

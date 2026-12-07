@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-buero-tage",
+  "title": "招聘方 · 问每周进办公室几天",
+  "title_en": "Recruiter · Asking about office days",
+  "context_zh": "招聘方说可以部分居家办公，你想弄清到办公室的要求。",
+  "context_en": "The recruiter says you can work from home some of the time. You want to know when you need to be in the office.",
+  "focus_zh": "确认远程和到岗安排",
+  "focus_en": "Clarifying office and remote work arrangements",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Ein Teil der Arbeit ist von zu Hause aus möglich."
+    },
+    {
+      "role": "me",
+      "de": "Wie oft muss ich pro Woche ins Büro kommen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Zweimal. Die Tage können Sie im Team absprechen."
+    },
+    {
+      "role": "me",
+      "de": "Sind die beiden Tage jede Woche gleich?"
+    }
+  ]
+}

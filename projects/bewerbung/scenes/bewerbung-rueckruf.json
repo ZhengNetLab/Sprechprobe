@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-rueckruf",
+  "title": "猎头 · 现在不方便接听",
+  "title_en": "Headhunter · Arranging to call back",
+  "context_zh": "你在外面，不方便聊工作，想晚点自己打回去。",
+  "context_en": "You are out and cannot talk about the job right now. You want to call back later.",
+  "focus_zh": "约个时间再回电话",
+  "focus_en": "Arranging a time to call back",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Haben Sie ein paar Minuten für ein Gespräch?"
+    },
+    {
+      "role": "me",
+      "de": "Ich bin gerade unterwegs. Darf ich Sie später zurückrufen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Ja, ab vier bin ich wieder erreichbar."
+    },
+    {
+      "role": "me",
+      "de": "Dann rufe ich Sie nach vier an."
+    }
+  ]
+}

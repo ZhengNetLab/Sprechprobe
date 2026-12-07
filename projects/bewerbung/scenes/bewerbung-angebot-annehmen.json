@@ -1,0 +1,29 @@
+{
+  "id": "bewerbung-angebot-annehmen",
+  "title": "招聘方 · 接受录用",
+  "title_en": "Recruiter · Accepting an offer",
+  "context_zh": "你已经看过条件并决定接受，打电话给招聘方。",
+  "context_en": "You have reviewed the terms and decided to accept. You call the recruiter.",
+  "focus_zh": "明确答复接受录用",
+  "focus_en": "Clearly accepting a job offer",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Haben Sie sich schon entschieden?"
+    },
+    {
+      "role": "me",
+      "de": "Ja, ich nehme das Angebot gern an."
+    },
+    {
+      "role": "other",
+      "speaker": "Personalberaterin",
+      "de": "Das freut uns. Den Vertrag bekommen Sie morgen."
+    },
+    {
+      "role": "me",
+      "de": "Soll ich ihn unterschrieben per E-Mail zurückschicken?"
+    }
+  ]
+}
