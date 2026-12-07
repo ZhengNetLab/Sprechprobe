@@ -22,7 +22,7 @@ Follow this guide when writing new scenes or editing existing ones. The data for
 
 - **Short**: usually no more than 12 words (validation warns above that)
 - **Common**: what people really say day to day. Simple beats elegant.
-- A2–B1 vocabulary, standard German, no Bavarian expressions
+- Use common A2–B1 vocabulary and straightforward sentences in standard German. Keep more advanced terms when they are useful in the setting and help the learner express the whole idea.
 - One way of saying each thing; du/Sie as is most common in that setting
 - **No repeats in the whole library**: every line of mine must be new across all projects and scenes. General phrases like "please repeat that", "please speak more slowly" and "can we switch to English" appear only once, in the scene where they fit most naturally. The other side's lines may repeat.
 - **What counts as a repeat**: two lines that are nearly the same, so practicing the second teaches nothing new (such as the same pattern with one noun swapped). Two lines with a similar meaning but clearly different wording are not repeats, and both can stay.

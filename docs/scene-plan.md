@@ -1,81 +1,299 @@
-# Scene plan
+# 场景规划
 
-Scenes planned for each topic, in order of priority. Each scene has one of three statuses: **planned**, **draft** (in `drafts/`) and **published** (in `projects/`).
-Update the status after each batch, and add new scene ideas under the right topic. Titles and focuses are only working drafts and can change during writing.
+按章顺序规划德国生活和工作中的德语口语练习。第 1、11、12 章归入长期使用的 `bewerbung` 工作项目，第 2–10 章归入 `alltag` 日常交际项目。每节的数字包含已经入库的场景。
 
-Job interviews have their own project, `bewerbung` ("German job interviews"). Every other topic goes into `alltag` ("Everyday German").
+每次生成或补全一章，先用整章文本审稿。用户审核通过后，按该章实际缺少的音频合成和入库，结合月度 ElevenLabs 额度安排各章的生成时间。已经合成的音频可以复用。
 
-## 1. Shopping → alltag
+每个场景只练一件能在几轮内说清楚的事，通常背两到三句自己的台词。优先使用常用词和简单的表达，让学习者能完整地说清楚。确实用得上的词可以保留，例如招聘方常用的 `Teilzeit`。选题时检查各节是否覆盖发起请求、核对信息、协商、应对变动和确认下一步。同一个任务只换商品、地点或时间时，优先保留一场。
 
-| Working title | Working focus | Status |
+## English overview
+
+The German curriculum is organized by situation and completed one chapter at a time. Chapters 1, 11 and 12 belong to the work project; chapters 2–10 belong to Everyday German. Review the scripts before generating audio, and reuse existing clips. Chapter 1 (Job search) is complete with 52 scenes. The remaining chapters cover social life, housing, shopping and services, travel, health and care, public services, money and contracts, learning and community, emergencies, and communication inside and outside work. The chapter and section tables below track counts and audio budgets.
+
+## 章目录和预算
+
+| 章 | 场景总量 | 已入库 | 待新增 | 待新增的 ElevenLabs credits |
+|---|---:|---:|---:|---:|
+| 1. 找工作 | 52 | 52 | 0 | 0 |
+| 2. 人际交往与社交 | 28 | 13 | 15 | 1,500–2,250 |
+| 3. 住房与邻里 | 35 | 2 | 33 | 3,300–4,950 |
+| 4. 购物、餐饮与生活服务 | 35 | 10 | 25 | 2,500–3,750 |
+| 5. 出行与旅行 | 32 | 0 | 32 | 3,200–4,800 |
+| 6. 医疗、健康与照护 | 30 | 3 | 27 | 2,700–4,050 |
+| 7. 行政与公共服务 | 26 | 0 | 26 | 2,600–3,900 |
+| 8. 钱、账单与合同 | 26 | 0 | 26 | 2,600–3,900 |
+| 9. 学习、活动与社区 | 24 | 0 | 24 | 2,400–3,600 |
+| 10. 突发情况与求助 | 22 | 0 | 22 | 2,200–3,300 |
+| 11. 工作中的内部沟通 | 38 | 0 | 38 | 3,800–5,700 |
+| 12. 工作中的对外沟通 | 36 | 0 | 36 | 3,600–5,400 |
+| **合计** | **384** | **80** | **304** | **30,400–45,600** |
+
+- **分节估算。** 下文每节的总量减去已入库数，就是该节的新增量。按当前账户的实测计费，每新增一场预算 **100–150 credits**。
+- **计算依据。** 音频脚本对学习者台词生成两个声音，对方台词生成一个声音。现有 28 个双方各说两到三轮的场景，按同一规则计算，中间一半的场景每场送入约 231–326 个德语字符。预算取每场约 230–330 字符。
+- **真实样例。** 2026 年 12 月 7 日用仓库配置的 Eleven v4 生成「请求考虑时间」。双方各两句，共六段音频，合计 285 个输入字符。六次 API 响应报告 126 credits，账户计数更新后也确认扣了 126。样例已入库，正式生成第 1 章时复用了这六段音频。[样例场景](../projects/bewerbung/scenes/bewerbung-angebot-bedenkzeit.json)
+- **预算范围。** 表中 credits 是首次合成的用量估算。改稿后重生成、每次请求的取整、已有音频缓存和账户费率都可能改变实扣。若按每字符 1 credit 预留，剩余 304 场大约需要 **7.0 万–10.0 万 credits**。[ElevenLabs 字符计费说明](https://elevenlabs.io/docs/help-center/account/general/how-is-character-length-calculated) · [ElevenLabs API 定价](https://elevenlabs.io/pricing/api)
+- **文本生成。** 场景 JSON 粗估每场 150–250 个输出 token。剩余 304 场约 **4.6 万–7.6 万输出 token**，输入上下文、重写和审稿另计。
+
+## 各章分节
+
+### 1. 找工作
+
+全章 52 场均已通过审核并入库。[第一章完整审核稿](chapter-01-review.md)
+
+本章新增 34 场，正式合成 198 段新音频，消耗 **3,923 credits**。加上试做时已合成并复用的 6 段音频，本章新增内容共消耗 **4,049 credits**。
+
+| 节 | 总量 | 已入库 | 新增 credits | 练习范围 |
+|---|---:|---:|---:|---|
+| 找岗位与请人引荐 | 4 | 4 | 0 | 问是否在招人、说自己在找哪类岗位、请熟人介绍联系人 |
+| 投递与补材料 | 4 | 4 | 0 | 问该把材料发给谁、确认对方收到、确认缺件和补交方式 |
+| 招聘来电与初筛 | 5 | 5 | 0 | 接猎头或招聘方来电、改时间回拨、说明求职状态和基本偏好 |
+| 安排面试与到场 | 6 | 6 | 0 | 协商时间、确认线上或现场、找不到链接或地点时联系、前台报到 |
+| 面试开场与自我介绍 | 6 | 6 | 0 | 开场寒暄、简述背景、讲清想找的工作 |
+| 动机与经历追问 | 7 | 7 | 0 | 解释换方向和应聘动机、举真实例子、简述个人贡献 |
+| 工作语言与临场澄清 | 5 | 5 | 0 | 描述德语水平、询问团队用语、听不清时确认问题或请求换语言 |
+| 面试结尾与后续 | 5 | 5 | 0 | 向面试官提问、确认后续、过了约定时间后礼貌跟进 |
+| 工作条件与录用答复 | 6 | 6 | 0 | 问工作地点、时间和薪酬范围、争取考虑时间、接受或婉拒 |
+| 入职前联络 | 4 | 4 | 0 | 确认开始日期、问首日安排、联系入职负责人、说明材料或时间变动 |
+
+### 2. 人际交往与社交
+
+| 节 | 总量 | 已入库 | 新增 credits | 练习范围 |
+|---|---:|---:|---:|---|
+| 初识与互相介绍 | 5 | 4 | 100–150 | 聊来历、工作、爱好和怎么认识共同朋友 |
+| 闲聊与自然接话 | 6 | 3 | 300–450 | 聊天气、周末或近况，顺着一句回答追问或换话题 |
+| 邀约与安排见面 | 5 | 3 | 200–300 | 发邀请、说能不能来、定时间地点、临时改约 |
+| 家乡与在德国的生活 | 4 | 3 | 100–150 | 介绍成长的地方、分享生活差异、聊想家和适应 |
+| 表达感受、态度和界限 | 4 | 0 | 400–600 | 表达高兴或担心、表示不同看法、婉拒不想做的事 |
+| 误会与关系修复 | 4 | 0 | 400–600 | 说明原意、为冒犯道歉、回应道歉或把话说开 |
+
+### 3. 住房与邻里
+
+| 节 | 总量 | 已入库 | 新增 credits | 练习范围 |
+|---|---:|---:|---:|---|
+| 找房与看房 | 5 | 0 | 500–750 | 询问房源、约看房、确认房内有无设备和基本租住条件 |
+| 入住交接 | 5 | 0 | 500–750 | 领钥匙、确认门铃和设施、指出交接时发现的问题 |
+| 报修与描述故障 | 6 | 0 | 600–900 | 说明哪里坏了、从何时开始、还能否使用及影响范围 |
+| 安排上门与追问维修 | 5 | 0 | 500–750 | 协调在家时间、约进门方式、遇到没人上门或没修好时跟进 |
+| 邻里与共同空间 | 5 | 1 | 400–600 | 楼道打招呼、商量噪音和清洁、协调共用空间 |
+| 邻里互助和代收 | 5 | 1 | 400–600 | 请邻居帮忙、代收或领取东西、交代怎么联系 |
+| 搬离和退房 | 4 | 0 | 400–600 | 约退房交接、说明清空情况、交还钥匙、确认退房后的联系 |
+
+### 4. 购物、餐饮与生活服务
+
+| 节 | 总量 | 已入库 | 新增 credits | 练习范围 |
+|---|---:|---:|---:|---|
+| 选商品与说清需要 | 5 | 4 | 100–150 | 问商品是什么、要多少、怎么切、有没有替代品 |
+| 商店结账与收据 | 5 | 1 | 400–600 | 选付款方式、要收据、核对商品是否扫对 |
+| 预约生活服务 | 5 | 0 | 500–750 | 说明想做的服务、问有无空位、变更预约、确认取件时间 |
+| 餐饮入座与点单 | 6 | 4 | 200–300 | 问空位、点饮料和餐食、提出饮食要求、追加点单 |
+| 餐饮问题与结账 | 5 | 1 | 400–600 | 说明上错菜、询问等待时间、分开付或确认账单 |
+| 退换与补救 | 5 | 0 | 500–750 | 说明商品问题、提供购买凭证、协商退换或替代方案 |
+| 快递柜台与投递异常 | 4 | 0 | 400–600 | 从柜台寄取、问领取凭证、核对误投后怎么查 |
+
+### 5. 出行与旅行
+
+| 节 | 总量 | 已入库 | 新增 credits | 练习范围 |
+|---|---:|---:|---:|---|
+| 问路与确认方向 | 4 | 0 | 400–600 | 确认入口、问接下来怎么走、核对走路时间 |
+| 买票与确认效力 | 4 | 0 | 400–600 | 说明目的地、问票适用的区域、确认已有车票能否使用 |
+| 站台、换乘和下车 | 5 | 0 | 500–750 | 问从哪一侧上车、确认怎么换乘、问哪里下车 |
+| 晚点、取消和替代行程 | 5 | 0 | 500–750 | 确认下一班、听懂临时变化、商量怎么继续走 |
+| 自行车、出租车与停车 | 5 | 0 | 500–750 | 说明上下车地点和路线、问自行车或车辆该停哪里 |
+| 住宿到店和离店 | 5 | 0 | 500–750 | 确认预订、说清入住安排、处理房卡或退房时间 |
+| 行李和旅途联络 | 4 | 0 | 400–600 | 问能否寄存、确认怎么领回、通知等候的人行程变化 |
+
+### 6. 医疗、健康与照护
+
+| 节 | 总量 | 已入库 | 新增 credits | 练习范围 |
+|---|---:|---:|---:|---|
+| 初次预约和诊所接待 | 4 | 0 | 400–600 | 说明就诊来意、约时间、确认要带的资料 |
+| 向诊所说明不适 | 5 | 0 | 500–750 | 说清哪里不舒服、多久、是否影响睡觉或日常活动 |
+| 药店和用药沟通 | 5 | 3 | 200–300 | 向药师描述症状、凭处方取药、确认对方交代的用法 |
+| 诊中澄清和确认 | 4 | 0 | 400–600 | 请解释没听懂的问题、复述自己听到的安排、确认下一步 |
+| 检查安排与结果 | 4 | 0 | 400–600 | 问去哪检查、怎么联系、何时及如何收到结果 |
+| 复诊与沟通变化 | 4 | 0 | 400–600 | 说明情况是否有变化、联系原诊所、确认复诊时间 |
+| 陪伴和照护 | 4 | 0 | 400–600 | 说明陪谁到场、帮忙转述、交代接送和日常照护安排 |
+
+### 7. 行政与公共服务
+
+| 节 | 总量 | 已入库 | 新增 credits | 练习范围 |
+|---|---:|---:|---:|---|
+| 找负责机构和窗口 | 4 | 0 | 400–600 | 说明来办什么、确认是否来对地方、请对方指路 |
+| 预约与柜台报到 | 5 | 0 | 500–750 | 问是否需要预约、报到、确认等待顺序 |
+| 准备资料和补交 | 5 | 0 | 500–750 | 问带原件还是复印件、确认缺什么、协调怎么补 |
+| 理解通知和要求 | 4 | 0 | 400–600 | 请对方解释通知、核对日期和需要采取的行动 |
+| 确认办理进度 | 4 | 0 | 400–600 | 提供参考信息、问是否已处理、问怎么收到结果 |
+| 更正和重新办理 | 4 | 0 | 400–600 | 指出记录有误、说明正确资料、确认怎样改正 |
+
+### 8. 钱、账单与合同
+
+| 节 | 总量 | 已入库 | 新增 credits | 练习范围 |
+|---|---:|---:|---:|---|
+| 银行柜台和账户服务 | 4 | 0 | 400–600 | 说明需要办什么、核对联系信息、问怎么获得账户资料 |
+| 转账和支付异常 | 4 | 0 | 400–600 | 说明没到账或出现不明扣款、确认能怎样查询 |
+| 核对账单和费用 | 5 | 0 | 500–750 | 问一项费用的来源、核对付款金额、协商如何更正 |
+| 问清合同条款 | 5 | 0 | 500–750 | 确认期限、计费周期、续约方式、何时能取消 |
+| 变更或取消服务 | 4 | 0 | 400–600 | 说清要变更什么、确认生效时间、索要确认 |
+| 联系保险和跟进报案 | 4 | 0 | 400–600 | 说明发生了什么、确认所需材料、问谁负责和何时回复 |
+
+### 9. 学习、活动与社区
+
+| 节 | 总量 | 已入库 | 新增 credits | 练习范围 |
+|---|---:|---:|---:|---|
+| 报课与了解学习安排 | 4 | 0 | 400–600 | 问课程程度、名额、上课地点、缺席怎样处理 |
+| 和学校或组织者联系 | 4 | 0 | 400–600 | 说明联系原因、约谈、确认活动要求和通知 |
+| 参加活动与现场报到 | 4 | 0 | 400–600 | 问能否参加、到场确认登记、说明迟到或换人 |
+| 社团与兴趣小组 | 4 | 0 | 400–600 | 问能否试参加、说明经验、确认下次怎么参加 |
+| 图书馆与文化设施 | 4 | 0 | 400–600 | 办借阅、问放在哪里、续借或确认归还 |
+| 社区互助与志愿活动 | 4 | 0 | 400–600 | 提出能帮什么、协调时间、确认分工和集合地点 |
+
+### 10. 突发情况与求助
+
+| 节 | 总量 | 已入库 | 新增 credits | 练习范围 |
+|---|---:|---:|---:|---|
+| 当场请求帮助 | 4 | 0 | 400–600 | 叫住路人、说明位置、简短说自己需要什么 |
+| 遗失与失物查询 | 4 | 0 | 400–600 | 描述物品、说最后出现的位置、确认找到后如何联系 |
+| 进不去、出不来或被困 | 4 | 0 | 400–600 | 说明进出受阻的地点和情况、联系能帮忙的人 |
+| 事故发生后的说明 | 4 | 0 | 400–600 | 说明看到的经过、有几个人受影响、确认对方的问题 |
+| 听清现场指示 | 3 | 0 | 300–450 | 问要去哪里等、请重复没听懂的关键指示、复述确认 |
+| 通知他人与后续联络 | 3 | 0 | 300–450 | 告知受影响的人、确认能否代办、约定之后如何联系 |
+
+### 11. 工作中的内部沟通
+
+| 节 | 总量 | 已入库 | 新增 credits | 练习范围 |
+|---|---:|---:|---:|---|
+| 入职后的日常安排 | 4 | 0 | 400–600 | 找负责人、弄清团队用语和联系习惯、问常用资源在哪里 |
+| 排班、请假与替班 | 5 | 0 | 500–750 | 说什么时候不在、申请换班、确认谁接替及时间 |
+| 请求协助与协商优先级 | 5 | 0 | 500–750 | 说明卡在哪、问谁有空、出现两项紧急任务时确认顺序 |
+| 交接、分工与进度 | 5 | 0 | 500–750 | 交代已完成和待处理事项、确认谁接手及下一步 |
+| 会议中的发言和澄清 | 5 | 0 | 500–750 | 加入讨论、询问建议、确认决定和会后分工 |
+| 反馈、分歧与修复 | 5 | 0 | 500–750 | 说清影响、提出调整、对误会或不合适的说法作出回应 |
+| 工作安排临时变化 | 4 | 0 | 400–600 | 告知延期、联系受影响的人、协调替代安排 |
+| 同事日常相处 | 5 | 0 | 500–750 | 聊午饭和休息、欢迎新同事、感谢帮忙、回应邀请 |
+
+### 12. 工作中的对外沟通
+
+| 节 | 总量 | 已入库 | 新增 credits | 练习范围 |
+|---|---:|---:|---:|---|
+| 初次接触与接待 | 4 | 0 | 400–600 | 接待来访的顾客、客户、合作方或供应商，确认联系目的 |
+| 补充和核对信息 | 5 | 0 | 500–750 | 问清名字、日期、参考信息和联系方法，避免误解 |
+| 说明安排并提供选项 | 5 | 0 | 500–750 | 说明现有安排、确认对方偏好、给出可行选择 |
+| 变更和延期 | 5 | 0 | 500–750 | 通知安排变化、说明影响、约定新的时间或方式 |
+| 解释进度和回访 | 5 | 0 | 500–750 | 说明做到哪一步、什么时候能确认、如何主动回访 |
+| 回应投诉和误会 | 4 | 0 | 400–600 | 让对方说清遇到的问题、核对情况、说明会怎么处理 |
+| 对接外部人员和交付 | 4 | 0 | 400–600 | 和访客、合作方、供应商核对到场、收交方式和对接人 |
+| 转接与确认后续 | 4 | 0 | 400–600 | 告知该找谁、转述关键信息、确认对方是否知道下一步 |
+
+## 已登记场景
+
+场景状态分为**计划**、**草稿**和**已入库**。草稿放在 drafts/，正式场景放在 projects/。每批完成后在对应章节记录标题、练习重点和状态。
+
+### 找工作 → bewerbung（第 1 章）
+
+| 标题草案 | focus 草案 | 状态 |
 |---|---|---|
-| Bäckerei · Ordering bread | Ordering bread and saying how many | published |
-| Bäckerei · What's this? | Asking about an unfamiliar pastry | published |
-| Bäckerei · Paying | Card or cash, bag or no bag | published |
-| Metzgerei · Buying meat by weight | Ordering meat by weight | published |
-| Metzgerei · Slicing and “anything else?” | Saying the kind of ham and how to cut it, then wrapping up | published |
+| Empfang · 前台报到 | 在前台说明来面试 | 已入库 |
+| 开场寒暄（找路、要不要喝点什么） | 应对开场寒暄 | 已入库 |
+| 自我介绍 1：学历 | 自我介绍：学历和博士后 | 已入库 |
+| 自我介绍 2：研究和技能 | 自我介绍：研究方向和工具 | 已入库 |
+| 自我介绍 3：想找的工作 | 自我介绍：目标职位 | 已入库 |
+| 德语水平：现在的水平、怎么学的 | 说明德语水平和学法 | 已入库 |
+| 德语水平：怎么继续学、工作里能否用德语 | 说明德语学习计划 | 已入库 |
+| 为什么来德国、慕尼黑 | 说明为什么选德国和慕尼黑 | 已入库 |
+| 为什么从学术界转业界 | 说明转行原因 | 已入库 |
+| 为什么这家公司、这个职位 | 说明为什么选中型企业 | 已入库 |
+| 你的优势 | 说自己的优势 | 已入库 |
+| 一句话介绍研究或项目 | 简述一个研究项目 | 已入库 |
+| 猎头电话 · 接电话 | 接猎头电话 | 已入库 |
+| 猎头电话 · 约面试时间 | 约面试时间 | 已入库 |
+| 猎头电话 · 确认细节 | 确认面试细节 | 已入库 |
+| 猎头电话 · 听不清 | 请对方重复、放慢、换英语 | 已入库 |
+| 结尾 · 我想问的问题（团队、下一步） | 向面试官提问 | 已入库 |
+| 结尾 · 问后续流程 | 问后续流程 | 已入库 |
+| Jobangebot · 请求考虑时间 | 争取考虑录用的时间 | 已入库 |
+| 招聘方 · 问岗位还招不招 | 确认招聘是否仍开放 | 已入库 |
+| 朋友 · 请留意岗位 | 请熟人帮忙留意岗位 | 已入库 |
+| 熟人 · 请帮忙引荐 | 请熟人介绍联系人 | 已入库 |
+| 招聘方 · 问岗位是否接受兼职 | 确认岗位接受兼职 | 已入库 |
+| 招聘方 · 问投递方式 | 确认申请材料的投递渠道 | 已入库 |
+| 招聘方 · 确认材料已收到 | 核对申请是否送达 | 已入库 |
+| 招聘方 · 问清缺的是哪份材料 | 确认缺失的材料 | 已入库 |
+| 招聘方 · 协商晚点补交 | 协商补交材料的时间 | 已入库 |
+| 猎头 · 现在不方便接听 | 约个时间再回电话 | 已入库 |
+| 招聘方 · 问是否必须搬家 | 确认能否留在慕尼黑 | 已入库 |
+| 招聘方 · 说明同时在看机会 | 说明是否还有别的申请 | 已入库 |
+| 猎头 · 说明你想做的工作 | 说明感兴趣的具体工作 | 已入库 |
+| 招聘方 · 改已约好的面试 | 提前请求改面试时间 | 已入库 |
+| 招聘方 · 请重发面试链接 | 解决线上面试链接失效 | 已入库 |
+| 招聘方 · 通知面试会迟到 | 提前通知并确认能否继续 | 已入库 |
+| 面试官 · 问自我介绍从哪里开始 | 确认自我介绍的起点 | 已入库 |
+| 面试官 · 面试前问能否做笔记 | 礼貌请求做笔记 | 已入库 |
+| 面试官 · 说研究能力怎么用 | 解释研究经验的实际用途 | 已入库 |
+| 面试官 · 澄清博士后时间 | 按时间说明学历和经历 | 已入库 |
+| 面试官 · 问团队实际用什么语言 | 了解团队日常工作用语 | 已入库 |
+| 面试官 · 确认要哪类例子 | 澄清面试提问的范围 | 已入库 |
+| 招聘方 · 过了约定时间后跟进 | 礼貌询问招聘进度 | 已入库 |
+| 面试官 · 问怎样补发材料 | 确认面试后补发资料 | 已入库 |
+| 招聘方 · 被拒后请对方给反馈 | 询问下次可以改进什么 | 已入库 |
+| 招聘方 · 问薪资范围 | 开口询问薪资区间 | 已入库 |
+| 招聘方 · 问每周进办公室几天 | 确认远程和到岗安排 | 已入库 |
+| 招聘方 · 请发书面录用条件 | 索要书面录用信息 | 已入库 |
+| 招聘方 · 接受录用 | 明确答复接受录用 | 已入库 |
+| 招聘方 · 婉拒录用 | 礼貌拒绝录用 | 已入库 |
+| 人事 · 协商推迟开始日期 | 协商新的入职日期 | 已入库 |
+| 人事 · 问第一天到哪报到 | 确认首日报到方式 | 已入库 |
+| 人事 · 确认入职联系人 | 找到入职前的联系人 | 已入库 |
+| 人事 · 问入职材料的提交渠道 | 确认个人资料怎么交 | 已入库 |
 
-## 2. Socializing → alltag
+### 人际交往与社交 → alltag（第 2 章）
 
-| Working title | Working focus | Status |
+| 标题草案 | focus 草案 | 状态 |
 |---|---|---|
-| Meeting people · Where are you from? | Saying where you're from | published |
-| Meeting people · How long and why Germany | Saying how long you've been here and why | published |
-| Meeting people · What do you do? | Talking about your work | published |
-| Meeting people · Hobbies | Talking about hobbies | published |
-| About China · Your hometown | Describing your hometown | published |
-| About China · The biggest difference from Germany | Comparing China and Germany | published |
-| About China · Missing home | Talking about homesickness | published |
-| Small talk · The weather | Chatting about the weather | published |
-| Small talk · Your weekend | Saying what you did on the weekend | published |
-| Small talk · Vacation plans | Talking about vacation plans | published |
-| Making plans · Asking someone to go cycling | Making plans with someone | published |
-| Making plans · Saying yes, settling on a time and place | Accepting an invitation and settling on a time and place | published |
-| Making plans · Saying no and rescheduling | Turning down an invitation and suggesting another time | published |
-| Neighbors · Chatting in the stairwell | Responding to a neighbor's small talk about the weather | published |
-| Neighbors · Picking up a parcel | Collecting a parcel from a neighbor | published |
+| 认识新朋友 · 从哪来 | 说自己从哪来 | 已入库 |
+| 认识新朋友 · 来德国多久、为什么来 | 说来德国多久和原因 | 已入库 |
+| 认识新朋友 · 做什么工作 | 介绍自己的工作 | 已入库 |
+| 认识新朋友 · 爱好 | 聊爱好 | 已入库 |
+| 关于中国 · 来自哪里 | 介绍家乡 | 已入库 |
+| 关于中国 · 和德国最大的不同 | 比较中德差异 | 已入库 |
+| 关于中国 · 想不想家 | 聊想家 | 已入库 |
+| 闲聊 · 天气 | 聊天气 | 已入库 |
+| 闲聊 · 周末做了什么 | 说周末做了什么 | 已入库 |
+| 闲聊 · 假期计划 | 说假期计划 | 已入库 |
+| 邀约 · 约人骑车 | 主动约人 | 已入库 |
+| 邀约 · 接受邀请、约时间地点 | 接受邀请、定时间地点 | 已入库 |
+| 邀约 · 婉拒、改时间 | 婉拒并约别的时间 | 已入库 |
 
-## 3. Job interviews → bewerbung
+### 住房与邻里 → alltag（第 3 章）
 
-| Working title | Working focus | Status |
+| 标题草案 | focus 草案 | 状态 |
 |---|---|---|
-| Empfang · Checking in at reception | Telling reception you're here for an interview | published |
-| Opening small talk (finding the way, something to drink) | Handling small talk at the start | published |
-| Introducing yourself 1: education | Introducing yourself: PhD and postdoc | published |
-| Introducing yourself 2: research and skills | Introducing yourself: research areas and tools | published |
-| Introducing yourself 3: the job you want | Introducing yourself: the role you're after | published |
-| German level: where you are, how you learned | Describing your German level and how you learned it | published |
-| German level: how you'll keep learning, working in German | Explaining your plan for learning German | published |
-| Why Germany, why Munich | Explaining why you chose Germany and Munich | published |
-| Why move from academia to industry | Explaining why you're changing careers | published |
-| Why this company, this role | Explaining why you want a mid-sized company | published |
-| Your strengths | Talking about your strengths | published |
-| Describing a research project in a sentence or two | Summarizing a research project | published |
-| Recruiter call · Taking the call | Taking a call from a recruiter | published |
-| Recruiter call · Scheduling the interview | Arranging an interview time | published |
-| Recruiter call · Checking the details | Confirming interview details | published |
-| Recruiter call · Didn't catch that | Asking someone to repeat, slow down or switch to English | published |
-| Wrapping up · My questions (team, next steps) | Asking the interviewer questions | published |
-| Wrapping up · Next steps | Asking about next steps | published |
+| 邻居 · 楼道寒暄 | 回应邻居的天气寒暄 | 已入库 |
+| 邻居 · 取快递 | 去邻居家取快递 | 已入库 |
 
-## 4. Eating out → alltag
+### 购物 → alltag（第 4 章）
 
-| Working title | Working focus | Status |
+| 标题草案 | focus 草案 | 状态 |
 |---|---|---|
-| Restaurant · Getting a table | Asking if there's a free table | published |
-| Restaurant · Ordering drinks | Ordering drinks | published |
-| Restaurant · Ordering and asking what's good | Ordering and asking for a recommendation | published |
-| Restaurant · Another one, please | Ordering another drink mid-meal | published |
-| Restaurant · Paying the bill | Paying together and rounding up for the tip | published |
+| Bäckerei · 点面包 | 点面包和数量 | 已入库 |
+| Bäckerei · 问这是什么 | 问不认识的点心 | 已入库 |
+| Bäckerei · 结账 | 刷卡还是现金、要不要袋子 | 已入库 |
+| Metzgerei · 按重量买肉 | 按重量点肉 | 已入库 |
+| Metzgerei · 切法和“还要别的吗” | 说火腿种类切法、结束点单 | 已入库 |
 
-## 5. Health → alltag
+### 餐饮 → alltag（第 4 章）
 
-| Working title | Working focus | Status |
+| 标题草案 | focus 草案 | 状态 |
 |---|---|---|
-| Apotheke · Describing symptoms | Saying how long and how bad | published |
-| Apotheke · Checking the dosage | Asking how to take a medicine | published |
-| Apotheke · Picking up a prescription, ordering what's out of stock | Filling a prescription and asking when to come back | published |
+| Restaurant · 问空位、入座 | 问有没有空位 | 已入库 |
+| Restaurant · 点饮料 | 点饮料 | 已入库 |
+| Restaurant · 点菜、问推荐 | 点菜和问推荐 | 已入库 |
+| Restaurant · 再要一杯 | 中途向服务员再要一杯 | 已入库 |
+| Restaurant · 结账 | 一起付、凑整给小费 | 已入库 |
 
-## Later
+### 医疗 → alltag（第 6 章）
 
-Housing (someone at the door), work communication (asking a colleague for help or confirming something), socializing at work, hobbies, getting around, admin and banking, emergencies.
+| 标题草案 | focus 草案 | 状态 |
+|---|---|---|
+| Apotheke · 描述症状 | 说症状多久、多严重 | 已入库 |
+| Apotheke · 确认用法和剂量 | 问用法用量 | 已入库 |
+| Apotheke · 凭处方取药、没货要订 | 取处方药、问何时来取 | 已入库 |
