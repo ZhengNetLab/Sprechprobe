@@ -17,15 +17,15 @@ Scenes adapted from DW's Nicos Weg course. Each lesson's dialogue (Manuskript) i
 | 章 | 课 | 场景 | 状态 |
 |---|---|---|---|
 | Intro | 1 Hallo! | — 只有问候 | 跳过 |
-| Intro | 2 Kein Problem! | nw-a1-taxi-ziel | 草稿 |
-| Intro | 3 Tschüss! | nw-a1-flughafen-hilfe | 草稿 |
+| Intro | 2 Kein Problem! | nw-a1-taxi-ziel | 已入库 |
+| Intro | 3 Tschüss! | nw-a1-flughafen-hilfe | 已入库 |
 | Intro | 4 Von A bis Z | — 只有名字介绍，并入 kennenlernen | 跳过 |
-| 1 Kennenlernen | 5 Ich heiße Emma | nw-a1-kennenlernen（与第 7 课合并） | 草稿 |
-| 1 Kennenlernen | 6 Das ist Nico | nw-a1-taxi-tasche | 草稿 |
-| 1 Kennenlernen | 7 Woher kommst du? | nw-a1-kennenlernen | 草稿 |
-| 1 Kennenlernen | 8 Nico hat ein Problem | nw-a1-telefon-polizei | 草稿 |
+| 1 Kennenlernen | 5 Ich heiße Emma | nw-a1-kennenlernen（与第 7 课合并） | 已入库 |
+| 1 Kennenlernen | 6 Das ist Nico | nw-a1-taxi-tasche | 已入库 |
+| 1 Kennenlernen | 7 Woher kommst du? | nw-a1-kennenlernen | 已入库 |
+| 1 Kennenlernen | 8 Nico hat ein Problem | nw-a1-telefon-polizei | 已入库 |
 | 2 Kontaktinformationen | 9 Zahlen von 1 bis 100 | — 只有数数 | 跳过 |
 | 2 Kontaktinformationen | 10 Wichtige Nummern | — 电台剧情 | 跳过 |
-| 2 Kontaktinformationen | 11 Adressen | nw-a1-handynummer, nw-a1-radio-tasche | 草稿 |
-| 2 Kontaktinformationen | 12 Auf dem Amt | nw-a1-polizei-angaben | 草稿 |
+| 2 Kontaktinformationen | 11 Adressen | nw-a1-handynummer, nw-a1-radio-tasche | 已入库 |
+| 2 Kontaktinformationen | 12 Auf dem Amt | nw-a1-polizei-angaben | 已入库 |
 | 3–18 | 13–76 | | 待整理 |
