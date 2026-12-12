@@ -1,0 +1,33 @@
+{
+  "id": "nw-a1-handynummer",
+  "title": "Kindergeburtstag · 留手机号",
+  "title_en": "Kindergeburtstag · Giving your mobile number",
+  "context_zh": "你是 Lisa，送 Emma 去参加生日会，走之前给另一个孩子的妈妈留手机号：0173 90 76 34 2。（Nicos Weg A1 第 11 集）",
+  "context_en": "You're Lisa, dropping Emma off at a birthday party, and you leave your mobile number, 0173 90 76 34 2, with another child's mum before you go. (Nicos Weg A1, episode 11)",
+  "focus_zh": "报手机号、确认数字",
+  "focus_en": "Giving a phone number and confirming digits",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lottes Mutter",
+      "de": "Gibst du mir noch deine Handynummer?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "答应，然后报号码",
+      "hint_en": "Say sure, then give the number",
+      "de": "Klar: 0173 90 76 34 2."
+    },
+    {
+      "role": "other",
+      "speaker": "Lottes Mutter",
+      "de": "Moment, die letzte Zahl, war das eine Sieben?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不是，纠正最后一位",
+      "hint_en": "Say no and correct the last digit",
+      "de": "Nein, eine Zwei."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# Nicos Weg 导入规划
+
+把 DW 德语课程 [Nicos Weg](https://learngerman.dw.com/de/nicos-weg/c-36519687) 的对话改编成场景，放进 `nicos-weg-a1`（以后是 `nicos-weg-a2`、`nicos-weg-b1`）项目。仅供个人使用。
+
+## English overview
+
+Scenes adapted from DW's Nicos Weg course. Each lesson's dialogue (Manuskript) is cleaned up: greetings, goodbyes, English filler, plot-only lines and anything that repeats the library are dropped, and the rest becomes 0–2 short scenes. The learner plays whichever character has the useful lines (usually Nico, sometimes Lisa). Scene ids start with `nw-a1-`. Raw DW scripts are not committed. Audio is generated only after a sample has been approved.
+
+## 改编规则
+
+- 每课只留能开口练的部分；寒暄、告别、英语夹杂、纯剧情的台词删掉，和库里已有台词重复的也删掉。一课可以产出 0–2 个场景。
+- 学习者扮演台词最有用的角色（通常是 Nico，有时是 Lisa），context 里写明角色和集数。
+- 原台词能用就保留，不自然或太碎的改写成简单常用的说法。
+
+## A1 进度
+
+| 章 | 课 | 场景 | 状态 |
+|---|---|---|---|
+| Intro | 1 Hallo! | — 只有问候 | 跳过 |
+| Intro | 2 Kein Problem! | nw-a1-taxi-ziel | 已入库 |
+| Intro | 3 Tschüss! | nw-a1-flughafen-hilfe | 已入库 |
+| Intro | 4 Von A bis Z | — 只有名字介绍，并入 kennenlernen | 跳过 |
+| 1 Kennenlernen | 5 Ich heiße Emma | nw-a1-kennenlernen（与第 7 课合并） | 已入库 |
+| 1 Kennenlernen | 6 Das ist Nico | nw-a1-taxi-tasche | 已入库 |
+| 1 Kennenlernen | 7 Woher kommst du? | nw-a1-kennenlernen | 已入库 |
+| 1 Kennenlernen | 8 Nico hat ein Problem | nw-a1-telefon-polizei | 已入库 |
+| 2 Kontaktinformationen | 9 Zahlen von 1 bis 100 | — 只有数数 | 跳过 |
+| 2 Kontaktinformationen | 10 Wichtige Nummern | — 电台剧情 | 跳过 |
+| 2 Kontaktinformationen | 11 Adressen | nw-a1-handynummer, nw-a1-radio-tasche | 已入库 |
+| 2 Kontaktinformationen | 12 Auf dem Amt | nw-a1-polizei-angaben | 已入库 |
+| 3–18 | 13–76 | | 待整理 |

@@ -1,0 +1,55 @@
+{
+  "id": "nw-a1-radio-tasche",
+  "title": "Radio · 描述丢失的包、说交到哪",
+  "title_en": "Radio · Describing a lost bag and where to hand it in",
+  "context_zh": "你是 Lisa，在电台热线里替 Nico 找包：描述包的样子，说找到后请交到警察局（Schreinerstraße 144）。（Nicos Weg A1 第 11 集）",
+  "context_en": "You're Lisa, on a radio phone-in, looking for Nico's bag: describe it and ask whoever finds it to hand it in at the police station on Schreinerstraße 144. (Nicos Weg A1, episode 11)",
+  "focus_zh": "描述失物、说地址",
+  "focus_en": "Describing a lost item and giving an address",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Moderatorin",
+      "de": "Wie sieht die Tasche denn aus?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说颜色，和上面的自行车图案贴布",
+      "hint_en": "Give the colour and mention the bicycle patch",
+      "de": "Sie ist schwarz und hat einen Aufnäher mit einem Fahrrad."
+    },
+    {
+      "role": "other",
+      "speaker": "Moderatorin",
+      "de": "Und was ist drin?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说护照和手机都在里面",
+      "hint_en": "Say his passport and phone are inside",
+      "de": "Sein Pass und sein Handy."
+    },
+    {
+      "role": "other",
+      "speaker": "Moderatorin",
+      "de": "Und wenn jemand die Tasche findet?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "请对方交到警察局，说街名和门牌号",
+      "hint_en": "Ask them to take it to the police, and give the street and number",
+      "de": "Bitte gebt sie bei der Polizei ab, Schreinerstraße 144."
+    },
+    {
+      "role": "other",
+      "speaker": "Moderatorin",
+      "de": "Scheinerstraße 144?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "纠正街名",
+      "hint_en": "Correct the street name",
+      "de": "Nein, Schreinerstraße, mit R."
+    }
+  ]
+}

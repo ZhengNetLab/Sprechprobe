@@ -1,0 +1,38 @@
+{
+  "id": "nw-a1-taxi-tasche",
+  "title": "Tankstelle · 介绍别人、问司机",
+  "title_en": "Tankstelle · Introducing someone and asking the driver",
+  "context_zh": "你是 Lisa。Nico 在加油站拦下一辆出租车，司机很生气。你来介绍自己和 Nico，问包是不是在车上。（Nicos Weg A1 第 6 集）",
+  "context_en": "You're Lisa. Nico has stopped a taxi at the petrol station and the driver is annoyed. Introduce yourself and Nico, and ask whether the bag is in the car. (Nicos Weg A1, episode 6)",
+  "focus_zh": "介绍自己和别人、询问",
+  "focus_en": "Introducing people and asking a stranger",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Taxifahrer",
+      "de": "Sag mal, spinnt der? Was ist denn los?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "道歉，介绍自己和 Nico",
+      "hint_en": "Apologise and introduce yourself and Nico",
+      "de": "Entschuldigung! Ich bin Lisa Brunner, und das ist Nico."
+    },
+    {
+      "role": "other",
+      "speaker": "Taxifahrer",
+      "de": "Und?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说 Nico 想要什么，再问包的事",
+      "hint_en": "Say what Nico wants, then ask about the bag",
+      "de": "Nico sucht seine Tasche. Ist sie vielleicht in Ihrem Taxi?"
+    },
+    {
+      "role": "other",
+      "speaker": "Taxifahrer",
+      "de": "Nein, hier ist keine Tasche. Keine Ahnung, wo die ist."
+    }
+  ]
+}

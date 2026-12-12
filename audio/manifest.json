@@ -2958,5 +2958,347 @@
         "duration": 2.5
       }
     }
+  ],
+  "nw-a1-flughafen-hilfe": [
+    {
+      "file": "39c128fa49fdc250.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "baa40e82a71a84d0.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "6e3b2f19e122a65c.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "1d53afd3133e3b32.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "23db9a58d9dd3089.mp3",
+        "duration": 1.5
+      },
+      "female": {
+        "file": "d8dcc14d07f5fbd0.mp3",
+        "duration": 1.6
+      }
+    }
+  ],
+  "nw-a1-handynummer": [
+    {
+      "file": "d2d4987e06781ea3.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "1bdb935458ddcc4f.mp3",
+        "duration": 6.1
+      },
+      "female": {
+        "file": "2269688d6c6999f8.mp3",
+        "duration": 6.2
+      }
+    },
+    {
+      "file": "f4c256d484735617.mp3",
+      "duration": 3.9
+    },
+    {
+      "male": {
+        "file": "67bb5748050146e8.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "2f9046faa5473ca1.mp3",
+        "duration": 1.9
+      }
+    }
+  ],
+  "nw-a1-kennenlernen": [
+    {
+      "file": "a76b0ae17e1e2429.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "4c2a988d76976bf2.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "525a87938af4f8fb.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "4c220abb84b12ac3.mp3",
+      "duration": 3.4
+    },
+    {
+      "male": {
+        "file": "430b866810668e87.mp3",
+        "duration": 1.9
+      },
+      "female": {
+        "file": "c59f244a244c9264.mp3",
+        "duration": 1.9
+      }
+    },
+    {
+      "file": "90deccbe5e6a3660.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "dfc364fb70415651.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "573f51dda52f749d.mp3",
+        "duration": 2.8
+      }
+    }
+  ],
+  "nw-a1-polizei-angaben": [
+    {
+      "file": "d5c4548da9cee3dc.mp3",
+      "duration": 3.6
+    },
+    {
+      "male": {
+        "file": "5fb4a9981a4e9c22.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "783966913db75e5b.mp3",
+        "duration": 2.7
+      }
+    },
+    {
+      "file": "7e94d4838843a2c4.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "185074d76e21bfa9.mp3",
+        "duration": 1.3
+      },
+      "female": {
+        "file": "6049d291aaebfb1c.mp3",
+        "duration": 1.3
+      }
+    },
+    {
+      "file": "fa90b95700ccbda3.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "f08a8ff8d99db4b9.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "3b796016057bf634.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "012878cfc081b966.mp3",
+      "duration": 4.7
+    },
+    {
+      "male": {
+        "file": "3394858c9f016bbe.mp3",
+        "duration": 1.9
+      },
+      "female": {
+        "file": "c428198546d9321d.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "b2dd19653c009d01.mp3",
+      "duration": 1.4
+    },
+    {
+      "male": {
+        "file": "d47caca40a1ed216.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "72ed708ee26111c2.mp3",
+        "duration": 3.7
+      }
+    }
+  ],
+  "nw-a1-radio-tasche": [
+    {
+      "file": "f632dfd51d58a3b5.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "833b6ffbd8e9a4ae.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "cd93d9e8cc285f7b.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "f4375cf3057a9fb1.mp3",
+      "duration": 1.7
+    },
+    {
+      "male": {
+        "file": "c49278defe3cd41c.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "d9f476b738e3d245.mp3",
+        "duration": 2.2
+      }
+    },
+    {
+      "file": "37bbef10a0c0961d.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "ca33270631e6e719.mp3",
+        "duration": 4.6
+      },
+      "female": {
+        "file": "25efc45bdbe9b213.mp3",
+        "duration": 4.6
+      }
+    },
+    {
+      "file": "ad7c0f10d50a3c7c.mp3",
+      "duration": 2.9
+    },
+    {
+      "male": {
+        "file": "446d9ce0294c312d.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "a8e3f019bd43a9c2.mp3",
+        "duration": 3
+      }
+    }
+  ],
+  "nw-a1-taxi-tasche": [
+    {
+      "file": "651b7737329e0261.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "97d15733f91d246f.mp3",
+        "duration": 3.9
+      },
+      "female": {
+        "file": "020bc99fa8e5e8ce.mp3",
+        "duration": 4.2
+      }
+    },
+    {
+      "file": "3670c1716bf3359c.mp3",
+      "duration": 0.7
+    },
+    {
+      "male": {
+        "file": "2af0bb08c7ac960f.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "6da5566f4d12575e.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "94436fb1ac4b54b6.mp3",
+      "duration": 4.2
+    }
+  ],
+  "nw-a1-taxi-ziel": [
+    {
+      "male": {
+        "file": "3ad669ec48f8faf3.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "73df256907004bce.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "978c08763e1221a1.mp3",
+      "duration": 4
+    },
+    {
+      "male": {
+        "file": "1327e2aeb778bdba.mp3",
+        "duration": 1.4
+      },
+      "female": {
+        "file": "99688cd2c14546a5.mp3",
+        "duration": 1.4
+      }
+    }
+  ],
+  "nw-a1-telefon-polizei": [
+    {
+      "file": "fb11d26fc1500e86.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "fa02f8d39c82a5a2.mp3",
+        "duration": 3.4
+      },
+      "female": {
+        "file": "6f1cd6a44e2f53c2.mp3",
+        "duration": 3.6
+      }
+    },
+    {
+      "file": "9cedfc142e4dda1a.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "3b0bf632e0ef17eb.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "13aee3240ed49643.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "b8e37830cfffe333.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "f4902bf7ebe43644.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "e9e7101efcf38573.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "8a3f3df550a9edf9.mp3",
+      "duration": 3
+    }
   ]
 }
