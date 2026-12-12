@@ -1,0 +1,38 @@
+{
+  "id": "nw-a1-wg-lampe",
+  "title": "WG · 修灯串",
+  "title_en": "WG · Fixing the fairy lights",
+  "context_zh": "你是 Nico，刚认识 Lisa 的室友 Sebastian 和 Nina，他们正在为晚上的派对挂灯串。（Nicos Weg A1 第 13 集）",
+  "context_en": "You're Nico, just meeting Lisa's flatmates Sebastian and Nina, who are hanging up fairy lights for tonight's party. (Nicos Weg A1, episode 13)",
+  "focus_zh": "说年龄、主动帮忙",
+  "focus_en": "Saying your age and offering help",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Sebastian",
+      "de": "Und wie alt bist du?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说自己 22 岁，再反问",
+      "hint_en": "Say you're 22, then ask him",
+      "de": "Ich bin zweiundzwanzig. Und du?"
+    },
+    {
+      "role": "other",
+      "speaker": "Sebastian",
+      "de": "Ich bin 25. Aber wir haben ein Problem: Die Lichterkette ist kaputt."
+    },
+    {
+      "role": "me",
+      "hint_zh": "主动提出看一看",
+      "hint_en": "Offer to take a look",
+      "de": "Soll ich mal schauen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Sebastian",
+      "de": "Klar, gern! … Wow, sie funktioniert wieder!"
+    }
+  ]
+}

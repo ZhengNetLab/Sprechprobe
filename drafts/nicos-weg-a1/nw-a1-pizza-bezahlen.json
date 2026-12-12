@@ -1,0 +1,33 @@
+{
+  "id": "nw-a1-pizza-bezahlen",
+  "title": "Lieferdienst · 付外卖钱",
+  "title_en": "Lieferdienst · Paying the delivery driver",
+  "context_zh": "你是 Lisa，披萨送到了，你替大家一起付钱。（Nicos Weg A1 第 16 集）",
+  "context_en": "You're Lisa. The pizza has arrived and you're paying for everyone. (Nicos Weg A1, episode 16)",
+  "focus_zh": "付现金、给小费",
+  "focus_en": "Paying cash and tipping",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Pizzabotin",
+      "de": "Guten Tag, Ihre Bestellung. Das macht 40,50 Euro. Bar oder mit Karte?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说付现金，递 45 欧",
+      "hint_en": "Say cash and hand over 45 euros",
+      "de": "Bar. Hier sind 45 Euro."
+    },
+    {
+      "role": "other",
+      "speaker": "Pizzabotin",
+      "de": "Danke. Dann bekommen Sie vier Euro fünfzig zurück."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不用找了",
+      "hint_en": "Tell her to keep the change",
+      "de": "Nein, stimmt so."
+    }
+  ]
+}

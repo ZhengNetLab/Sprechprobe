@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-staedte",
+  "title": "Party · 去过哪些城市",
+  "title_en": "Party · Cities you've been to",
+  "context_zh": "你是 Nawin，在自己的告别派对上，Nina 问你去过德国哪些城市。（Nicos Weg A1 第 17 集）",
+  "context_en": "You're Nawin at your own leaving party, and Nina asks which German cities you've been to. (Nicos Weg A1, episode 17)",
+  "focus_zh": "说去过哪、下周去哪",
+  "focus_en": "Where you've been and where you're going",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Und welche Städte kennst du schon?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说去过汉堡和科隆",
+      "hint_en": "Say you've been to Hamburg and Cologne",
+      "de": "Ich war schon in Hamburg und in Köln."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Und in Heidelberg?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说从没去过",
+      "hint_en": "Say you've never been",
+      "de": "Da war ich noch nie."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Schade. Und was machst du nächste Woche?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说下周去慕尼黑",
+      "hint_en": "Say you're going to Munich next week",
+      "de": "Nächste Woche fahre ich nach München."
+    }
+  ]
+}
