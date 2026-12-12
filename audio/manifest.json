@@ -1313,6 +1313,84 @@
       }
     }
   ],
+  "nw-a1-pizza-bestellen": [
+    {
+      "file": "a0d765f3694ca8d4.mp3",
+      "duration": 4.6
+    },
+    {
+      "male": {
+        "file": "b84c3d92bf1a7918.mp3",
+        "duration": 1.6
+      },
+      "female": {
+        "file": "1bcb54b38f0c3c59.mp3",
+        "duration": 1.6
+      }
+    },
+    {
+      "file": "e5944ecb2103358f.mp3",
+      "duration": 4.4
+    },
+    {
+      "male": {
+        "file": "9a51e7b146e21628.mp3",
+        "duration": 1.7
+      },
+      "female": {
+        "file": "42b5cad6b027915e.mp3",
+        "duration": 1.5
+      }
+    },
+    {
+      "file": "811bc7029a027ed0.mp3",
+      "duration": 4.2
+    },
+    {
+      "male": {
+        "file": "672bd51c3a429356.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "70ff6c024e0345fc.mp3",
+        "duration": 2.2
+      }
+    },
+    {
+      "file": "87ce179f5d45684f.mp3",
+      "duration": 3.1
+    }
+  ],
+  "nw-a1-pizza-bezahlen": [
+    {
+      "file": "6ef78aeefb32900f.mp3",
+      "duration": 5.8
+    },
+    {
+      "male": {
+        "file": "ab9ca4b94ac55355.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "28440a76d372a898.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "d752a7edc4661997.mp3",
+      "duration": 3.7
+    },
+    {
+      "male": {
+        "file": "4d74d3e6e56c0022.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "f91b04474280adde.mp3",
+        "duration": 1.8
+      }
+    }
+  ],
   "nw-a1-polizei-angaben": [
     {
       "file": "d5c4548da9cee3dc.mp3",
@@ -1443,6 +1521,110 @@
       }
     }
   ],
+  "nw-a1-spezialitaeten": [
+    {
+      "file": "e4f917a0b96c2019.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "fc3c35e7776b51ea.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "2ee1146b36dc0867.mp3",
+        "duration": 2.7
+      }
+    },
+    {
+      "file": "4b69fdc4be67d2d0.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "c58aa88557ff85d5.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "36b193fbd54a00f6.mp3",
+        "duration": 2.7
+      }
+    }
+  ],
+  "nw-a1-sprachen": [
+    {
+      "file": "d9e42359b4290a0c.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "f9c4b4a367be0480.mp3",
+        "duration": 3.8
+      },
+      "female": {
+        "file": "2a1312c844083d2d.mp3",
+        "duration": 3.8
+      }
+    },
+    {
+      "male": {
+        "file": "c68d1e341a1b930b.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "2ca4109b74dd4fdf.mp3",
+        "duration": 1.9
+      }
+    },
+    {
+      "file": "42ee3024e2f9015e.mp3",
+      "duration": 4.9
+    }
+  ],
+  "nw-a1-staedte": [
+    {
+      "file": "787e613909a87935.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "187759eb1dcddd57.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "bcd41aca4ed522ac.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "49f124080b0a4e23.mp3",
+      "duration": 1.6
+    },
+    {
+      "male": {
+        "file": "b27ce84c8d358db2.mp3",
+        "duration": 1.7
+      },
+      "female": {
+        "file": "ac1c9a2ac88071cb.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "222a295bf413672d.mp3",
+      "duration": 3.2
+    },
+    {
+      "male": {
+        "file": "08174fe318ab055b.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "b4276c1d9d6c88d0.mp3",
+        "duration": 2.3
+      }
+    }
+  ],
   "nw-a1-taxi-tasche": [
     {
       "file": "651b7737329e0261.mp3",
@@ -1549,6 +1731,230 @@
     {
       "file": "8a3f3df550a9edf9.mp3",
       "duration": 3
+    }
+  ],
+  "nw-a1-wg-getraenke": [
+    {
+      "file": "0506f3f0c9ee7643.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "d43581bd57f2cc03.mp3",
+        "duration": 1.3
+      },
+      "female": {
+        "file": "514986c3d910c2f3.mp3",
+        "duration": 1.5
+      }
+    },
+    {
+      "file": "694af546498a0958.mp3",
+      "duration": 6.6
+    },
+    {
+      "male": {
+        "file": "c6b42183171d3694.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "75cfdf721aa9980c.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "6de9b934a586578e.mp3",
+      "duration": 1.7
+    },
+    {
+      "male": {
+        "file": "d9277b087dec17fb.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "d97a4f0484ed262e.mp3",
+        "duration": 2.7
+      }
+    }
+  ],
+  "nw-a1-wg-lampe": [
+    {
+      "file": "f9f148e1a9dd00b0.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "85315b974126ecd4.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "809cef284ed2b936.mp3",
+        "duration": 2.4
+      }
+    },
+    {
+      "file": "f92b9881dbff5545.mp3",
+      "duration": 5.6
+    },
+    {
+      "male": {
+        "file": "a067cd06a63a50c7.mp3",
+        "duration": 1.3
+      },
+      "female": {
+        "file": "8373ae4ed45e4b05.mp3",
+        "duration": 1.4
+      }
+    },
+    {
+      "file": "9aa7203a5f656636.mp3",
+      "duration": 3.8
+    }
+  ],
+  "nw-a1-wg-zimmer": [
+    {
+      "file": "2520206dfaa4c0bc.mp3",
+      "duration": 4.5
+    },
+    {
+      "male": {
+        "file": "f42b3c82d286fefb.mp3",
+        "duration": 1.9
+      },
+      "female": {
+        "file": "178e225bf8b17cff.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "5e48da3cc3583768.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "9a76a38bc3b9f3cc.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "526c925baf5e180d.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "3deab8fe508a93f9.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "ff89d32b74fac337.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "89c984eef98ae01c.mp3",
+        "duration": 3.5
+      }
+    },
+    {
+      "male": {
+        "file": "70b89c94e385a3de.mp3",
+        "duration": 2.3
+      },
+      "female": {
+        "file": "725fa7053047c2e1.mp3",
+        "duration": 2.2
+      }
+    },
+    {
+      "file": "0898819604664548.mp3",
+      "duration": 2.9
+    },
+    {
+      "male": {
+        "file": "00b3a30cb81ff5cc.mp3",
+        "duration": 1.9
+      },
+      "female": {
+        "file": "5e0e0e8aa355fad9.mp3",
+        "duration": 2.1
+      }
+    }
+  ],
+  "nw-a1-wie-heisst-das": [
+    {
+      "file": "dfa08606b2bec270.mp3",
+      "duration": 3.5
+    },
+    {
+      "male": {
+        "file": "7dfe1926e3b0c1aa.mp3",
+        "duration": 1.6
+      },
+      "female": {
+        "file": "4e287022beec903a.mp3",
+        "duration": 1.4
+      }
+    },
+    {
+      "male": {
+        "file": "fe9b1b8f61e4183f.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "d93f70471741fd11.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "b46b9b4db766ffed.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "904b832e0666f402.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "4287a1272a7fd231.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "41b612eaaf12df9d.mp3",
+      "duration": 2.4
+    }
+  ],
+  "nw-a1-wo-liegt-das": [
+    {
+      "file": "ab63936b0ffb47cd.mp3",
+      "duration": 4.3
+    },
+    {
+      "male": {
+        "file": "c431c2b84456581c.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "1bcbb8800cbae408.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "1e228042b0d269e0.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "9c1ff1b88d69c101.mp3",
+        "duration": 2.3
+      },
+      "female": {
+        "file": "8f0f4304fed86dae.mp3",
+        "duration": 2.3
+      }
+    },
+    {
+      "file": "0c37950fef6f9b30.mp3",
+      "duration": 4.4
     }
   ]
 }
