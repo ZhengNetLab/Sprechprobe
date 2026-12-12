@@ -1,0 +1,39 @@
+{
+  "id": "nw-a1-wetter-telefon",
+  "title": "Telefon · 说这边的天气",
+  "title_en": "Telefon · Describing the weather where you are",
+  "context_zh": "你是 Selma，Lisa 在度假时给你打电话，问你那边天气怎么样。（Nicos Weg A1 第 56 集）",
+  "context_en": "You're Selma. Lisa calls you from her holiday and asks what the weather's like where you are. (Nicos Weg A1, episode 56)",
+  "focus_zh": "描述天气和预报",
+  "focus_en": "Describing the weather and forecast",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Und wie ist das Wetter bei dir?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不太好，七度左右，多云",
+      "hint_en": "Say not great, about seven degrees and cloudy",
+      "de": "Nicht so toll. Es ist bewölkt, nur ungefähr sieben Grad."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说晚上可能还会下雨",
+      "hint_en": "Say it's supposed to rain this evening",
+      "de": "Heute Abend soll es noch regnen."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Oh nein. Hier haben wir Sonne und 20 Grad!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说太不公平了",
+      "hint_en": "Say that's so unfair",
+      "de": "Das ist so gemein!"
+    }
+  ]
+}

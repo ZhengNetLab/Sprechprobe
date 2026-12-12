@@ -56,4 +56,40 @@ Scenes adapted from DW's Nicos Weg course. Each lesson's dialogue (Manuskript) i
 | 9 Arbeitsleben | 38 Mein Beruf | nw-a1-taetigkeiten | 已入库 |
 | 9 Arbeitsleben | 39 Wo ist der Aufzug? | nw-a1-empfang | 已入库 |
 | 9 Arbeitsleben | 40 Traumberufe | nw-a1-studium | 已入库 |
-| 10–18 | 41–76 | | 待整理 |
+| 10 Orientierung | 41 Wo ist der Bahnhof? | nw-a1-neue-adresse | 已入库 |
+| 10 Orientierung | 42 An der Ampel links | nw-a1-weg-fragen | 已入库 |
+| 10 Orientierung | 43 Mit Bus und Bahn | nw-a1-heimweg | 已入库 |
+| 10 Orientierung | 44 Im Büro | nw-a1-suchen | 已入库 |
+| 11 Essen und Freizeit | 45 Lebensmittel | — | 跳过 |
+| 11 Essen und Freizeit | 46 Ich mag (nicht)! | nw-a1-essen-vorlieben | 已入库 |
+| 11 Essen und Freizeit | 47 Haushaltsarbeit | nw-a1-hausarbeit | 已入库 |
+| 11 Essen und Freizeit | 48 Was macht dir Spaß? | nw-a1-freizeit | 已入库 |
+| 12 Lebensmittel | 49 Mengen und Preise | nw-a1-einkaufsliste | 已入库 |
+| 12 Lebensmittel | 50 Was darf es sein? | nw-a1-baeckerei | 已入库 |
+| 12 Lebensmittel | 51 Sonst noch etwas? | nw-a1-markt | 已入库 |
+| 12 Lebensmittel | 52 Wie viel Mehl? | nw-a1-kochen | 已入库 |
+| 13 Wetter und Urlaub | 53 Wie war dein Urlaub? | nw-a1-urlaub-erzaehlen | 已入库 |
+| 13 Wetter und Urlaub | 54 Jahreszeiten | — | 跳过 |
+| 13 Wetter und Urlaub | 55 Der Ausflug | nw-a1-ausflug | 已入库 |
+| 13 Wetter und Urlaub | 56 Wie wird das Wetter? | nw-a1-wetter-telefon | 已入库 |
+| 14 Kleidung | 57 Das ist jetzt modern | nw-a1-pullover | 已入库 |
+| 14 Kleidung | 58 Mein Lieblingspulli | nw-a1-lieblingsfarbe | 已入库 |
+| 14 Kleidung | 59 Das passt gut! | nw-a1-kleidung-kaufen | 已入库 |
+| 14 Kleidung | 60 Schick! | nw-a1-tasche-wieder | 已入库 |
+| 15 Familie | 61 Meine Familie | nw-a1-familie | 已入库 |
+| 15 Familie | 62 Meine Eltern | nw-a1-vermisst, nw-a1-eltern | 已入库 |
+| 15 Familie | 63 Meine Tante | nw-a1-flug-buchen | 已入库 |
+| 15 Familie | 64 Mein Bruder | nw-a1-bruder | 已入库 |
+| 16 Sport und Fitness | 65 Von Kopf bis Fuß | nw-a1-schuhe | 已入库 |
+| 16 Sport und Fitness | 66 Bist du fit? | nw-a1-training | 已入库 |
+| 16 Sport und Fitness | 67 Fitness | nw-a1-fitness-tipps | 已入库 |
+| 16 Sport und Fitness | 68 Ist das gesund? | nw-a1-gesund-essen | 已入库 |
+| 17 Gesundheit | 69 Geht es dir gut? | nw-a1-schmerzen | 已入库 |
+| 17 Gesundheit | 70 Beim Arzt | nw-a1-arztpraxis | 已入库 |
+| 17 Gesundheit | 71 Gute Besserung! | nw-a1-patient-suchen | 已入库 |
+| 17 Gesundheit | 72 Nehmen Sie … | nw-a1-medikamente-erklaeren | 已入库 |
+| 18 Eine neue Heimat | 73 Meine Heimat | nw-a1-heimat-beschreiben | 已入库 |
+| 18 Eine neue Heimat | 74 Leben in Deutschland | nw-a1-deutsches-essen | 已入库 |
+| 18 Eine neue Heimat | 75 Anders als zu Hause | nw-a1-unterschiede | 已入库 |
+| 18 Eine neue Heimat | 76 Ich träume von … | nw-a1-traum | 已入库 |
+| Abschlusstest | 77 Abschlusstest A1 | — | 跳过 |

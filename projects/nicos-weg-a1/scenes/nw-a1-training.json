@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-training",
+  "title": "Fußballplatz · 问训练情况",
+  "title_en": "Fußballplatz · Asking about training",
+  "context_zh": "你是 Nico，踢球前和 Tarek 聊他们的球队。（Nicos Weg A1 第 66 集）",
+  "context_en": "You're Nico, chatting with Tarek about the team before the game. (Nicos Weg A1, episode 66)",
+  "focus_zh": "问频率和多久",
+  "focus_en": "Asking how often and how long",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "问他们踢得好不好",
+      "hint_en": "Ask whether they're any good",
+      "de": "Seid ihr eigentlich gut?"
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Na ja, wir können leider nicht so oft trainieren."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问是不是常一起训练",
+      "hint_en": "Ask if they train together a lot",
+      "de": "Trainiert ihr oft zusammen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "So zweimal im Monat, meistens am Wochenende."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问一起踢了多久",
+      "hint_en": "Ask how long they've played together",
+      "de": "Und seit wann spielt ihr zusammen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Seit ungefähr fünf Jahren."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "nw-a1-eltern",
+  "title": "Polizei · 说父母的职业",
+  "title_en": "Polizei · Your parents' jobs",
+  "context_zh": "你是 Nico。警察 Jürgen 想知道姑姑会不会去了你父母那里。（Nicos Weg A1 第 62 集）",
+  "context_en": "You're Nico. Officer Jürgen wants to know whether your aunt might have gone to your parents'. (Nicos Weg A1, episode 62)",
+  "focus_zh": "介绍父母",
+  "focus_en": "Talking about your parents",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Was machen denn Ihre Eltern?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说父亲是律师，母亲是工程师",
+      "hint_en": "Say your father's a lawyer and your mother an engineer",
+      "de": "Mein Vater ist Anwalt und meine Mutter Ingenieurin."
+    },
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Kann Ihre Tante vielleicht bei ihnen sein?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说肯定不会，家里联系不多",
+      "hint_en": "Say definitely not, you're not in close touch",
+      "de": "Nein, sicher nicht. Wir haben nicht viel Kontakt."
+    }
+  ]
+}

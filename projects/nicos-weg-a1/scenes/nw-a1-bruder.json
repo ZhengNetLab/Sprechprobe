@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-bruder",
+  "title": "Laden · 不想找哥哥帮忙",
+  "title_en": "Laden · Not wanting your brother's help",
+  "context_zh": "你是 Nico。大家和警察 Jürgen 一起在找 Yara 的线索，Max 问你家里有没有人在苏黎世。（Nicos Weg A1 第 64 集）",
+  "context_en": "You're Nico. Everyone, including the police officer Jürgen, is looking for clues about Yara, and Max asks if any of your family lives in Zurich. (Nicos Weg A1, episode 64)",
+  "focus_zh": "说家人住哪、拒绝帮助",
+  "focus_en": "Saying where family lives and turning down help",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Wohnt jemand aus deiner Familie in Zürich?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说家人在 Sevilla，只有哥哥不在",
+      "hint_en": "Say your family's in Sevilla, except your brother",
+      "de": "Nein, meine Familie wohnt in Sevilla. Nur mein Bruder nicht."
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Wo wohnt dein Bruder?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说在慕尼黑",
+      "hint_en": "Say Munich",
+      "de": "In München."
+    },
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Sollen wir ihn anrufen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不用，不需要哥哥帮忙",
+      "hint_en": "Say no, you don't need his help",
+      "de": "Nein. Ich brauche keine Hilfe von meinem Bruder."
+    }
+  ]
+}

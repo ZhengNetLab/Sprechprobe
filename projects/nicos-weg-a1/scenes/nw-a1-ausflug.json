@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-ausflug",
+  "title": "Party · 讲一次出游",
+  "title_en": "Party · Telling someone about a trip",
+  "context_zh": "你是 Selma，Lisa 问你上次度假是什么时候。（Nicos Weg A1 第 55 集）",
+  "context_en": "You're Selma, and Lisa asks when you last had a holiday. (Nicos Weg A1, episode 55)",
+  "focus_zh": "讲出游去了哪、做了什么",
+  "focus_en": "Saying where you went and what you did",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Wann war dein letzter Urlaub?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说五月，但只是短途出游",
+      "hint_en": "Say May, but it was only a short trip",
+      "de": "Im Mai. Aber das war nur ein Ausflug."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Ach so. Wohin denn?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说去汉堡附近，参加叔叔婚礼",
+      "hint_en": "Say near Hamburg, for your uncle's wedding",
+      "de": "In die Nähe von Hamburg. Mein Onkel hat geheiratet."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Und, wie war's?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说你们在那儿做了什么",
+      "hint_en": "Say what you did there",
+      "de": "Super. Wir haben gegessen, getanzt und im See geschwommen."
+    }
+  ]
+}

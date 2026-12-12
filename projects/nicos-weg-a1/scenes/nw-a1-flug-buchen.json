@@ -1,0 +1,39 @@
+{
+  "id": "nw-a1-flug-buchen",
+  "title": "Telefon · 答应马上赶过去",
+  "title_en": "Telefon · Promising to come straight away",
+  "context_zh": "你是 Yara，接到老朋友 Sarah 从苏黎世打来的求助电话。（Nicos Weg A1 第 63 集）",
+  "context_en": "You're Yara, and your old friend Sarah calls from Zurich asking for help. (Nicos Weg A1, episode 63)",
+  "focus_zh": "答应帮忙、说下一步",
+  "focus_en": "Promising help and saying what you'll do next",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Sarah",
+      "de": "Kannst du kommen? Ich bin ganz allein."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说当然，马上来",
+      "hint_en": "Say of course, you'll come right away",
+      "de": "Natürlich. Ich komme sofort."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说现在就订去苏黎世的机票",
+      "hint_en": "Say you'll book a flight to Zurich now",
+      "de": "Ich buche jetzt einen Flug nach Zürich."
+    },
+    {
+      "role": "other",
+      "speaker": "Sarah",
+      "de": "Danke, Yara."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说一会儿再打给她",
+      "hint_en": "Say you'll call her back soon",
+      "de": "Ich rufe dich gleich wieder an."
+    }
+  ]
+}

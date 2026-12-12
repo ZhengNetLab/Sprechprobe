@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-weg-fragen",
+  "title": "Polizei · 问怎么走",
+  "title_en": "Polizei · Asking how to get there",
+  "context_zh": "你是 Lisa。你爸爸 Jürgen 找到了 Yara 的自行车店，你问他怎么去。（Nicos Weg A1 第 42 集）",
+  "context_en": "You're Lisa. Your dad Jürgen has found Yara's bike shop, and you ask him how to get there. (Nicos Weg A1, episode 42)",
+  "focus_zh": "问路、复述确认",
+  "focus_en": "Asking the way and repeating it back",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "问怎么去",
+      "hint_en": "Ask how to get there",
+      "de": "Und wie kommen wir da hin?"
+    },
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Zuerst fahrt ihr mit dem Bus bis zum Grafenplatz."
+    },
+    {
+      "role": "me",
+      "hint_zh": "复述一遍，问然后呢",
+      "hint_en": "Repeat it and ask what comes next",
+      "de": "Mit dem Bus zum Grafenplatz. Und dann?"
+    },
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Dann geht ihr die Krugstraße entlang, am Theater vorbei und an der nächsten Ampel rechts."
+    },
+    {
+      "role": "me",
+      "hint_zh": "复述确认，问远不远",
+      "hint_en": "Repeat it back and ask if it's far",
+      "de": "Also am Theater vorbei und dann rechts. Ist das weit?"
+    },
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Nein, das sind nur ein paar Minuten zu Fuß."
+    }
+  ]
+}

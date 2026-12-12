@@ -1,0 +1,38 @@
+{
+  "id": "nw-a1-einkaufsliste",
+  "title": "Restaurant · 记购物清单",
+  "title_en": "Restaurant · Writing down a shopping list",
+  "context_zh": "你是 Nico。Max 请你和 Inge 帮他买菜，你边听边记。（Nicos Weg A1 第 49 集）",
+  "context_en": "You're Nico. Max asks you and Inge to do some shopping for him, and you write the list down. (Nicos Weg A1, episode 49)",
+  "focus_zh": "请对方慢点说、问计量单位",
+  "focus_en": "Asking someone to slow down and asking about a unit",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Bringt ihr mir ein Hähnchen, drei Gurken und ein Pfund Tomaten mit?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "请他慢点，你在记",
+      "hint_en": "Ask him to slow down, you're writing it down",
+      "de": "Langsamer, bitte! Ich schreibe mit."
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Ein Hähnchen. Drei Gurken. Und ein Pfund Tomaten."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问一磅是多少",
+      "hint_en": "Ask how much a Pfund is",
+      "de": "Ein Pfund? Wie viel ist das?"
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "500 Gramm, also ein halbes Kilo."
+    }
+  ]
+}

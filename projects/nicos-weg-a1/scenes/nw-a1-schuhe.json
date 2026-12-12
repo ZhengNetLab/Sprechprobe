@@ -1,0 +1,39 @@
+{
+  "id": "nw-a1-schuhe",
+  "title": "Fußballplatz · 借球鞋",
+  "title_en": "Fußballplatz · Borrowing football boots",
+  "context_zh": "你是 Nico，第一次和 Max 他们去踢球，但没带球鞋。（Nicos Weg A1 第 65 集）",
+  "context_en": "You're Nico, going to play football with Max and the others for the first time, but you didn't bring boots. (Nicos Weg A1, episode 65)",
+  "focus_zh": "说没带东西、说鞋码",
+  "focus_en": "Saying you didn't bring something and giving your shoe size",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "说没带球鞋",
+      "hint_en": "Say you haven't got football boots with you",
+      "de": "Ich habe leider keine Fußballschuhe dabei."
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Kein Problem. Welche Schuhgröße hast du?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说 43 码",
+      "hint_en": "Say size 43",
+      "de": "Dreiundvierzig."
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Hier, probier die mal."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说正合脚",
+      "hint_en": "Say they fit perfectly",
+      "de": "Die passen perfekt. Danke!"
+    }
+  ]
+}
