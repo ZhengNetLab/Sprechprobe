@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-zeitplan",
+  "title": "WG · 说明天的安排",
+  "title_en": "WG · Saying what you're doing tomorrow",
+  "context_zh": "你是 Sebastian。Lisa 明天要代课，想找人照看 Emma，问你明天的安排。（Nicos Weg A1 第 29 集）",
+  "context_en": "You're Sebastian. Lisa has to cover a class tomorrow and needs someone to look after Emma, so she asks about your day. (Nicos Weg A1, episode 29)",
+  "focus_zh": "说没空、推荐别人",
+  "focus_en": "Saying you're busy and suggesting someone else",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Wann arbeitest du morgen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说上班八点到十二点",
+      "hint_en": "Say you work eight till twelve",
+      "de": "Morgen arbeite ich von acht bis zwölf."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说下午两点到四点有排球训练",
+      "hint_en": "Say you have volleyball practice from two to four",
+      "de": "Und am Nachmittag habe ich Volleyballtraining, von zwei bis vier."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Hm, das geht also auch nicht."
+    },
+    {
+      "role": "me",
+      "hint_zh": "提议让 Nico 照看 Emma",
+      "hint_en": "Suggest Nico could look after Emma",
+      "de": "Nico ist doch da. Vielleicht kann er auf Emma aufpassen."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Gute Idee!"
+    }
+  ]
+}

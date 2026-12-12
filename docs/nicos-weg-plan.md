@@ -40,4 +40,20 @@ Scenes adapted from DW's Nicos Weg course. Each lesson's dialogue (Manuskript) i
 | 5 Gegenstände | 22 Wem gehört das? | — 课堂练冠词 | 跳过 |
 | 5 Gegenstände | 23 Ich habe kein … | nw-a1-wg-zimmer | 已入库 |
 | 5 Gegenstände | 24 Das Auto ist rot | — 猜词游戏、剧情 | 跳过 |
-| 6–18 | 25–76 | | 待整理 |
+| 6 Wohnen | 25 So wohne ich | nw-a1-wg-umziehen | 已入库 |
+| 6 Wohnen | 26 Meine Wohnung | nw-a1-zimmer-besichtigen | 已入库 |
+| 6 Wohnen | 27 Sofa, Sessel und Tisch | nw-a1-wohnzimmer-meinung | 已入库 |
+| 6 Wohnen | 28 Unser Haus | nw-a1-wg-fragen | 已入库 |
+| 7 Tage und Uhrzeiten | 29 Emmas Tag | nw-a1-zeitplan | 已入库 |
+| 7 Tage und Uhrzeiten | 30 Tageszeiten | nw-a1-tagesablauf | 已入库 |
+| 7 Tage und Uhrzeiten | 31 Am Sonntag koche ich | — 寒暄、剧情 | 跳过 |
+| 7 Tage und Uhrzeiten | 32 Emmas Wochenende | nw-a1-hausaufgaben | 已入库 |
+| 8 Termine | 33 Wie spät ist es? | nw-a1-uhrzeit | 已入库 |
+| 8 Termine | 34 Hast du morgen Zeit? | nw-a1-frueher-kommen, nw-a1-reservierung | 已入库 |
+| 8 Termine | 35 Wann spielen wir? | nw-a1-fussball-termin | 已入库 |
+| 8 Termine | 36 Zu spät!? | nw-a1-zu-spaet | 已入库 |
+| 9 Arbeitsleben | 37 Ich bin Lehrerin | nw-a1-beruf-fragen | 已入库 |
+| 9 Arbeitsleben | 38 Mein Beruf | nw-a1-taetigkeiten | 已入库 |
+| 9 Arbeitsleben | 39 Wo ist der Aufzug? | nw-a1-empfang | 已入库 |
+| 9 Arbeitsleben | 40 Traumberufe | nw-a1-studium | 已入库 |
+| 10–18 | 41–76 | | 待整理 |

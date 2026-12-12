@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-reservierung",
+  "title": "Restaurant · 接订位电话",
+  "title_en": "Restaurant · Taking a table booking",
+  "context_zh": "你是餐厅老板 Tarek，一位客人打电话来想订今晚的位子。（Nicos Weg A1 第 34 集）",
+  "context_en": "You're Tarek, the restaurant owner, and a customer calls to book a table for tonight. (Nicos Weg A1, episode 34)",
+  "focus_zh": "说营业时间、提供别的时间",
+  "focus_en": "Giving opening hours and offering another time",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Gast",
+      "de": "Haben Sie am Wochenende auch geöffnet?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说每天九点到二十三点营业",
+      "hint_en": "Say you're open every day from nine to eleven p.m.",
+      "de": "Ja, wir haben jeden Tag von 9 bis 23 Uhr geöffnet."
+    },
+    {
+      "role": "other",
+      "speaker": "Gast",
+      "de": "Schön. Haben Sie heute Abend um Viertel vor sieben einen Tisch frei?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说抱歉，七点四十五才有空位",
+      "hint_en": "Say sorry, not until a quarter to eight",
+      "de": "Tut mir leid, erst um Viertel vor acht."
+    },
+    {
+      "role": "other",
+      "speaker": "Gast",
+      "de": "Das geht auch."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说给他留个靠窗的位子",
+      "hint_en": "Say you'll reserve a window table",
+      "de": "Gut. Dann reserviere ich Ihnen einen Tisch am Fenster."
+    }
+  ]
+}
