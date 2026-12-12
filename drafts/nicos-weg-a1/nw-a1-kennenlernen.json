@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-kennenlernen",
+  "title": "Kennenlernen · 说名字和来意",
+  "title_en": "Kennenlernen · Your name and why you're here",
+  "context_zh": "你是 Nico，在加油站遇到 Lisa 的朋友 Max，他问你是谁。（Nicos Weg A1 第 5、7 集）",
+  "context_en": "You're Nico. At a petrol station you meet Lisa's friend Max, who asks who you are. (Nicos Weg A1, episodes 5 and 7)",
+  "focus_zh": "说名字、反问、说来意",
+  "focus_en": "Giving your name and why you've come",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Und du? Wer bist du?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说名字，再反问他",
+      "hint_en": "Give your name, then ask his",
+      "de": "Ich heiße Nico. Und wie heißt du?"
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Ich bin Max. Du kommst nicht aus Deutschland, oder?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不是，来自西班牙",
+      "hint_en": "Say no, you're from Spain",
+      "de": "Nein, aus Spanien."
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Und was machst du hier in Deutschland?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说在找住在这里的姑姑",
+      "hint_en": "Say you're looking for your aunt, who lives here",
+      "de": "Ich suche meine Tante. Sie wohnt hier."
+    }
+  ]
+}

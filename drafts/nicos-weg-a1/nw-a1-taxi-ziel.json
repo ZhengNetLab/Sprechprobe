@@ -1,0 +1,26 @@
+{
+  "id": "nw-a1-taxi-ziel",
+  "title": "Taxi · 说去哪里",
+  "title_en": "Taxi · Telling the driver where to go",
+  "context_zh": "你是刚下飞机的乘客，上了出租车，要去市中心的 Hotel Königshof。（Nicos Weg A1 第 2 集）",
+  "context_en": "You're a passenger just off the plane, getting into a taxi to the Hotel Königshof in the city centre. (Nicos Weg A1, episode 2)",
+  "focus_zh": "跟司机说目的地",
+  "focus_en": "Giving a taxi driver your destination",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "说去市中心的 Königshof",
+      "hint_en": "Say you want the Königshof in the centre",
+      "de": "Ins Zentrum, bitte. Zum Königshof."
+    },
+    {
+      "role": "other",
+      "speaker": "Taxifahrer",
+      "de": "Zum Restaurant Königshof oder zum Hotel Königshof?"
+    },
+    {
+      "role": "me",
+      "de": "Zum Hotel, bitte."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "nw-a1-telefon-polizei",
+  "title": "Telefon · 跟当警察的爸爸说明情况",
+  "title_en": "Telefon · Telling your police-officer dad about a problem",
+  "context_zh": "你是 Lisa，打电话给在警察局工作的爸爸 Jürgen，说 Nico 遇到的麻烦。（Nicos Weg A1 第 8 集）",
+  "context_en": "You're Lisa, calling your dad Jürgen, who works at the police station, about Nico's problem. (Nicos Weg A1, episode 8)",
+  "focus_zh": "电话里说明别人的问题",
+  "focus_en": "Explaining someone else's problem on the phone",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Hallo, Lisa. Was ist los?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说 Nico 有麻烦：包丢了",
+      "hint_en": "Say Nico has a problem: his bag is gone",
+      "de": "Nico hat ein Problem. Er hat seine Tasche verloren."
+    },
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Hat er einen Ausweis oder einen Pass?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说有，但也在包里",
+      "hint_en": "Say yes, but it's in the bag too",
+      "de": "Ja, aber der ist auch in der Tasche."
+    },
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Hm. Und wo will er hin?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说他要去姑姑家，但没有地址",
+      "hint_en": "Say he wants to go to his aunt's but has no address",
+      "de": "Zu seiner Tante. Aber er hat die Adresse nicht."
+    },
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Okay. Dann komm doch mit ihm zur Polizei."
+    }
+  ]
+}
