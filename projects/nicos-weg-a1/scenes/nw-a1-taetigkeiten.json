@@ -1,0 +1,39 @@
+{
+  "id": "nw-a1-taetigkeiten",
+  "title": "Restaurant · 解释一份工作做什么",
+  "title_en": "Restaurant · Explaining what a job involves",
+  "context_zh": "你是 Max，Nico 问你银行职员（Bankkaufmann）每天要做什么。（Nicos Weg A1 第 38 集）",
+  "context_en": "You're Max, and Nico asks what a bank clerk (Bankkaufmann) actually does. (Nicos Weg A1, episode 38)",
+  "focus_zh": "描述工作内容",
+  "focus_en": "Describing what a job involves",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Was muss ein Bankkaufmann machen? Geld zählen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说有时候要，但主要是给客户做咨询",
+      "hint_en": "Say sometimes, but mostly advising customers",
+      "de": "Manchmal, ja. Aber vor allem berät er Kunden."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说还要安排客户预约",
+      "hint_en": "Say he also arranges appointments with customers",
+      "de": "Er macht auch Termine aus."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说很多办公室工作，比如写邮件",
+      "hint_en": "Say it's a lot of office work, like writing emails",
+      "de": "Es ist viel Büroarbeit, zum Beispiel E-Mails schreiben."
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Ah, okay."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "nw-a1-zimmer-besichtigen",
+  "title": "WG · 看房问问题",
+  "title_en": "WG · Asking questions at a room viewing",
+  "context_zh": "你是 Marvin，来 WG 看一个空出来的房间，Nawin 带你看。（Nicos Weg A1 第 26 集）",
+  "context_en": "You're Marvin, viewing a free room in a flatshare. Nawin shows you round. (Nicos Weg A1, episode 26)",
+  "focus_zh": "问房间大小和房租",
+  "focus_en": "Asking about size and rent",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nawin",
+      "de": "Das ist das Wohnzimmer. Die Fenster sind groß, und es ist schön hell."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问一共几个房间",
+      "hint_en": "Ask how many rooms the flat has",
+      "de": "Wie viele Zimmer hat die Wohnung?"
+    },
+    {
+      "role": "other",
+      "speaker": "Nawin",
+      "de": "Fünf Zimmer, eine Küche und ein Bad. Und hier ist das freie Zimmer."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问房间多少平米",
+      "hint_en": "Ask how many square metres it is",
+      "de": "Wie groß ist das Zimmer?"
+    },
+    {
+      "role": "other",
+      "speaker": "Nawin",
+      "de": "Elf Quadratmeter. Und es ist sehr ruhig."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问房租",
+      "hint_en": "Ask about the rent",
+      "de": "Und wie hoch ist die Miete?"
+    },
+    {
+      "role": "other",
+      "speaker": "Nawin",
+      "de": "400 Euro im Monat, mit Nebenkosten."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说喜欢，要了",
+      "hint_en": "Say you like it and you'll take it",
+      "de": "Das Zimmer gefällt mir. Ich nehme es!"
+    }
+  ]
+}

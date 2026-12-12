@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-fussball-termin",
+  "title": "Restaurant · 约踢球时间",
+  "title_en": "Restaurant · Arranging a football game",
+  "context_zh": "你是 Max，老朋友 Yanis 问你什么时候再一起踢球。（Nicos Weg A1 第 35 集）",
+  "context_en": "You're Max, and your old friend Yanis asks when you'll play football together again. (Nicos Weg A1, episode 35)",
+  "focus_zh": "商量日子和钟点",
+  "focus_en": "Agreeing on a day and time",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Yanis",
+      "de": "Wann spielen wir mal wieder zusammen Fußball? Diese Woche?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说这周不行，下周可以",
+      "hint_en": "Say not this week, but next week",
+      "de": "Diese Woche nicht, aber nächste Woche gern."
+    },
+    {
+      "role": "other",
+      "speaker": "Yanis",
+      "de": "Am Freitag oder am Samstag?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说最好周五",
+      "hint_en": "Say Friday would be best",
+      "de": "Am liebsten am Freitag."
+    },
+    {
+      "role": "other",
+      "speaker": "Yanis",
+      "de": "Gut. Um eins?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说太早，两点才行",
+      "hint_en": "Say that's too early, you can't until two",
+      "de": "Das ist zu früh. Ich kann erst um zwei."
+    }
+  ]
+}

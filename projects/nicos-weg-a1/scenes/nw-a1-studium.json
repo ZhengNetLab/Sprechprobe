@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-studium",
+  "title": "Restaurant · 说不想读书",
+  "title_en": "Restaurant · Saying you don't want to study",
+  "context_zh": "你是 Nico。Max 发现你很沉默，问你怎么了，你说出真心话。（Nicos Weg A1 第 40 集）",
+  "context_en": "You're Nico. Max notices you've gone quiet and asks what's wrong, and you tell him the truth. (Nicos Weg A1, episode 40)",
+  "focus_zh": "说自己的真实想法",
+  "focus_en": "Saying what you really want",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Du bist so still. Was ist denn?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不想再读书了",
+      "hint_en": "Say you don't want to study any more",
+      "de": "Ich will nicht mehr studieren."
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Und warum studierst du dann?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说是父母想让你读",
+      "hint_en": "Say it's what your parents want",
+      "de": "Meine Eltern wollen das."
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Bist du deshalb in Deutschland?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说想离家远远的",
+      "hint_en": "Say you wanted to get far away from home",
+      "de": "Ja. Ich wollte weit weg von zu Hause."
+    }
+  ]
+}

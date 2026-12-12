@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-wg-fragen",
+  "title": "WG · 问卫生和邻居",
+  "title_en": "WG · Asking about cleaning and neighbours",
+  "context_zh": "你是 Ulla，来 WG 看房，想问清楚浴室、打扫和邻居的情况。（Nicos Weg A1 第 28 集）",
+  "context_en": "You're Ulla, viewing the flatshare, and you want to know about the bathroom, cleaning and the neighbours. (Nicos Weg A1, episode 28)",
+  "focus_zh": "看房时问生活细节",
+  "focus_en": "Asking practical questions at a viewing",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "问这是不是你的浴室",
+      "hint_en": "Ask if this is your bathroom",
+      "de": "Ist das mein Bad?"
+    },
+    {
+      "role": "other",
+      "speaker": "Nawin",
+      "de": "Nein, wir haben nur ein Bad. Hier duschen alle."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不太干净，问多久打扫一次",
+      "hint_en": "Say it's not very clean and ask how often they clean",
+      "de": "Hier ist es nicht sehr sauber. Wie oft putzt ihr denn?"
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Na ja, das kommt drauf an."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问邻居吵不吵",
+      "hint_en": "Ask whether the neighbours are loud",
+      "de": "Und wie sind die Nachbarn? Nicht zu laut, oder?"
+    },
+    {
+      "role": "other",
+      "speaker": "Sebastian",
+      "de": "Doch! Die sind super laut."
+    }
+  ]
+}

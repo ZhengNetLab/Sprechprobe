@@ -1,0 +1,38 @@
+{
+  "id": "nw-a1-wg-umziehen",
+  "title": "WG · 得搬出去，找住处",
+  "title_en": "WG · Having to move out and finding a place",
+  "context_zh": "你是 Nico。WG 的暖气坏了，Lisa 说你只能再住两天。（Nicos Weg A1 第 25 集）",
+  "context_en": "You're Nico. The flat's heating is broken and Lisa says you can only stay two more days. (Nicos Weg A1, episode 25)",
+  "focus_zh": "回应搬走、问不懂的词",
+  "focus_en": "Reacting to having to move and asking about a word",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Du kannst leider nur noch zwei Tage hier wohnen. Unsere Heizung ist kaputt."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说那你去找家酒店",
+      "hint_en": "Say you'll look for a hotel then",
+      "de": "Okay. Dann suche ich mir ein Hotel."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Ein Hotel ist sehr teuer. Eine Jugendherberge ist besser."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不知道这个词",
+      "hint_en": "Say you don't know that word",
+      "de": "Jugendherberge? Das kenne ich nicht."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Das ist wie ein Hostel. Da übernachten viele junge Leute, und es ist nicht so teuer."
+    }
+  ]
+}

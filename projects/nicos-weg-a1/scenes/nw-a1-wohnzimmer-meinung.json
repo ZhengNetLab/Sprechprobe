@@ -1,0 +1,39 @@
+{
+  "id": "nw-a1-wohnzimmer-meinung",
+  "title": "WG · 评价客厅家具",
+  "title_en": "WG · Giving your opinion on the furniture",
+  "context_zh": "你是 Wolf，来 WG 看房，对客厅的家具很有意见。（Nicos Weg A1 第 27 集）",
+  "context_en": "You're Wolf, viewing the flatshare, and you have strong opinions about the living room. (Nicos Weg A1, episode 27)",
+  "focus_zh": "评价家具、说怎么摆",
+  "focus_en": "Judging furniture and saying where things go",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nawin",
+      "de": "Das ist das Wohnzimmer. Wie findest du es?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说桌子不好看",
+      "hint_en": "Say the table isn't nice",
+      "de": "Der Tisch ist nicht schön."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说椅子旧、柜子太大",
+      "hint_en": "Say the chairs are old and the cupboard is far too big",
+      "de": "Die Stühle sind alt, und der Schrank ist viel zu groß."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说沙发靠墙放",
+      "hint_en": "Say the sofa goes against that wall",
+      "de": "Das Sofa stellen wir da an die Wand."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Aha. Wir melden uns bei dir, ja?"
+    }
+  ]
+}
