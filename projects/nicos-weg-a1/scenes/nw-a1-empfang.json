@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-empfang",
+  "title": "Firma · 在前台问路",
+  "title_en": "Firma · Asking the way at reception",
+  "context_zh": "你是 Max，和 Nico 一起去 Lisa 面试的公司，给她送落下的材料。你在前台问怎么找到她。（Nicos Weg A1 第 39 集）",
+  "context_en": "You're Max. You and Nico are bringing Lisa the papers she left behind for her job interview, and you ask at reception how to find her. (Nicos Weg A1, episode 39)",
+  "focus_zh": "说找谁、问楼层和房间",
+  "focus_en": "Saying who you're looking for and asking the way",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "说找 Brunner 女士，她两点有面试",
+      "hint_en": "Say you're looking for Ms Brunner, who has an interview at two",
+      "de": "Wir suchen Frau Brunner. Sie hat um 14 Uhr ein Bewerbungsgespräch."
+    },
+    {
+      "role": "other",
+      "speaker": "Mitarbeiter",
+      "de": "Die Gespräche sind heute in der vierten Etage, neben der Kantine."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问电梯在哪",
+      "hint_en": "Ask where the lift is",
+      "de": "Wo ist hier der Aufzug?"
+    },
+    {
+      "role": "other",
+      "speaker": "Mitarbeiter",
+      "de": "Da hinten. Oben gehen Sie links, dann rechts und wieder links."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问房间号",
+      "hint_en": "Ask for the room number",
+      "de": "Und welche Zimmernummer?"
+    },
+    {
+      "role": "other",
+      "speaker": "Mitarbeiter",
+      "de": "Zimmer 431."
+    }
+  ]
+}

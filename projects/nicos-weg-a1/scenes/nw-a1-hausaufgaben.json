@@ -1,0 +1,39 @@
+{
+  "id": "nw-a1-hausaufgaben",
+  "title": "Zu Hause · 先写作业再看电视",
+  "title_en": "Zu Hause · Homework first, then TV",
+  "context_zh": "你是 Nico，在照看 Emma。现在是假期，她不想写作业，只想看电视。（Nicos Weg A1 第 32 集）",
+  "context_en": "You're Nico, looking after Emma. It's the holidays, and she wants TV, not homework. (Nicos Weg A1, episode 32)",
+  "focus_zh": "安排先后顺序",
+  "focus_en": "Setting out what comes first",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "请她现在写作业",
+      "hint_en": "Ask her to do her homework now",
+      "de": "Emma, machst du jetzt bitte die Hausaufgaben?"
+    },
+    {
+      "role": "other",
+      "speaker": "Emma",
+      "de": "Keine Lust. Es sind Ferien! Sehen wir fern?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不行，先写作业",
+      "hint_en": "Say no, homework comes first",
+      "de": "Nein. Zuerst machen wir die Hausaufgaben."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说然后收拾，再看电视",
+      "hint_en": "Say then you tidy up, and then TV",
+      "de": "Dann räumen wir auf, und dann sehen wir fern."
+    },
+    {
+      "role": "other",
+      "speaker": "Emma",
+      "de": "Na gut."
+    }
+  ]
+}
