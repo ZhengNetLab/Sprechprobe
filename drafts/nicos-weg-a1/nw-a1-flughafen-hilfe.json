@@ -1,0 +1,33 @@
+{
+  "id": "nw-a1-flughafen-hilfe",
+  "title": "Flughafen · 包丢了，接受帮助",
+  "title_en": "Flughafen · Accepting help after losing your bag",
+  "context_zh": "你是 Nico，刚到德国，包落在了出租车上。一位女士过来问你要不要帮忙。（Nicos Weg A1 第 3 集）",
+  "context_en": "You're Nico, just arrived in Germany, and you've left your bag in a taxi. A woman comes over and asks if you need help. (Nicos Weg A1, episode 3)",
+  "focus_zh": "说包丢了、在哪",
+  "focus_en": "Saying your bag is gone and where it is",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Alles okay? Brauchst du Hilfe?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "接受帮助，说包不见了",
+      "hint_en": "Say yes, and that your bag is gone",
+      "de": "Ja, bitte! Meine Tasche ist weg."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Oh nein! Wo ist die Tasche denn?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说还在出租车里",
+      "hint_en": "Say it's still in the taxi",
+      "de": "Sie ist noch im Taxi."
+    }
+  ]
+}

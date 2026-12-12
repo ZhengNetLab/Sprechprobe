@@ -1,0 +1,66 @@
+{
+  "id": "nw-a1-polizei-angaben",
+  "title": "Polizei · 回答个人信息",
+  "title_en": "Polizei · Giving your personal details",
+  "context_zh": "你是 Nico，在警察局，警察 Jürgen Brunner 问你的个人信息，好帮你找姑姑。（Nicos Weg A1 第 12 集）",
+  "context_en": "You're Nico at the police station. Officer Jürgen Brunner asks for your details so he can help you find your aunt. (Nicos Weg A1, episode 12)",
+  "focus_zh": "用 Sie 回答个人信息",
+  "focus_en": "Answering formal questions about yourself",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Guten Tag, Brunner mein Name. Sie sind Nico?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说全名：Nicolás González",
+      "hint_en": "Give your full name: Nicolás González",
+      "de": "Ja, ich heiße Nicolás González."
+    },
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Wann haben Sie Geburtstag?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说生日：5 月 3 日",
+      "hint_en": "Say your birthday: 3 May",
+      "de": "Am dritten Mai."
+    },
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Und Ihre Passnummer, bitte."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不知道，护照丢了",
+      "hint_en": "Say you don't know it, your passport is lost",
+      "de": "Die weiß ich leider nicht. Mein Pass ist verloren."
+    },
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Oh, das ist nicht gut. Und wer ist die Frau auf dem Foto?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说是姑姑 Yara",
+      "hint_en": "Say it's your aunt Yara",
+      "de": "Das ist meine Tante Yara."
+    },
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Wo wohnt sie denn?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不知道，但她开了家自行车店",
+      "hint_en": "Say you don't know, but she has a bike shop",
+      "de": "Das weiß ich nicht. Aber sie hat einen Fahrradladen."
+    }
+  ]
+}
