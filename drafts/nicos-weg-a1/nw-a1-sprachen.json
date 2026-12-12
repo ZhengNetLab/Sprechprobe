@@ -1,0 +1,33 @@
+{
+  "id": "nw-a1-sprachen",
+  "title": "WG · 会说哪些语言",
+  "title_en": "WG · Which languages you speak",
+  "context_zh": "你是 Nico，派对结束后帮 Lisa 收拾，她问你会说什么语言。（Nicos Weg A1 第 20 集）",
+  "context_en": "You're Nico, helping Lisa clear up after the party, and she asks which languages you speak. (Nicos Weg A1, episode 20)",
+  "focus_zh": "说会哪些语言、反问",
+  "focus_en": "Saying which languages you speak and asking back",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Und welche Sprachen sprichst du, Nico?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说西语，英语和德语都会一点",
+      "hint_en": "Say Spanish, and a bit of English and German",
+      "de": "Spanisch, ein bisschen Englisch und ein bisschen Deutsch."
+    },
+    {
+      "role": "me",
+      "hint_zh": "反问她",
+      "hint_en": "Ask her the same",
+      "de": "Und welche sprichst du?"
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Deutsch, Englisch und Italienisch – aber Italienisch sehr schlecht."
+    }
+  ]
+}
