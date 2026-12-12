@@ -1,0 +1,33 @@
+{
+  "id": "nw-a1-spezialitaeten",
+  "title": "Lagerfeuer · 各国吃什么",
+  "title_en": "Lagerfeuer · What people eat where",
+  "context_zh": "你是 Nico，派对后大家围着篝火尝各国小吃，Lisa 问你西班牙人吃什么。（Nicos Weg A1 第 19 集）",
+  "context_en": "You're Nico. After the party everyone is round the campfire trying food from different countries, and Lisa asks what people eat in Spain. (Nicos Weg A1, episode 19)",
+  "focus_zh": "说家乡吃什么、解释菜",
+  "focus_en": "Saying and explaining what people eat at home",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Und Nico, was isst man in Spanien?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说西班牙人爱吃 Gazpacho",
+      "hint_en": "Say people in Spain like gazpacho",
+      "de": "In Spanien isst man gern Gazpacho."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Und was ist das genau?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "解释是番茄冷汤",
+      "hint_en": "Explain it's a cold tomato soup",
+      "de": "Das ist eine kalte Suppe mit Tomaten."
+    }
+  ]
+}

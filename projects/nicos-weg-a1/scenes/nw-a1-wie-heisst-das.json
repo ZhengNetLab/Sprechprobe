@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-wie-heisst-das",
+  "title": "WG · 帮忙找东西、问德语怎么说",
+  "title_en": "WG · Helping find things and asking the German word",
+  "context_zh": "你是 Nico，早上 Lisa 急着去上课，到处找东西，你帮她找。（Nicos Weg A1 第 21 集）",
+  "context_en": "You're Nico. In the morning Lisa is rushing to her class and can't find her things, so you help. (Nicos Weg A1, episode 21)",
+  "focus_zh": "说东西在哪、问德语叫法",
+  "focus_en": "Saying where things are and asking for a word",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Wo ist meine Brille? Und wo sind die Stifte?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说眼镜在这儿",
+      "hint_en": "Say her glasses are here",
+      "de": "Hier ist deine Brille."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说笔在桌上",
+      "hint_en": "Say the pens are on the table",
+      "de": "Und die Stifte liegen auf dem Tisch."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Danke! Und ich brauche noch etwas."
+    },
+    {
+      "role": "me",
+      "hint_zh": "拿起一本书，问德语怎么说",
+      "hint_en": "Hold up a book and ask what it's called in German",
+      "de": "Wie heißt das hier auf Deutsch?"
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Das Buch! Danke, Nico!"
+    }
+  ]
+}
