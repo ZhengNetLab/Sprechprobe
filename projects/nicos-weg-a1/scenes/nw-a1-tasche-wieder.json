@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-tasche-wieder",
+  "title": "Zu Hause · 说包找回来了",
+  "title_en": "Zu Hause · Saying you've got your bag back",
+  "context_zh": "你是 Nico，拿着找回的包回到 Inge 家。（Nicos Weg A1 第 60 集）",
+  "context_en": "You're Nico, coming back to Inge's with the bag you've got back. (Nicos Weg A1, episode 60)",
+  "focus_zh": "说好消息、委婉表示犹豫",
+  "focus_en": "Sharing good news and hedging politely",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Hallo, junger Mann. Wo kommst du denn jetzt her?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说去城里了，包找回来了",
+      "hint_en": "Say you were in town and you've got your bag back",
+      "de": "Ich war in der Stadt. Ich habe meine Tasche wieder!"
+    },
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Wunderbar! Hat die Polizei sie gefunden?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不是，是朋友 Selma",
+      "hint_en": "Say no, a friend called Selma",
+      "de": "Nein, eine Freundin, Selma."
+    },
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Schau mal, die Sachen von Günther. Das Hemd steht dir sicher toll!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "犹豫地表示不太确定",
+      "hint_en": "Say you're not so sure",
+      "de": "Na ja, ich weiß nicht."
+    }
+  ]
+}

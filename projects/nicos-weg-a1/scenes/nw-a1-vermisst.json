@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-vermisst",
+  "title": "Polizei · 报告朋友失联",
+  "title_en": "Polizei · Reporting a missing friend",
+  "context_zh": "你是 Max。你的朋友 Yara 两周没消息了，警察 Jürgen 向你了解情况。（Nicos Weg A1 第 62 集）",
+  "context_en": "You're Max. Your friend Yara has been out of touch for two weeks, and the officer Jürgen asks you about it. (Nicos Weg A1, episode 62)",
+  "focus_zh": "回答警察的问题",
+  "focus_en": "Answering police questions",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Wie lange haben Sie Frau González nicht mehr gesehen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说大约两周",
+      "hint_en": "Say about two weeks",
+      "de": "Ungefähr zwei Wochen."
+    },
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Hat sie gesagt, wohin sie geht?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说她什么都没说",
+      "hint_en": "Say she didn't tell you anything",
+      "de": "Nein, sie hat uns nichts gesagt."
+    },
+    {
+      "role": "other",
+      "speaker": "Jürgen",
+      "de": "Haben Sie sie angerufen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说打了但联系不上",
+      "hint_en": "Say yes, but you can't reach her",
+      "de": "Ja, aber ich erreiche sie nicht."
+    }
+  ]
+}

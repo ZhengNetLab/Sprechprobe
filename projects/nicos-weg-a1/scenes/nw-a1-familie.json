@@ -1,0 +1,55 @@
+{
+  "id": "nw-a1-familie",
+  "title": "Zu Hause · 介绍家人",
+  "title_en": "Zu Hause · Talking about your family",
+  "context_zh": "你是 Selma，来 Inge 家找 Nico，Inge 问起你的家庭。（Nicos Weg A1 第 61 集）",
+  "context_en": "You're Selma, calling at Inge's for Nico, and Inge asks about your family. (Nicos Weg A1, episode 61)",
+  "focus_zh": "说在德国多久、家人在哪",
+  "focus_en": "Saying how long you've been here and where your family is",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Du kommst nicht aus Deutschland, oder?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说来自叙利亚，来德国快一年",
+      "hint_en": "Say Syria, and you've lived here almost a year",
+      "de": "Ich bin aus Syrien und lebe seit fast einem Jahr hier."
+    },
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Bist du alleine hier?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说和父母一起",
+      "hint_en": "Say with your parents",
+      "de": "Nein, mit meinen Eltern."
+    },
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Hast du Geschwister?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说有两个哥哥，住在汉堡",
+      "hint_en": "Say two older brothers, who live in Hamburg",
+      "de": "Ja, zwei ältere Brüder. Die leben in Hamburg."
+    },
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Und deine Großeltern?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说还在叙利亚",
+      "hint_en": "Say they're still in Syria",
+      "de": "Die sind noch in Syrien."
+    }
+  ]
+}

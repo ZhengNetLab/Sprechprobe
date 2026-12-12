@@ -1,0 +1,38 @@
+{
+  "id": "nw-a1-pullover",
+  "title": "Zu Hause · 说衣服是借的",
+  "title_en": "Zu Hause · Saying your clothes are borrowed",
+  "context_zh": "你是 Nico。早上 Inge 看到你穿着一件不合身的毛衣。（Nicos Weg A1 第 57 集）",
+  "context_en": "You're Nico. In the morning Inge notices the jumper you're wearing doesn't fit. (Nicos Weg A1, episode 57)",
+  "focus_zh": "解释衣服来历、接受跑腿",
+  "focus_en": "Explaining your clothes and taking an errand",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Ist der Pullover neu?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说是 Sebastian 的",
+      "hint_en": "Say it's Sebastian's",
+      "de": "Nein, der ist von Sebastian."
+    },
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Der ist dir aber viel zu groß. Kannst du gleich Brötchen kaufen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "答应，问买哪种",
+      "hint_en": "Say yes and ask which kind",
+      "de": "Ja, gern. Welche soll ich nehmen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Dunkle Brötchen, bitte. Die schmecken am besten."
+    }
+  ]
+}

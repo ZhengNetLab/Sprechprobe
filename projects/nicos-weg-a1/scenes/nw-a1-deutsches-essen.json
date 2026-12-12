@@ -1,0 +1,39 @@
+{
+  "id": "nw-a1-deutsches-essen",
+  "title": "Restaurant · 说德国菜和想不想家",
+  "title_en": "Restaurant · German food and missing home",
+  "context_zh": "你是 Nico，朋友们在餐厅为你做了 Paella。（Nicos Weg A1 第 74 集）",
+  "context_en": "You're Nico, and your friends have made you paella at the restaurant. (Nicos Weg A1, episode 74)",
+  "focus_zh": "说喜欢的菜、说想念什么",
+  "focus_en": "Saying what food you like and what you miss",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Du hast sicher keine Lust mehr auf deutsches Essen, oder?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说其实很喜欢德国菜",
+      "hint_en": "Say actually you really like German food",
+      "de": "Doch, ich finde deutsches Essen sehr lecker."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说最爱的还是 Paella",
+      "hint_en": "Say paella is still your favourite",
+      "de": "Aber am liebsten esse ich Paella."
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Hast du ein bisschen Heimweh?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不想家，喜欢这里，但想朋友",
+      "hint_en": "Say no, you like it here, but you miss your friends",
+      "de": "Nein, mir gefällt es hier. Aber meine Freunde vermisse ich."
+    }
+  ]
+}

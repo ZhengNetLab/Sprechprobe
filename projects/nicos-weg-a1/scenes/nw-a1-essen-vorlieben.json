@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-essen-vorlieben",
+  "title": "Zu Hause · 说喜欢吃什么",
+  "title_en": "Zu Hause · Saying what you like to eat",
+  "context_zh": "你是 Nico，刚住进 Inge 家，她问你想喝什么、爱吃什么。（Nicos Weg A1 第 46 集）",
+  "context_en": "You're Nico, just moved in with Inge, and she asks what you'd like to drink and what you like to eat. (Nicos Weg A1, episode 46)",
+  "focus_zh": "说偏好：更喜欢、不太喜欢",
+  "focus_en": "Saying what you prefer and don't like",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Möchtest du Apfelsaft oder lieber eine Apfelsaftschorle?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "选果汁兑水",
+      "hint_en": "Choose the spritzer",
+      "de": "Lieber eine Schorle, bitte."
+    },
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Gern. Magst du Karotten?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说喜欢，但更爱番茄",
+      "hint_en": "Say yes, but you prefer tomatoes",
+      "de": "Ja, aber Tomaten esse ich lieber."
+    },
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Und Kohlrabi?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不太喜欢苤蓝",
+      "hint_en": "Say you don't really like kohlrabi",
+      "de": "Kohlrabi finde ich nicht so lecker."
+    }
+  ]
+}

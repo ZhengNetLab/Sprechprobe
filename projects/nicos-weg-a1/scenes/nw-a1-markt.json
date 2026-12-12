@@ -1,0 +1,50 @@
+{
+  "id": "nw-a1-markt",
+  "title": "Markt · 买菜、问价",
+  "title_en": "Markt · Buying vegetables and asking prices",
+  "context_zh": "你是 Nico，在市场摊位上帮 Max 买菜。（Nicos Weg A1 第 51 集）",
+  "context_en": "You're Nico, buying vegetables at a market stall for Max. (Nicos Weg A1, episode 51)",
+  "focus_zh": "问单价、按优惠买、问总价",
+  "focus_en": "Asking unit prices, taking a deal, asking the total",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "说要这些椰枣",
+      "hint_en": "Say you'd like these dates",
+      "de": "Ich hätte gern diese Datteln."
+    },
+    {
+      "role": "other",
+      "speaker": "Verkäufer",
+      "de": "Gern! Darf es sonst noch etwas sein? Die Bananen sind im Angebot."
+    },
+    {
+      "role": "me",
+      "hint_zh": "不要香蕉，问黄瓜多少钱",
+      "hint_en": "Say no thanks and ask what the cucumbers cost",
+      "de": "Nein, danke. Wie viel kosten die Gurken?"
+    },
+    {
+      "role": "other",
+      "speaker": "Verkäufer",
+      "de": "90 Cent das Stück. Oder fünf Stück für 4 Euro."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说那就要五根",
+      "hint_en": "Say you'll take five then",
+      "de": "Gut, fünf Stück, bitte."
+    },
+    {
+      "role": "other",
+      "speaker": "Verkäufer",
+      "de": "Sehr gute Wahl! Sonst noch was?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "问一共多少钱",
+      "hint_en": "Ask what it comes to",
+      "de": "Nein. Was macht das zusammen?"
+    }
+  ]
+}

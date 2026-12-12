@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-urlaub-erzaehlen",
+  "title": "Telefon · 讲刚结束的假期",
+  "title_en": "Telefon · Talking about your holiday",
+  "context_zh": "你是 Nicos Weg 里一位刚度假回来的乘客，在出租车上接到朋友 Paula 的电话，她问你假期怎么样。（Nicos Weg A1 第 53 集）",
+  "context_en": "You're a passenger in Nicos Weg, just back from holiday, and your friend Paula calls you in the taxi to ask how it was. (Nicos Weg A1, episode 53)",
+  "focus_zh": "说假期过得怎样",
+  "focus_en": "Saying how your holiday went",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Und, wie war der Urlaub?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说很棒，海特别美",
+      "hint_en": "Say it was great, the sea was amazing",
+      "de": "Großartig! Das Meer war fantastisch."
+    },
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Warst du auch schwimmen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说当然，几乎每天",
+      "hint_en": "Say of course, almost daily",
+      "de": "Ja, natürlich, fast jeden Tag."
+    },
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Und hast du Fotos gemacht?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说拍了很多",
+      "hint_en": "Say you took loads",
+      "de": "Ja, ich habe ganz viele Fotos gemacht."
+    }
+  ]
+}

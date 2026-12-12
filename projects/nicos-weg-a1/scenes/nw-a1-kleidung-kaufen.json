@@ -1,0 +1,50 @@
+{
+  "id": "nw-a1-kleidung-kaufen",
+  "title": "Laden · 买衣服、试尺码",
+  "title_en": "Laden · Buying clothes and trying sizes",
+  "context_zh": "你是 Nico，和 Selma 一起在服装店买衣服。（Nicos Weg A1 第 59 集）",
+  "context_en": "You're Nico, shopping for clothes with Selma. (Nicos Weg A1, episode 59)",
+  "focus_zh": "问价、问意见、说合不合身",
+  "focus_en": "Asking the price, asking an opinion, saying how it fits",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Selma",
+      "de": "Das Hemd ist toll."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说喜欢，问价格",
+      "hint_en": "Say you like it and ask the price",
+      "de": "Ja, das gefällt mir. Wie teuer ist es?"
+    },
+    {
+      "role": "other",
+      "speaker": "Selma",
+      "de": "25 Euro."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说可以，问她觉得毛衣怎样",
+      "hint_en": "Say that's fine and ask what she thinks of the jumper",
+      "de": "Das ist okay. Und wie findest du den Pullover?"
+    },
+    {
+      "role": "other",
+      "speaker": "Selma",
+      "de": "Schön, aber zu groß. Probier mal M an."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说 M 更合身",
+      "hint_en": "Say M fits better",
+      "de": "Stimmt, M passt besser."
+    },
+    {
+      "role": "me",
+      "hint_zh": "夸她外套很适合她",
+      "hint_en": "Tell her the jacket really suits her",
+      "de": "Und die Jacke steht dir sehr gut!"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-lieblingsfarbe",
+  "title": "Straße · 说最爱的颜色、少了什么",
+  "title_en": "Straße · Your favourite colour and what's missing",
+  "context_zh": "你是 Nico。Selma 找到了你丢的包，你们一起翻看里面的东西。（Nicos Weg A1 第 58 集）",
+  "context_en": "You're Nico. Selma has found your lost bag, and you go through it together. (Nicos Weg A1, episode 58)",
+  "focus_zh": "说喜好、说少了什么",
+  "focus_en": "Saying what you like and what's missing",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Selma",
+      "de": "Welche Farbe magst du am liebsten?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说最爱绿色",
+      "hint_en": "Say green is your favourite",
+      "de": "Grün, das ist meine Lieblingsfarbe."
+    },
+    {
+      "role": "other",
+      "speaker": "Selma",
+      "de": "Ist denn sonst alles da?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说护照手机在，但厚毛衣不见了",
+      "hint_en": "Say passport and phone are there, but your warm jumper's missing",
+      "de": "Pass und Handy sind da, aber mein warmer Pullover fehlt."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说花衬衫也不见了，那是你最爱的",
+      "hint_en": "Say your colourful shirt's gone too, and it was your favourite",
+      "de": "Mein buntes Hemd ist auch weg. Das war mein Lieblingshemd."
+    },
+    {
+      "role": "other",
+      "speaker": "Selma",
+      "de": "Weißt du was? Wir gehen zusammen einkaufen."
+    }
+  ]
+}

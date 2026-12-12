@@ -1,0 +1,39 @@
+{
+  "id": "nw-a1-freizeit",
+  "title": "Restaurant · 聊业余爱好",
+  "title_en": "Restaurant · Talking about free time",
+  "context_zh": "你是 Nico，和 Inge 在 Max 的餐厅吃饭，她问你平时喜欢做什么。（Nicos Weg A1 第 48 集）",
+  "context_en": "You're Nico, eating at Max's restaurant with Inge, and she asks what you do in your free time. (Nicos Weg A1, episode 48)",
+  "focus_zh": "说喜欢、不喜欢、最喜欢",
+  "focus_en": "Saying what you like, don't like and like best",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Was machst du denn in deiner Freizeit? Joggst du gern?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不爱跑步，但有时游泳",
+      "hint_en": "Say you don't like jogging, but you swim sometimes",
+      "de": "Nein, ich jogge nicht gern. Aber ich schwimme manchmal."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说常听音乐",
+      "hint_en": "Say you listen to a lot of music",
+      "de": "Und ich höre viel Musik."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说最喜欢钓鱼",
+      "hint_en": "Say your favourite thing is fishing",
+      "de": "Am liebsten gehe ich angeln."
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Du angelst gern? Tarek und ich auch!"
+    }
+  ]
+}

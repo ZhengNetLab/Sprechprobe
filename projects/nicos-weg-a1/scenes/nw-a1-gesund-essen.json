@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-gesund-essen",
+  "title": "Grillen · 为吃零食找借口",
+  "title_en": "Grillen · Making excuses about snacks",
+  "context_zh": "你是 Yanis，踢完球烧烤时在吃糖，Tarek 说你。（Nicos Weg A1 第 68 集）",
+  "context_en": "You're Yanis, eating sweets at the barbecue after football, and Tarek tells you off. (Nicos Weg A1, episode 68)",
+  "focus_zh": "找借口、承认忘了",
+  "focus_en": "Making excuses and admitting you forgot",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Yanis! Iss nicht so viele Süßigkeiten! Iss lieber Obst!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说根本没有水果",
+      "hint_en": "Say there isn't any fruit",
+      "de": "Es ist doch kein Obst da."
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Und wer sollte Obst kaufen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "承认你忘了",
+      "hint_en": "Admit you forgot",
+      "de": "Oh, stimmt. Das habe ich vergessen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说烤蔬菜也健康",
+      "hint_en": "Say grilled vegetables are healthy too",
+      "de": "Aber Gemüse vom Grill ist doch auch gesund."
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Hm, ja. Und Kartoffelsalat macht ja auch gar nicht dick."
+    }
+  ]
+}

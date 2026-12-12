@@ -1,0 +1,33 @@
+{
+  "id": "nw-a1-hausarbeit",
+  "title": "Zu Hause · 分家务",
+  "title_en": "Zu Hause · Sharing the housework",
+  "context_zh": "你是 Nico，在 Inge 家帮忙做家务。（Nicos Weg A1 第 47 集）",
+  "context_en": "You're Nico, helping Inge with the housework. (Nicos Weg A1, episode 47)",
+  "focus_zh": "选家务、附和对方",
+  "focus_en": "Picking a chore and agreeing",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Möchtest du abwaschen oder staubsaugen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "选洗碗，说不太爱吸尘",
+      "hint_en": "Pick washing up, and say you're not keen on hoovering",
+      "de": "Abwaschen. Staubsaugen mache ich nicht so gern."
+    },
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Ehrlich gesagt, ich hasse Hausarbeit."
+    },
+    {
+      "role": "me",
+      "hint_zh": "附和她",
+      "hint_en": "Agree with her",
+      "de": "Ich auch!"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-patient-suchen",
+  "title": "Arztpraxis · 找病人",
+  "title_en": "Arztpraxis · Looking for a patient",
+  "context_zh": "你是 Lisa，听说 Nico 受伤了，赶到诊所找他。（Nicos Weg A1 第 71 集）",
+  "context_en": "You're Lisa. You've heard Nico is hurt and rush to the practice to find him. (Nicos Weg A1, episode 71)",
+  "focus_zh": "问人在哪、走错房间道歉",
+  "focus_en": "Asking where someone is and apologising for the wrong room",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "问 Nico González 在哪，说他是病人",
+      "hint_en": "Ask where Nico González is; he's a patient here",
+      "de": "Wo ist Nico González? Er ist hier Patient."
+    },
+    {
+      "role": "other",
+      "speaker": "Sprechstundenhilfe",
+      "de": "Ja, im Behandlungszimmer 2."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问 2 号房在哪",
+      "hint_en": "Ask where room 2 is",
+      "de": "Und wo finde ich Zimmer 2?"
+    },
+    {
+      "role": "other",
+      "speaker": "Sprechstundenhilfe",
+      "de": "Den Flur entlang und dann rechts."
+    },
+    {
+      "role": "other",
+      "speaker": "Patient",
+      "de": "Ja, bitte?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "你推门进错了房间，道歉",
+      "hint_en": "You've walked into the wrong room; apologise",
+      "de": "Oh, Entschuldigung! Falsches Zimmer."
+    }
+  ]
+}
