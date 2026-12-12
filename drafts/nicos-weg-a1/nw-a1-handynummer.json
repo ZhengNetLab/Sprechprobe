@@ -21,13 +21,13 @@
     {
       "role": "other",
       "speaker": "Lottes Mutter",
-      "de": "Moment, ist das eine Zwei oder eine Sieben?"
+      "de": "Moment, die letzte Zahl, war das eine Sieben?"
     },
     {
       "role": "me",
-      "de": "Das ist eine Sieben.",
-      "hint_zh": "说是 7",
-      "hint_en": "Say it's a seven"
+      "hint_zh": "说不是，纠正最后一位",
+      "hint_en": "Say no and correct the last digit",
+      "de": "Nein, eine Zwei."
     }
   ]
 }
