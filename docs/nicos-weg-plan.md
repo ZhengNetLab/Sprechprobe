@@ -28,4 +28,16 @@ Scenes adapted from DW's Nicos Weg course. Each lesson's dialogue (Manuskript) i
 | 2 Kontaktinformationen | 10 Wichtige Nummern | — 电台剧情 | 跳过 |
 | 2 Kontaktinformationen | 11 Adressen | nw-a1-handynummer, nw-a1-radio-tasche | 已入库 |
 | 2 Kontaktinformationen | 12 Auf dem Amt | nw-a1-polizei-angaben | 已入库 |
-| 3–18 | 13–76 | | 待整理 |
+| 3 In Gesellschaft | 13 Was machst du hier? | nw-a1-wg-lampe | 已入库 |
+| 3 In Gesellschaft | 14 Was trinkst du? | nw-a1-wg-getraenke | 已入库 |
+| 3 In Gesellschaft | 15 Eine Pizza, bitte! | nw-a1-pizza-bestellen | 已入库 |
+| 3 In Gesellschaft | 16 Zahlen, bitte! | nw-a1-pizza-bezahlen | 已入库 |
+| 4 Länder und Sprachen | 17 Ich war schon in Berlin | nw-a1-staedte | 已入库 |
+| 4 Länder und Sprachen | 18 Wo liegt das? | nw-a1-wo-liegt-das | 已入库 |
+| 4 Länder und Sprachen | 19 In Europa | nw-a1-spezialitaeten | 已入库 |
+| 4 Länder und Sprachen | 20 Andere Länder | nw-a1-sprachen | 已入库 |
+| 5 Gegenstände | 21 Was ist das? | nw-a1-wie-heisst-das | 已入库 |
+| 5 Gegenstände | 22 Wem gehört das? | — 课堂练冠词 | 跳过 |
+| 5 Gegenstände | 23 Ich habe kein … | nw-a1-wg-zimmer | 已入库 |
+| 5 Gegenstände | 24 Das Auto ist rot | — 猜词游戏、剧情 | 跳过 |
+| 6–18 | 25–76 | | 待整理 |

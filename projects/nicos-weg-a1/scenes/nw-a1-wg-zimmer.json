@@ -1,0 +1,55 @@
+{
+  "id": "nw-a1-wg-zimmer",
+  "title": "Telefon · 回答看房人的问题",
+  "title_en": "Telefon · Answering questions about a room",
+  "context_zh": "你是 Lisa，WG 在网上招租，一个叫 Marvin 的人打电话来问房间。（Nicos Weg A1 第 23 集）",
+  "context_en": "You're Lisa. Your flatshare has advertised a room online, and someone called Marvin rings up about it. (Nicos Weg A1, episode 23)",
+  "focus_zh": "介绍房子、约看房",
+  "focus_en": "Describing a flat and arranging a viewing",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Marvin",
+      "de": "Hallo, ich rufe wegen der Anzeige an. Ist das Zimmer noch frei?"
+    },
+    {
+      "role": "me",
+      "de": "Ja, wir suchen noch."
+    },
+    {
+      "role": "other",
+      "speaker": "Marvin",
+      "de": "Hat die Wohnung eine Terrasse?"
+    },
+    {
+      "role": "me",
+      "de": "Ja, eine kleine."
+    },
+    {
+      "role": "other",
+      "speaker": "Marvin",
+      "de": "Und gibt es einen Aufzug oder eine Garage?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说电梯和车库都没有",
+      "hint_en": "Say there's neither",
+      "de": "Einen Aufzug gibt es nicht, eine Garage auch nicht."
+    },
+    {
+      "role": "me",
+      "hint_zh": "请他过来看看",
+      "hint_en": "Invite him to come and see",
+      "de": "Aber komm doch einfach mal vorbei!"
+    },
+    {
+      "role": "other",
+      "speaker": "Marvin",
+      "de": "Gern. Geht es heute um halb vier?"
+    },
+    {
+      "role": "me",
+      "de": "Ja, halb vier ist gut."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "nw-a1-wo-liegt-das",
+  "title": "Party · 说家乡在哪",
+  "title_en": "Party · Saying where your hometown is",
+  "context_zh": "你是 Nico，派对游戏里认识了 Selma，你们聊各自来自哪里。（Nicos Weg A1 第 18 集）",
+  "context_en": "You're Nico. You meet Selma during a party game, and you talk about where you're each from. (Nicos Weg A1, episode 18)",
+  "focus_zh": "用方位说地点",
+  "focus_en": "Saying where a place is",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Selma",
+      "de": "Spanien, das ist im Süden, oder? Im Süden von Europa."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说是，Sevilla 在西班牙南部",
+      "hint_en": "Say yes, and that Sevilla is in the south of Spain",
+      "de": "Ja. Und Sevilla liegt im Süden von Spanien."
+    },
+    {
+      "role": "other",
+      "speaker": "Selma",
+      "de": "Und ich komme aus Damaskus."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问那在哪",
+      "hint_en": "Ask where that is",
+      "de": "Damaskus? Wo liegt das?"
+    },
+    {
+      "role": "other",
+      "speaker": "Selma",
+      "de": "In Syrien. Auch im Süden, im Süden von Syrien."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "nw-a1-pizza-bestellen",
+  "title": "WG · 选披萨",
+  "title_en": "WG · Picking a pizza",
+  "context_zh": "你是 Nico，WG 的人一起叫外卖披萨，Lisa 问你要哪种。（Nicos Weg A1 第 15 集）",
+  "context_en": "You're Nico. The flatmates are ordering pizza, and Lisa asks which one you want. (Nicos Weg A1, episode 15)",
+  "focus_zh": "选口味、问不认识的菜",
+  "focus_en": "Choosing a topping and asking about a dish",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Nico, was möchtest du essen? Sushi, Pizza oder Salat?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说想要披萨",
+      "hint_en": "Say you'd like a pizza",
+      "de": "Ich möchte eine Pizza."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Mit Thunfisch, mit Salami oder mit Tomate und Mozzarella?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "选萨拉米",
+      "hint_en": "Pick salami",
+      "de": "Mit Salami, bitte."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Gut. Nina nimmt wie immer Pizza Hawaii ohne Schinken."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问 Pizza Hawaii 上有什么",
+      "hint_en": "Ask what's on a Pizza Hawaii",
+      "de": "Was ist auf einer Pizza Hawaii?"
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Das ist eine Pizza mit Ananas und Schinken."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-wg-getraenke",
+  "title": "WG · 点饮料",
+  "title_en": "WG · Choosing a drink",
+  "context_zh": "你是 Lisa，室友 Nina 在厨房里问大家想喝什么。（Nicos Weg A1 第 14 集）",
+  "context_en": "You're Lisa. Your flatmate Nina is asking everyone in the kitchen what they'd like to drink. (Nicos Weg A1, episode 14)",
+  "focus_zh": "问有什么、点咖啡",
+  "focus_en": "Asking what there is and how you take your coffee",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "So. Was möchtet ihr trinken?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "问有什么",
+      "hint_en": "Ask what there is",
+      "de": "Was gibt es denn?"
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Apfelsaft, Wasser, Bier, Wein, Cola … und Kaffee und Tee."
+    },
+    {
+      "role": "me",
+      "hint_zh": "选一个热饮",
+      "hint_en": "Choose a hot drink",
+      "de": "Für mich bitte einen Kaffee."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Mit Milch und Zucker?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说奶多、糖少",
+      "hint_en": "Say lots of milk, not much sugar",
+      "de": "Mit viel Milch, aber wenig Zucker."
+    }
+  ]
+}
