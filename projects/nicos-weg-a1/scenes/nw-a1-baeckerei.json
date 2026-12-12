@@ -1,0 +1,39 @@
+{
+  "id": "nw-a1-baeckerei",
+  "title": "Bäckerei · 问价、换别的",
+  "title_en": "Bäckerei · Asking the price and choosing something else",
+  "context_zh": "你是 Inge，在面包店买面包。（Nicos Weg A1 第 50 集）",
+  "context_en": "You're Inge, buying bread at the bakery. (Nicos Weg A1, episode 50)",
+  "focus_zh": "没货时改买别的",
+  "focus_en": "Choosing something else when it's sold out",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "问还有没有黑麦面包",
+      "hint_en": "Ask if they still have rye bread",
+      "de": "Haben Sie noch Roggenbrot?"
+    },
+    {
+      "role": "other",
+      "speaker": "Verkäuferin",
+      "de": "Nein, tut mir leid, das ist heute schon weg."
+    },
+    {
+      "role": "me",
+      "hint_zh": "改要半个白面包",
+      "hint_en": "Go for half a white loaf instead",
+      "de": "Dann lieber ein halbes Weißbrot."
+    },
+    {
+      "role": "other",
+      "speaker": "Verkäuferin",
+      "de": "Gern. Darf es sonst noch etwas sein?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "再要两块苹果蛋糕",
+      "hint_en": "Add two slices of apple cake",
+      "de": "Ja, noch zwei Stück Apfelkuchen."
+    }
+  ]
+}

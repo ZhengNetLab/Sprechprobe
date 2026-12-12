@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-traum",
+  "title": "Fahrradladen · 说梦想、修车",
+  "title_en": "Fahrradladen · Your dream and fixing a bike",
+  "context_zh": "你是 Nico，在 Yara 的自行车店里和 Tarek 聊梦想。（Nicos Weg A1 第 76 集）",
+  "context_en": "You're Nico, in Yara's bike shop, talking with Tarek about your dreams. (Nicos Weg A1, episode 76)",
+  "focus_zh": "说愿望、主动修东西",
+  "focus_en": "Saying what you wish for and offering to fix something",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "说想有自己的店",
+      "hint_en": "Say you'd love your own shop",
+      "de": "Ich möchte gern einen eigenen Laden haben."
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Davon habe ich auch immer geträumt. Und jetzt habe ich ein Restaurant."
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Mein Fahrrad ist übrigens kaputt. Die Bremse hinten funktioniert nicht."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说你能修",
+      "hint_en": "Say you can fix it",
+      "de": "Moment, das kann ich reparieren."
+    },
+    {
+      "role": "me",
+      "hint_zh": "修好了",
+      "hint_en": "Say it's done",
+      "de": "So, fertig!"
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Krass, Nico!"
+    }
+  ]
+}

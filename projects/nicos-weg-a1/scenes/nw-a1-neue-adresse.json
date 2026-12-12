@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-neue-adresse",
+  "title": "WG · 还衣服、说新住址",
+  "title_en": "WG · Borrowed clothes and your new address",
+  "context_zh": "你是 Nico，要搬去 Inge 家了。你先谢谢 Sebastian 借你的东西，再告诉 Emma 你搬去哪。（Nicos Weg A1 第 41 集）",
+  "context_en": "You're Nico, about to move in with Inge. First you thank Sebastian for the things he lent you, then you tell Emma where you're going. (Nicos Weg A1, episode 41)",
+  "focus_zh": "答应归还、说住在哪",
+  "focus_en": "Promising to return things and saying where you live",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "谢谢借的东西，说很快还",
+      "hint_en": "Thank him for the things and say you'll give them back soon",
+      "de": "Danke! Ich gebe dir die Sachen bald zurück."
+    },
+    {
+      "role": "other",
+      "speaker": "Sebastian",
+      "de": "Die T-Shirts kannst du behalten. Aber die Jacke brauche ich zurück."
+    },
+    {
+      "role": "other",
+      "speaker": "Emma",
+      "de": "Wo wohnst du jetzt, Nico?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说住在 Kohlhaas 太太家，Kälberstraße",
+      "hint_en": "Say at Frau Kohlhaas's, on Kälberstraße",
+      "de": "Bei Frau Kohlhaas, in der Kälberstraße."
+    },
+    {
+      "role": "other",
+      "speaker": "Emma",
+      "de": "Kälberstraße? Wo ist das?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说在餐厅和语言学校附近",
+      "hint_en": "Say it's near the restaurant and the language school",
+      "de": "In der Nähe vom Restaurant und von der Sprachschule."
+    }
+  ]
+}

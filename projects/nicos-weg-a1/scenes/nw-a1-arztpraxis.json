@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-arztpraxis",
+  "title": "Arztpraxis · 在前台说明情况",
+  "title_en": "Arztpraxis · Explaining at reception",
+  "context_zh": "你是 Max，送受伤的 Nico 去诊所，在前台说明情况。（Nicos Weg A1 第 70 集）",
+  "context_en": "You're Max, bringing the injured Nico to the doctor's, and you explain at reception. (Nicos Weg A1, episode 70)",
+  "focus_zh": "说有预约、描述伤情",
+  "focus_en": "Saying you have an appointment and describing the injury",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Sprechstundenhilfe",
+      "de": "Guten Tag! Haben Sie einen Termin?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说打过电话，是为朋友来的",
+      "hint_en": "Say you phoned, and it's about your friend",
+      "de": "Ja, ich habe angerufen. Es geht um unseren Freund."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说他脚很疼",
+      "hint_en": "Say he has bad pain in his foot",
+      "de": "Er hat starke Schmerzen am Fuß."
+    },
+    {
+      "role": "other",
+      "speaker": "Sprechstundenhilfe",
+      "de": "Der Arzt muss den Fuß bestimmt röntgen. Vielleicht ist er gebrochen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "担心地说希望不是",
+      "hint_en": "Say you hope not",
+      "de": "Gebrochen? Hoffentlich nicht!"
+    },
+    {
+      "role": "other",
+      "speaker": "Sprechstundenhilfe",
+      "de": "Keine Sorge. Ich brauche dann noch seine Versichertenkarte."
+    }
+  ]
+}

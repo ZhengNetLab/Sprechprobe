@@ -1,0 +1,39 @@
+{
+  "id": "nw-a1-unterschiede",
+  "title": "Café · 比较两个国家",
+  "title_en": "Café · Comparing two countries",
+  "context_zh": "你是 Selma，Lisa 问你德国和叙利亚有什么不同。（Nicos Weg A1 第 75 集）",
+  "context_en": "You're Selma, and Lisa asks how Germany is different from Syria. (Nicos Weg A1, episode 75)",
+  "focus_zh": "说哪些不一样",
+  "focus_en": "Saying what's different",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Deutschland ist anders als Syrien, oder?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说饮食、天气、语言都不同",
+      "hint_en": "Say the food, weather and language are all different",
+      "de": "Ja, das Essen, das Wetter, die Sprache – alles ist anders."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Habt ihr auch Winter?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说有，但没这么冷",
+      "hint_en": "Say yes, but it's not as cold",
+      "de": "Ja, aber bei uns ist es im Winter nicht so kalt."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说晚上街上人多得多",
+      "hint_en": "Say there are many more people out on the streets in the evening",
+      "de": "Und abends sind viel mehr Menschen auf der Straße."
+    }
+  ]
+}

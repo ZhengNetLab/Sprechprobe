@@ -1,0 +1,33 @@
+{
+  "id": "nw-a1-fitness-tipps",
+  "title": "Fußballplatz · 给健康建议",
+  "title_en": "Fußballplatz · Giving fitness tips",
+  "context_zh": "你是 Tarek。Max 说大家得练得更好，你觉得关键在饮食。（Nicos Weg A1 第 67 集）",
+  "context_en": "You're Tarek. Max says everyone needs to get better, but you think diet is what matters. (Nicos Weg A1, episode 67)",
+  "focus_zh": "用命令式给建议",
+  "focus_en": "Giving advice with the imperative",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Wir müssen besser und schneller spielen!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说最重要的是饮食",
+      "hint_en": "Say diet is what matters most",
+      "de": "Das Wichtigste ist die Ernährung."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说多吃水果、别喝酒、别抽烟",
+      "hint_en": "Tell him to eat lots of fruit, avoid alcohol and not smoke",
+      "de": "Iss viel Obst, trink keinen Alkohol und rauch nicht!"
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Und trink viel Wasser!"
+    }
+  ]
+}

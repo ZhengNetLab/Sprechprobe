@@ -1,0 +1,39 @@
+{
+  "id": "nw-a1-heimweg",
+  "title": "Straße · 说怎么回家",
+  "title_en": "Straße · Saying how you'll get home",
+  "context_zh": "你是 Jürgen，要带外孙女 Emma 回家，女儿 Lisa 问你们怎么走。（Nicos Weg A1 第 43 集）",
+  "context_en": "You're Jürgen, taking your granddaughter Emma home, and your daughter Lisa asks how you'll get there. (Nicos Weg A1, episode 43)",
+  "focus_zh": "说交通方式",
+  "focus_en": "Saying how you'll travel",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Und wie kommt ihr jetzt nach Hause? Mit dem Bus?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说坐地铁到大学站",
+      "hint_en": "Say you'll take the U-Bahn to the university",
+      "de": "Nein, wir fahren mit der U-Bahn bis zur Uni."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说剩下的路走过去",
+      "hint_en": "Say you'll walk the rest",
+      "de": "Den Rest gehen wir zu Fuß."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Die nächste Haltestelle ist direkt hinter der Kreuzung."
+    },
+    {
+      "role": "me",
+      "hint_zh": "不耐烦地说知道",
+      "hint_en": "Say, a bit impatiently, that you know",
+      "de": "Ja, ja, das weiß ich doch."
+    }
+  ]
+}

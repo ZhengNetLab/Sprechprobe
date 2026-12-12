@@ -1,0 +1,38 @@
+{
+  "id": "nw-a1-schmerzen",
+  "title": "Fußballplatz · 说哪里疼",
+  "title_en": "Fußballplatz · Saying where it hurts",
+  "context_zh": "你是 Nico，踢球时受伤了，队友围过来。（Nicos Weg A1 第 69 集）",
+  "context_en": "You're Nico. You've been hurt during the game and your teammates gather round. (Nicos Weg A1, episode 69)",
+  "focus_zh": "说疼、说部位",
+  "focus_en": "Saying you're in pain and where",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Alles okay, Nico? Geht es dir gut?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说很疼",
+      "hint_en": "Say you're in pain",
+      "de": "Nein, ich habe Schmerzen."
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Wo tut es denn genau weh? Am Knie oder am Bein?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说是脚",
+      "hint_en": "Say your foot",
+      "de": "Am Fuß."
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Okay. Wir bringen dich zum Arzt."
+    }
+  ]
+}

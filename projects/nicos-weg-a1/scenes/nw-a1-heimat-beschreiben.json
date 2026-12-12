@@ -1,0 +1,39 @@
+{
+  "id": "nw-a1-heimat-beschreiben",
+  "title": "Café · 描述家乡的家",
+  "title_en": "Café · Your home in Damascus",
+  "context_zh": "你是 Selma，和 Lisa 聊你在大马士革的家。（Nicos Weg A1 第 73 集）",
+  "context_en": "You're Selma, telling Lisa about your home in Damascus. (Nicos Weg A1, episode 73)",
+  "focus_zh": "描述房子和家人",
+  "focus_en": "Describing your house and family",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Wie habt ihr in Damaskus gewohnt?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说住在城郊的大房子",
+      "hint_en": "Say in a big house on the edge of the city",
+      "de": "In einem großen Haus am Stadtrand."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说祖父母也和你们住",
+      "hint_en": "Say your grandparents lived with you too",
+      "de": "Meine Großeltern haben auch bei uns gewohnt."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说还有只小鹦鹉叫 Leli",
+      "hint_en": "Say you have a little parrot called Leli",
+      "de": "Und wir haben einen kleinen Papagei. Er heißt Leli."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Wie süß! Ist er noch in Syrien?"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "nw-a1-kochen",
+  "title": "Küche · 分配做饭步骤",
+  "title_en": "Küche · Giving cooking instructions",
+  "context_zh": "你是 Inge，和 Nico 一起照菜谱做披萨，你告诉他该做什么。（Nicos Weg A1 第 52 集）",
+  "context_en": "You're Inge, making pizza from a recipe with Nico, and you tell him what to do. (Nicos Weg A1, episode 52)",
+  "focus_zh": "按步骤给指示",
+  "focus_en": "Giving step-by-step instructions",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "请他把奶酪切小块",
+      "hint_en": "Ask him to cut the cheese into small pieces",
+      "de": "Schneidest du bitte den Käse in kleine Stücke?"
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Alles?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说要 250 克",
+      "hint_en": "Say you need 250 grams",
+      "de": "Ja, wir brauchen 250 Gramm."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说下一步做什么",
+      "hint_en": "Say what the next step is",
+      "de": "Dann legst du die Tomaten auf den Teig."
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Okay."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说最后一步",
+      "hint_en": "Say what the last step is",
+      "de": "Und zum Schluss kommt die Pizza zwanzig Minuten in den Ofen."
+    }
+  ]
+}

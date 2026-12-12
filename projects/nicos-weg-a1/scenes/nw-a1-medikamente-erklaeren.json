@@ -1,0 +1,45 @@
+{
+  "id": "nw-a1-medikamente-erklaeren",
+  "title": "Zu Hause · 转达医嘱",
+  "title_en": "Zu Hause · Passing on the doctor's instructions",
+  "context_zh": "你是 Lisa，送 Nico 从诊所回到 Inge 家，向 Inge 转达医生的话。（Nicos Weg A1 第 72 集）",
+  "context_en": "You're Lisa, bringing Nico back from the doctor to Inge's, and you pass on what the doctor said. (Nicos Weg A1, episode 72)",
+  "focus_zh": "转述医嘱",
+  "focus_en": "Passing on medical instructions",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Ach herrje! Was hat der Arzt gesagt?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说没骨折，但要休息",
+      "hint_en": "Say it's not broken, but he has to rest",
+      "de": "Der Fuß ist nicht gebrochen, aber Nico muss sich ausruhen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说药一天吃三次",
+      "hint_en": "Say he should take the tablets three times a day",
+      "de": "Er soll die Tabletten dreimal täglich nehmen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说药膏睡前涂",
+      "hint_en": "Say he uses the cream at bedtime",
+      "de": "Und abends vor dem Schlafen nimmt er die Salbe."
+    },
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Und die Tabletten vor oder nach dem Essen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说饭后",
+      "hint_en": "Say after meals",
+      "de": "Nach dem Essen."
+    }
+  ]
+}

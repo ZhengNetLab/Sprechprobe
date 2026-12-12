@@ -1,0 +1,39 @@
+{
+  "id": "nw-a1-suchen",
+  "title": "Büro · 帮忙找东西",
+  "title_en": "Büro · Helping look for something",
+  "context_zh": "你是 Max，和 Tarek 在餐厅办公室里找一样急用的东西。（Nicos Weg A1 第 44 集）",
+  "context_en": "You're Max, helping Tarek search the restaurant office for something urgent. (Nicos Weg A1, episode 44)",
+  "focus_zh": "用方位词说在哪找",
+  "focus_en": "Saying where to look",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "问他柜子里看过没有",
+      "hint_en": "Ask if he's looked in the cupboard",
+      "de": "Hast du schon im Schrank geschaut?"
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Ja, da ist es nicht."
+    },
+    {
+      "role": "me",
+      "hint_zh": "提议看键盘下面或打印机后面",
+      "hint_en": "Suggest under the keyboard or behind the printer",
+      "de": "Vielleicht unter der Tastatur oder hinter dem Drucker?"
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Nichts!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说架子上也没看到",
+      "hint_en": "Say you can't see anything on the shelf either",
+      "de": "Im Regal sehe ich auch nichts."
+    }
+  ]
+}
