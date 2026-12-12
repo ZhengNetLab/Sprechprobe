@@ -1,0 +1,44 @@
+{
+  "id": "nw-a1-beruf-fragen",
+  "title": "Restaurant · 问别人的职业",
+  "title_en": "Restaurant · Asking about someone's job",
+  "context_zh": "你是 Nico，在餐厅帮忙时和 Max 聊起工作。（Nicos Weg A1 第 37 集）",
+  "context_en": "You're Nico, helping out at the restaurant and chatting with Max about work. (Nicos Weg A1, episode 37)",
+  "focus_zh": "问职业、问喜不喜欢",
+  "focus_en": "Asking about someone's job and whether they like it",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "问他是做什么的",
+      "hint_en": "Ask what he does for a living",
+      "de": "Max, was bist du eigentlich von Beruf?"
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Ich bin Bankkaufmann. Ich war lange in einer Bank."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问他现在是不是开餐厅了",
+      "hint_en": "Ask if he runs a restaurant now, though",
+      "de": "Aber jetzt hast du ein Restaurant?"
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Ja, zusammen mit Tarek. Hier sind wir die Chefs."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问他喜不喜欢在这儿工作",
+      "hint_en": "Ask if he likes working here",
+      "de": "Und arbeitest du gern hier?"
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Ja, die Arbeit macht viel Spaß."
+    }
+  ]
+}

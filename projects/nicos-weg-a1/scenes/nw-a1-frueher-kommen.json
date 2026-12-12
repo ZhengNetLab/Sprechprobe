@@ -1,0 +1,39 @@
+{
+  "id": "nw-a1-frueher-kommen",
+  "title": "Restaurant · 请同事早点来",
+  "title_en": "Restaurant · Asking a colleague to come in early",
+  "context_zh": "你是 Tarek，和 Max 一起开餐厅。你明天中午有约，想请他早点来。（Nicos Weg A1 第 34 集）",
+  "context_en": "You're Tarek, who runs the restaurant with Max. You have an appointment tomorrow lunchtime and want him to come in early. (Nicos Weg A1, episode 34)",
+  "focus_zh": "请人早来、说原因",
+  "focus_en": "Asking someone to come early and saying why",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "请他明天早点来",
+      "hint_en": "Ask him to come a bit earlier tomorrow",
+      "de": "Max, kannst du morgen etwas früher kommen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Klar, kein Problem. Warum?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说十二点半有约",
+      "hint_en": "Say you have an appointment at half past twelve",
+      "de": "Ich habe um halb eins einen Termin."
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Okay. Übermorgen auch?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说只有明天",
+      "hint_en": "Say just tomorrow",
+      "de": "Nein, nur morgen."
+    }
+  ]
+}

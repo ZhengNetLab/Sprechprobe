@@ -1,0 +1,39 @@
+{
+  "id": "nw-a1-zu-spaet",
+  "title": "Restaurant · 迟到道歉、解释原因",
+  "title_en": "Restaurant · Apologising for being late",
+  "context_zh": "你是 Lisa，约了 Nico 在餐厅见面，结果迟到很久。（Nicos Weg A1 第 36 集）",
+  "context_en": "You're Lisa. You arranged to meet Nico at the restaurant and you're very late. (Nicos Weg A1, episode 36)",
+  "focus_zh": "道歉、说明原因和坏消息",
+  "focus_en": "Apologising, explaining and giving bad news",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "向 Nico 道歉，说迟到太久",
+      "hint_en": "Apologise to Nico for being so late",
+      "de": "Entschuldige, Nico, ich bin viel zu spät dran!"
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Kein Problem. Was war denn los?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说堵车堵了半小时",
+      "hint_en": "Say you were stuck in traffic for half an hour",
+      "de": "Ich stand eine halbe Stunde im Stau."
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Und das Hostel? Hast du angerufen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说打了，但房间都订满了",
+      "hint_en": "Say you did, but all the rooms are booked",
+      "de": "Ja, aber leider ist alles ausgebucht."
+    }
+  ]
+}

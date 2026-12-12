@@ -1,0 +1,46 @@
+{
+  "id": "nw-a1-tagesablauf",
+  "title": "Zu Hause · 交代孩子的一天",
+  "title_en": "Zu Hause · Explaining a child's daily routine",
+  "context_zh": "你是 Lisa，明天要让 Nico 帮忙照看 Emma，你跟他交代 Emma 一天的安排。（Nicos Weg A1 第 30 集）",
+  "context_en": "You're Lisa. Nico is looking after Emma tomorrow, and you run him through her day. (Nicos Weg A1, episode 30)",
+  "focus_zh": "按时间说日常安排",
+  "focus_en": "Describing a daily routine with times",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "说她六点半起床",
+      "hint_en": "Say she gets up at half past six",
+      "de": "Emma steht um halb sieben auf."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说早饭一般吃牛奶麦片",
+      "hint_en": "Say she usually has muesli with milk for breakfast",
+      "de": "Zum Frühstück isst sie normalerweise Müsli mit Milch."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说十二点吃午饭",
+      "hint_en": "Say lunch is at twelve",
+      "de": "Mittagessen gibt es um zwölf."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说两点到三点写作业",
+      "hint_en": "Say she does homework from two to three",
+      "de": "Von zwei bis drei macht sie Hausaufgaben."
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Kein Problem."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说你六点左右回来",
+      "hint_en": "Say you'll be home around six",
+      "de": "Ich bin gegen sechs wieder zu Hause."
+    }
+  ]
+}

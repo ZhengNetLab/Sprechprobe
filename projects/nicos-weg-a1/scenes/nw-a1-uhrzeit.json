@@ -1,0 +1,38 @@
+{
+  "id": "nw-a1-uhrzeit",
+  "title": "Restaurant · 问时间、说在等人",
+  "title_en": "Restaurant · Asking the time and saying you're waiting",
+  "context_zh": "你是 Nico，在 Max 的餐厅里等 Lisa，她已经迟到了。（Nicos Weg A1 第 33 集）",
+  "context_en": "You're Nico, waiting for Lisa at Max's restaurant. She's late. (Nicos Weg A1, episode 33)",
+  "focus_zh": "问几点、说约好的时间",
+  "focus_en": "Asking the time and saying when you'd agreed",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Du wartest auf Lisa, oder?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说是，然后问几点了",
+      "hint_en": "Say yes, then ask what time it is",
+      "de": "Ja. Sag mal, wie spät ist es eigentlich?"
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Schon zwölf Uhr. Wann wollte sie denn kommen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说她本该十一点半到",
+      "hint_en": "Say she was supposed to come at half past eleven",
+      "de": "Um halb zwölf."
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Oh, normalerweise ist sie pünktlich."
+    }
+  ]
+}
