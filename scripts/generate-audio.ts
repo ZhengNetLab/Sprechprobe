@@ -1,6 +1,7 @@
 // Generates TTS audio for every line in every project (spec §7).
 //
 //   npm run audio          generate missing mp3s and rewrite audio/manifest.json
+//                          (and private/audio/manifest.json for private/projects/)
 //   npm run audio:prune    same, then delete mp3s no line uses any more
 //   npm run audio -- --dry-run   only report what would be generated
 //
@@ -12,7 +13,7 @@
 // speaker names, and "other_default" covers any speaker not listed there.
 // The API key is read from ELEVEN_API_KEY in .env and never printed.
 import { createHash } from 'node:crypto';
-import { existsSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Line } from '../src/scene.ts';
 import { loadProjects } from './lib/projects.ts';
@@ -29,8 +30,6 @@ interface VoiceConfig {
 }
 
 const root = join(import.meta.dirname, '..');
-const audioDir = join(root, 'audio');
-const manifestPath = join(audioDir, 'manifest.json');
 const args = new Set(process.argv.slice(2));
 const dryRun = args.has('--dry-run');
 const prune = args.has('--prune');
@@ -46,21 +45,25 @@ function fail(message: string): never {
 const loaded = loadProjects(root);
 if (loaded.errors.length > 0) fail(`Validation failed. Fix these before generating audio:\n  - ${loaded.errors.join('\n  - ')}`);
 const scenes = loaded.projects.flatMap((p) => p.scenes);
+/** Each scene's audio goes next to its project: audio/ or private/audio/. */
+const sceneAudioDir = loaded.projects.flatMap((p) => p.scenes.map(() => join(p.base, 'audio')));
+const audioDirs = [...new Set([join(root, 'audio'), ...sceneAudioDir])];
+for (const dir of audioDirs) mkdirSync(dir, { recursive: true });
 
 // --- Decide voice(s) and file name(s) for every line ----------------------
-interface Clip { voice: string; text: string; file: string }
+interface Clip { voice: string; text: string; file: string; dir: string }
 /** My lines: one clip per variant. Other lines: a single clip. */
 type LinePlan = Clip | Record<MyVoice, Clip>;
 
 const MY_VOICES = Object.keys(config.me) as MyVoice[];
 
 /** `text` is the line as written; TTS gets it with scripts/pronunciation.json applied. */
-function clip(voice: string, written: string): Clip {
+function clip(voice: string, written: string, dir: string): Clip {
   const text = spoken(written);
   const voiceId = config.voices[voice];
   if (!voiceId) fail(`scripts/voices.json has no voice "${voice}"`);
   const hash = createHash('sha256').update(`${config.model}\n${voiceId}\n${text}`).digest('hex').slice(0, 16);
-  return { voice, text, file: `${hash}.mp3` };
+  return { voice, text, file: `${hash}.mp3`, dir };
 }
 
 function clipsOf(p: LinePlan): Clip[] {
@@ -68,13 +71,14 @@ function clipsOf(p: LinePlan): Clip[] {
 }
 
 const unmapped = new Set<string>();
-const plan: LinePlan[][] = scenes.map((scene) =>
+const plan: LinePlan[][] = scenes.map((scene, i) =>
   scene.lines.map((line: Line): LinePlan => {
+    const dir = sceneAudioDir[i];
     if (line.role === 'me') {
-      return Object.fromEntries(MY_VOICES.map((v) => [v, clip(config.me[v], line.de)])) as Record<MyVoice, Clip>;
+      return Object.fromEntries(MY_VOICES.map((v) => [v, clip(config.me[v], line.de, dir)])) as Record<MyVoice, Clip>;
     }
     if (line.speaker && !config.speakers[line.speaker]) unmapped.add(line.speaker);
-    return clip((line.speaker && config.speakers[line.speaker]) || config.other_default, line.de);
+    return clip((line.speaker && config.speakers[line.speaker]) || config.other_default, line.de, dir);
   }),
 );
 if (unmapped.size > 0) {
@@ -82,9 +86,15 @@ if (unmapped.size > 0) {
 }
 
 const allClips = plan.flat().flatMap(clipsOf);
+// A clip already generated in the other audio folder (the same line used in a
+// public and a private project) is copied rather than paid for again.
 const todo = new Map<string, Clip>();
 for (const c of allClips) {
-  if (!existsSync(join(audioDir, c.file))) todo.set(c.file, c);
+  const target = join(c.dir, c.file);
+  if (existsSync(target)) continue;
+  const elsewhere = audioDirs.map((d) => join(d, c.file)).find((f) => existsSync(f));
+  if (elsewhere && !dryRun) copyFileSync(elsewhere, target);
+  else if (!elsewhere) todo.set(target, c);
 }
 
 if (dryRun) {
@@ -118,8 +128,8 @@ async function synthesize(voice: string, text: string): Promise<Buffer> {
 
 if (existsSync(join(root, '.env'))) process.loadEnvFile(join(root, '.env'));
 let done = 0;
-for (const [file, { voice, text }] of todo) {
-  writeFileSync(join(audioDir, file), await synthesize(voice, text));
+for (const [target, { voice, text, file }] of todo) {
+  writeFileSync(target, await synthesize(voice, text));
   console.log(`  [${++done}/${todo.size}] ${file}  [${voice}] ${text}`);
 }
 
@@ -135,25 +145,26 @@ function mp3Duration(buf: Buffer): number {
   return Math.round(((buf.length - offset) * 8) / (kbps * 1000) * 10) / 10;
 }
 
-function audioOf({ file }: Clip): LineAudio {
-  return { file, duration: mp3Duration(readFileSync(join(audioDir, file))) };
+function audioOf({ file, dir }: Clip): LineAudio {
+  return { file, duration: mp3Duration(readFileSync(join(dir, file))) };
 }
 
-const manifest: AudioManifest = {};
+// One manifest per audio folder, listing only the scenes whose audio is there.
+const manifests = new Map<string, AudioManifest>(audioDirs.map((d) => [d, {}]));
 scenes.forEach((scene, i) => {
-  manifest[scene.id] = plan[i].map((p): ManifestLine =>
+  manifests.get(sceneAudioDir[i])![scene.id] = plan[i].map((p): ManifestLine =>
     'file' in p
       ? audioOf(p as Clip)
       : (Object.fromEntries(MY_VOICES.map((v) => [v, audioOf(p[v])])) as Record<MyVoice, LineAudio>),
   );
 });
-writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n');
+for (const [dir, manifest] of manifests) writeFileSync(join(dir, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
 
 // --- Optional cleanup -----------------------------------------------------
-const used = new Set(allClips.map((c) => c.file));
-const orphans = readdirSync(audioDir).filter((f) => f.endsWith('.mp3') && !used.has(f));
+const used = new Set(allClips.map((c) => join(c.dir, c.file)));
+const orphans = audioDirs.flatMap((d) => readdirSync(d).filter((f) => f.endsWith('.mp3')).map((f) => join(d, f))).filter((f) => !used.has(f));
 if (prune) {
-  for (const f of orphans) unlinkSync(join(audioDir, f));
+  for (const f of orphans) unlinkSync(f);
   if (orphans.length > 0) console.log(`Deleted ${orphans.length} unused audio files`);
 } else if (orphans.length > 0) {
   console.log(`${orphans.length} audio files are no longer used. Run npm run audio:prune to delete them`);

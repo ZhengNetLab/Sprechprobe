@@ -42,8 +42,9 @@ Follow this guide when writing new scenes or editing existing ones. The data for
 
 ## Interview scenes
 
-- The content must match my real background (see "My background" in `docs/scene-plan.md`). Don't invent anything. If something isn't in the background, ask me first.
-- The repository and website are public: the scripts never include my name, my university or the titles of my papers.
+- The content must match my real background (see "My background" in `private/docs/bewerbung-plan.md`, which only exists on my computer). Don't invent anything. If something isn't in the background, ask me first.
+- The job-search project lives in `private/` and is never committed or published. Its scenes, drafts, audio and docs all stay under `private/`; nothing about my background goes into the public repository.
+- Even so, the scripts never include my name, my university or the titles of my papers.
 - Use technical terms the way the industry does, such as Causal Inference in English.
 - Write German abbreviations (VWL, BWL, WG…) as usual, but add the German reading to `scripts/pronunciation.json`, or TTS may read them as English letters.
 

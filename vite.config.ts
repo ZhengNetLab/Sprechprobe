@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { defineConfig } from 'vite';
 import type { Plugin, ResolvedConfig } from 'vite';
@@ -13,7 +13,7 @@ function listFiles(dir: string): string[] {
 }
 
 /**
- * Publishes projects/ + audio/ under content/ (catalog, one file per project,
+ * Publishes projects/ + audio/ (plus private/ when present) under content/ (catalog, one file per project,
  * audio). On build the files go into dist/content/; the dev server builds
  * them on each request so edits show up after a reload.
  */
@@ -29,8 +29,8 @@ function content(): Plugin {
       for (const [path, text] of built.json) {
         this.emitFile({ type: 'asset', fileName: `content/${path}`, source: text });
       }
-      for (const file of built.audio) {
-        this.emitFile({ type: 'asset', fileName: `content/audio/${file}`, source: readFileSync(join(root, 'audio', file)) });
+      for (const [file, path] of built.audio) {
+        this.emitFile({ type: 'asset', fileName: `content/audio/${file}`, source: readFileSync(path) });
       }
     },
     configureServer(server) {
@@ -38,8 +38,10 @@ function content(): Plugin {
         const path = decodeURIComponent((req.url ?? '').split('?')[0].replace(/^\//, ''));
         try {
           if (path.startsWith('audio/') && /^audio\/[0-9a-f]+\.mp3$/.test(path)) {
+            const file = [join(root, path), join(root, 'private', path)].find((f) => existsSync(f));
+            if (!file) return next();
             res.setHeader('Content-Type', 'audio/mpeg');
-            res.end(readFileSync(join(root, path)));
+            res.end(readFileSync(file));
             return;
           }
           const text = buildContent(root).json.get(path);

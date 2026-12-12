@@ -1,4 +1,5 @@
-// Turns projects/ + audio/ into the files the app downloads (see src/project.ts).
+// Turns projects/ + audio/ (and private/projects/ + private/audio/ when that
+// git-ignored folder exists) into the files the app downloads (see src/project.ts).
 // Used by vite.config.ts: written to dist/content/ on build, served from
 // memory by the dev server.
 import { createHash } from 'node:crypto';
@@ -12,24 +13,33 @@ import { loadProjects } from './projects.ts';
 export interface BuiltContent {
   /** JSON files by path under content/. */
   json: Map<string, string>;
-  /** Audio file names to copy from audio/ to content/audio/. */
-  audio: Set<string>;
+  /** Audio files to publish under content/audio/: file name → path on disk. */
+  audio: Map<string, string>;
 }
 
 export function buildContent(root: string): BuiltContent {
   const { projects, errors } = loadProjects(root);
   if (errors.length > 0) throw new Error(`projects/ failed validation:\n  - ${errors.join('\n  - ')}`);
 
-  const audioDir = join(root, 'audio');
-  const manifestPath = join(audioDir, 'manifest.json');
-  const manifest = (existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {}) as AudioManifest;
+  const manifests = new Map<string, AudioManifest>();
+  const manifestOf = (base: string): AudioManifest => {
+    let m = manifests.get(base);
+    if (!m) {
+      const path = join(base, 'audio', 'manifest.json');
+      m = (existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : {}) as AudioManifest;
+      manifests.set(base, m);
+    }
+    return m;
+  };
 
   const json = new Map<string, string>();
-  const audio = new Set<string>();
+  const audio = new Map<string, string>();
   const catalog: Catalog = { projects: [] };
   const missing: string[] = [];
 
   for (const p of projects) {
+    const audioDir = join(p.base, 'audio');
+    const manifest = manifestOf(p.base);
     const audioMap: ProjectData['audio'] = {};
     for (const scene of p.scenes) {
       const lines = manifest[scene.id];
@@ -55,7 +65,7 @@ export function buildContent(root: string): BuiltContent {
         missing.push(`${p.id}: audio/${file}`);
         continue;
       }
-      audio.add(file);
+      audio.set(file, path);
       size.set(file, statSync(path).size);
     }
     const bytes = (files: string[]): number => files.reduce((n, f) => n + (size.get(f) ?? 0), 0);

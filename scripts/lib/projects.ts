@@ -1,8 +1,13 @@
-// Reads and checks everything under projects/. Shared by the validate and
-// audio scripts and by the build (vite.config.ts).
+// Reads and checks everything under projects/ and private/projects/. Shared
+// by the validate and audio scripts and by the build (vite.config.ts).
 //
 //   projects/<project-id>/project.json      { title, title_en, description?, description_en?, order? }
 //   projects/<project-id>/scenes/<id>.json  one scene per file (spec §6)
+//
+// private/ has the same layout (private/projects/, private/audio/) for
+// projects that must not be published. It is git-ignored: it only exists on
+// your own machine, so the GitHub Pages build never sees it, while the dev
+// server and local scripts include it.
 //
 // Scene ids must be unique across all projects: learning progress on the
 // phone is stored per scene id.
@@ -25,12 +30,20 @@ export interface LoadedProject {
   id: string;
   meta: ProjectMeta;
   scenes: Scene[];
+  /** Folder holding this project's projects/ and audio/: the repo root, or private/. */
+  base: string;
 }
 
 const ID_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const KNOWN_META_KEYS = new Set(['title', 'title_en', 'description', 'description_en', 'order']);
 
-export const projectsDir = (root: string): string => join(root, 'projects');
+/** The repo root plus private/ when it exists. Each has projects/ and audio/. */
+export function contentBases(root: string): { base: string; label: string }[] {
+  const bases = [{ base: root, label: '' }];
+  const priv = join(root, 'private');
+  if (existsSync(join(priv, 'projects'))) bases.push({ base: priv, label: 'private/' });
+  return bases;
+}
 
 function readJson(path: string, errors: string[], label: string): unknown {
   try {
@@ -64,17 +77,25 @@ function checkMeta(data: unknown, label: string, errors: string[]): data is Proj
 /** Loads all projects. Problems are returned in `errors` (empty = all valid). */
 export function loadProjects(root: string): { projects: LoadedProject[]; errors: string[] } {
   const errors: string[] = [];
-  const dir = projectsDir(root);
-  if (!existsSync(dir)) return { projects: [], errors: ['projects/ folder not found'] };
+  if (!existsSync(join(root, 'projects'))) return { projects: [], errors: ['projects/ folder not found'] };
 
   const projects: LoadedProject[] = [];
   const sceneOwner = new Map<string, string>();
+  const projectOwner = new Map<string, string>();
 
+  for (const { base, label: prefix } of contentBases(root)) {
+  const dir = join(base, 'projects');
   for (const id of readdirSync(dir).sort()) {
     const pdir = join(dir, id);
     if (!statSync(pdir).isDirectory()) continue;
-    const label = `projects/${id}`;
+    const label = `${prefix}projects/${id}`;
     if (!ID_PATTERN.test(id)) errors.push(`${label}: folder name may only contain lowercase letters, digits and hyphens`);
+    const other = projectOwner.get(id);
+    if (other) {
+      errors.push(`${label}: project id "${id}" is also used by ${other}`);
+      continue;
+    }
+    projectOwner.set(id, label);
 
     const metaPath = join(pdir, 'project.json');
     if (!existsSync(metaPath)) {
@@ -101,7 +122,8 @@ export function loadProjects(root: string): { projects: LoadedProject[]; errors:
       else sceneOwner.set(scene.id, where);
       scenes.push(scene);
     }
-    projects.push({ id, meta, scenes });
+    projects.push({ id, meta, scenes, base });
+  }
   }
 
   projects.sort((a, b) => (a.meta.order ?? 999) - (b.meta.order ?? 999) || a.id.localeCompare(b.id));
@@ -111,6 +133,7 @@ export function loadProjects(root: string): { projects: LoadedProject[]; errors:
 // --- Drafts ----------------------------------------------------------------
 //
 //   drafts/<project-id>/<scene-id>.json
+//   private/drafts/<project-id>/<scene-id>.json
 //
 // Scenes waiting for review. Only `validate --with-drafts` and the phrase
 // index read them; the build and the audio script never do.
@@ -125,15 +148,16 @@ export interface DraftScene {
 export function loadDrafts(root: string): { drafts: DraftScene[]; errors: string[] } {
   const errors: string[] = [];
   const drafts: DraftScene[] = [];
-  const dir = join(root, 'drafts');
-  if (!existsSync(dir)) return { drafts, errors };
+  for (const prefix of ['', 'private/']) {
+  const dir = join(root, prefix, 'drafts');
+  if (!existsSync(dir)) continue;
 
   for (const project of readdirSync(dir).sort()) {
     const pdir = join(dir, project);
     if (!statSync(pdir).isDirectory()) continue;
-    if (!ID_PATTERN.test(project)) errors.push(`drafts/${project}: folder name may only contain lowercase letters, digits and hyphens`);
+    if (!ID_PATTERN.test(project)) errors.push(`${prefix}drafts/${project}: folder name may only contain lowercase letters, digits and hyphens`);
     for (const file of readdirSync(pdir).filter((f) => f.endsWith('.json')).sort()) {
-      const where = `drafts/${project}/${file}`;
+      const where = `${prefix}drafts/${project}/${file}`;
       const data = readJson(join(pdir, file), errors, where);
       if (data === undefined) continue;
       const problems = validateScene(data);
@@ -143,6 +167,7 @@ export function loadDrafts(root: string): { drafts: DraftScene[]; errors: string
       if (file !== `${scene.id}.json`) errors.push(`${where}: file should be named ${scene.id}.json`);
       drafts.push({ project, where, scene });
     }
+  }
   }
   return { drafts, errors };
 }

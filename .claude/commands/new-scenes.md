@@ -35,7 +35,7 @@ Write a batch of new scenes for the topic "$ARGUMENTS". Follow these steps exact
 
 ## 6. Publish
 
-- Move the approved drafts to `projects/<project-id>/scenes/` (if the project doesn't exist, create its `project.json` first, with `title` and `title_en`).
+- Move the approved drafts to `projects/<project-id>/scenes/` (for the job-search project `bewerbung`, and anything about my own background: `private/projects/bewerbung/scenes/`, with drafts in `private/drafts/`; never commit them) (if the project doesn't exist, create its `project.json` first, with `title` and `title_en`).
 - Run `npm run audio` to generate audio and `npm run build` to make sure it passes.
 - Set the status in `docs/scene-plan.md` to "published".
 - Commit (including the generated mp3s). **Don't push.** Remind me to listen with `npm run dev`; only push once I explicitly say so (pushing deploys automatically).
