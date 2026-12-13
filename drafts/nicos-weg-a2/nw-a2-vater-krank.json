@@ -1,0 +1,33 @@
+{
+  "id": "nw-a2-vater-krank",
+  "title": "Krankenhaus · 说家人病倒了",
+  "title_en": "Krankenhaus · Saying a family member is ill",
+  "context_zh": "你是 Selma，在医院门口碰到 Inge，她问你好不好。（Nicos Weg A2 第 12 集）",
+  "context_en": "You're Selma, bumping into Inge outside the hospital, and she asks how you are. (Nicos Weg A2, episode 12)",
+  "focus_zh": "说家人生病的坏消息",
+  "focus_en": "Sharing bad news about a family member",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Wie geht's dir, Liebes?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不太好，爸爸病倒了",
+      "hint_en": "Say not great, your father collapsed",
+      "de": "Nicht so gut. Mein Vater ist zusammengebrochen."
+    },
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Ach, das ist ja schrecklich!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说压力太大，现在得休息",
+      "hint_en": "Say he was under too much stress and now has to rest",
+      "de": "Er hatte zu viel Stress. Jetzt muss er sich ausruhen."
+    }
+  ]
+}

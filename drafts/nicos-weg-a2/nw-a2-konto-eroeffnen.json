@@ -1,0 +1,44 @@
+{
+  "id": "nw-a2-konto-eroeffnen",
+  "title": "Bank · 开户",
+  "title_en": "Bank · Opening an account",
+  "context_zh": "你是 Nico，第一次去德国的银行开户。（Nicos Weg A2 第 6 集）",
+  "context_en": "You're Nico, at a German bank to open an account for the first time. (Nicos Weg A2, episode 6)",
+  "focus_zh": "开户、说明情况",
+  "focus_en": "Opening an account and explaining your situation",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Bankangestellte",
+      "de": "Guten Tag, was kann ich für Sie tun?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说想开个账户",
+      "hint_en": "Say you'd like to open an account",
+      "de": "Ich möchte bitte ein Konto eröffnen."
+    },
+    {
+      "role": "other",
+      "speaker": "Bankangestellte",
+      "de": "Gern. Darf ich fragen, wo Sie arbeiten?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说目前还没工作",
+      "hint_en": "Say you don't have a job at the moment",
+      "de": "Ich habe im Moment noch keinen Job."
+    },
+    {
+      "role": "other",
+      "speaker": "Bankangestellte",
+      "de": "Das ist kein Problem. Füllen Sie bitte dieses Formular aus."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问能不能填姑姑的地址",
+      "hint_en": "Ask if you can give your aunt's address",
+      "de": "Kann ich die Adresse von meiner Tante angeben?"
+    }
+  ]
+}

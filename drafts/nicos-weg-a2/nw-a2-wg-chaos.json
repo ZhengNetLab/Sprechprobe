@@ -1,0 +1,34 @@
+{
+  "id": "nw-a2-wg-chaos",
+  "title": "WG · 抱怨室友不做家务",
+  "title_en": "WG · Complaining about the mess",
+  "context_zh": "你是 Nina，回到 WG 发现一团乱，室友又没做家务。（Nicos Weg A2 第 13 集）",
+  "context_en": "You're Nina. You come home to a messy flat, and once again nobody has done the chores. (Nicos Weg A2, episode 13)",
+  "focus_zh": "抱怨、提要求",
+  "focus_en": "Complaining and making demands",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Sebastian",
+      "de": "Darf ich vielleicht später aufräumen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说你说要吸尘都说了几周了",
+      "hint_en": "Say he's been meaning to hoover for weeks",
+      "de": "Später? Du willst seit Wochen saugen!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说垃圾又没倒",
+      "hint_en": "Say they still haven't taken the rubbish out",
+      "de": "Und den Müll habt ihr auch wieder nicht rausgebracht."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说浴室也得有人打扫",
+      "hint_en": "Say someone needs to clean the bathroom too",
+      "de": "Das Badezimmer muss auch mal jemand putzen."
+    }
+  ]
+}

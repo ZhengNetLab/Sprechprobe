@@ -1,0 +1,44 @@
+{
+  "id": "nw-a2-wohnen-frueher",
+  "title": "Restaurant · 比较住法",
+  "title_en": "Restaurant · Comparing ways of living",
+  "context_zh": "你是 Nico，大家在庆祝你搬进 WG，Inge 说她年轻时和现在不一样。（Nicos Weg A2 第 16 集）",
+  "context_en": "You're Nico. Everyone's celebrating your move into the flatshare, and Inge says things were different when she was young. (Nicos Weg A2, episode 16)",
+  "focus_zh": "比较、说偏好",
+  "focus_en": "Comparing and saying what you prefer",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Wo wohnst du denn jetzt?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说住在 Lisa 他们的 WG",
+      "hint_en": "Say in Lisa, Nina and Sebastian's flatshare",
+      "de": "In der WG von Lisa, Nina und Sebastian."
+    },
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Früher haben wir noch bei der Familie gewohnt."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说宁愿住小房间也不跟父母住",
+      "hint_en": "Say you'd rather live in a small room than with your parents",
+      "de": "Ich wohne lieber in einem kleinen Zimmer als bei meinen Eltern."
+    },
+    {
+      "role": "other",
+      "speaker": "Inge",
+      "de": "Aber man kann doch auch allein wohnen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说那通常太贵",
+      "hint_en": "Say that's usually too expensive",
+      "de": "Das ist aber meistens zu teuer."
+    }
+  ]
+}

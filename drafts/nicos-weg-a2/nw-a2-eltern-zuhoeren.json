@@ -1,0 +1,33 @@
+{
+  "id": "nw-a2-eltern-zuhoeren",
+  "title": "Sprachkurs · 抱怨父母不理解",
+  "title_en": "Sprachkurs · Complaining your parents don't listen",
+  "context_zh": "你是 Nico。Selma 的妈妈又打电话来查岗，你们聊起各自的父母。（Nicos Weg A2 第 9 集）",
+  "context_en": "You're Nico. Selma's mum has rung to check on her again, and you get talking about your parents. (Nicos Weg A2, episode 9)",
+  "focus_zh": "表示理解、说自己的立场",
+  "focus_en": "Showing you understand and stating your position",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Selma",
+      "de": "Meine Mutter macht sich immer Sorgen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说你懂，父母也从不听你说",
+      "hint_en": "Say you know the feeling, your parents never listen either",
+      "de": "Meine Eltern sind auch so. Die hören mir nie zu."
+    },
+    {
+      "role": "other",
+      "speaker": "Selma",
+      "de": "Aber deine Eltern lassen dich allein hier leben."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说你是成年人，自己决定住哪",
+      "hint_en": "Say you're an adult and decide for yourself where you live",
+      "de": "Ich bin erwachsen. Ich kann selbst entscheiden, wo ich lebe."
+    }
+  ]
+}

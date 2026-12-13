@@ -1,0 +1,50 @@
+{
+  "id": "nw-a2-schwanger",
+  "title": "Küche · 鼓励朋友",
+  "title_en": "Küche · Encouraging a friend",
+  "context_zh": "你是 Lisa。Nina 告诉你她怀孕了，非常慌。（Nicos Weg A2 第 15 集）",
+  "context_en": "You're Lisa. Nina tells you she's pregnant, and she's panicking. (Nicos Weg A2, episode 15)",
+  "focus_zh": "安慰、出主意",
+  "focus_en": "Reassuring someone and giving advice",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Lisa … ich bin schwanger."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说这是好消息",
+      "hint_en": "Tell her it's good news",
+      "de": "Wow! Freu dich doch!"
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Wie soll ich das denn schaffen? Ich bin doch in der Ausbildung."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说有幼儿园和保姆",
+      "hint_en": "Say there are nurseries and childminders",
+      "de": "Es gibt doch Kitas und Tagesmütter."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说别的妈妈也做得到",
+      "hint_en": "Say other mums manage",
+      "de": "Andere Mütter schaffen das doch auch."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Und Dario? Wir sind erst seit ein paar Wochen zusammen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说她得告诉他",
+      "hint_en": "Say she has to tell him",
+      "de": "Du musst es ihm sagen."
+    }
+  ]
+}
