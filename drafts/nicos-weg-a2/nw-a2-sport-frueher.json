@@ -1,0 +1,61 @@
+{
+  "id": "nw-a2-sport-frueher",
+  "title": "公园 · 以前做的运动",
+  "title_en": "In the park · Sports you used to do",
+  "context_zh": "你是 Selma，一周就学会了骑车，Nico 问你以前做不做运动。（Nicos Weg A2 第 48 集）",
+  "context_en": "You're Selma. You learned to cycle in a week, and Nico asks whether you used to do sport. (Nicos Weg A2, episode 48)",
+  "focus_zh": "讲以前的爱好、婉拒",
+  "focus_en": "Talking about past hobbies and turning something down",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Hast du früher Sport gemacht? In Syrien, meine ich."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说和朋友打过一点篮球",
+      "hint_en": "Say you played a bit of basketball with your friends",
+      "de": "Ich habe mit meinen Freundinnen ein bisschen Basketball gespielt."
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Basketball? Ist das nicht verboten?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不禁止，但不太常见",
+      "hint_en": "Say no, but it isn't very common",
+      "de": "Nein, aber es ist nicht sehr üblich."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说你还跳了很多年舞",
+      "hint_en": "Say you also danced for many years",
+      "de": "Ich habe auch viele Jahre getanzt."
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Los, zeig mir einen Tanz!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说在这儿？没音乐反正跳不了",
+      "hint_en": "Say here? It doesn't work without music anyway",
+      "de": "Hier? Ohne Musik geht das sowieso nicht."
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Und wann üben wir weiter?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说你会联系他",
+      "hint_en": "Say you'll get in touch",
+      "de": "Ich melde mich bei dir."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "nw-a2-lieblingssohn",
+  "title": "餐馆 · 讲讲兄弟关系",
+  "title_en": "Restaurant · Explaining you and your brother",
+  "context_zh": "你是 Pepe，吃完饭 Max 问你和 Nico 为什么不说话。（Nicos Weg A2 第 49 集）",
+  "context_en": "You're Pepe. After dinner, Max asks why you and Nico don't talk. (Nicos Weg A2, episode 49)",
+  "focus_zh": "讲家庭经历、承认错误",
+  "focus_en": "Telling your family story and admitting a mistake",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Konntest du denn mit Nico reden?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说算是吧，你们多年没怎么联系",
+      "hint_en": "Say more or less; you've hardly been in touch for years",
+      "de": "Mehr oder weniger. Wir haben seit Jahren kaum Kontakt."
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Wieso eigentlich nicht?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说你读了大学，来德国开公司",
+      "hint_en": "Say you studied and came to Germany to start a company",
+      "de": "Ich habe studiert und bin nach Deutschland gegangen, um eine Firma zu gründen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说 Nico 从不想读大学，一直想学手艺",
+      "hint_en": "Say Nico never wanted to study; he always wanted to learn a trade",
+      "de": "Nico wollte nie studieren. Er wollte immer ein Handwerk lernen."
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Aber deshalb redet er doch nicht nicht mit dir."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说是因为你从没支持过他",
+      "hint_en": "Say no; you never supported him",
+      "de": "Nein. Ich habe ihn nie unterstützt."
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Vertrauen entsteht nicht von heute auf morgen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说你知道，你可以等",
+      "hint_en": "Say you know; you can wait",
+      "de": "Ich weiß. Ich kann warten."
+    }
+  ]
+}
