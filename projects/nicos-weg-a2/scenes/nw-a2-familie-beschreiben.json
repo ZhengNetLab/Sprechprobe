@@ -1,0 +1,39 @@
+{
+  "id": "nw-a2-familie-beschreiben",
+  "title": "Sprachkurs · 介绍家人和外貌",
+  "title_en": "Sprachkurs · Describing your family",
+  "context_zh": "你是 Nico，Lisa 在课上让你介绍你的家人。（Nicos Weg A2 第 10 集）",
+  "context_en": "You're Nico, and Lisa asks you in class to describe your family. (Nicos Weg A2, episode 10)",
+  "focus_zh": "说家庭成员、简单描述外貌",
+  "focus_en": "Naming family members and describing someone briefly",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Nico, beschreib mal deine Familie. Wer gehört dazu?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说家里有哪些人",
+      "hint_en": "List who's in your family",
+      "de": "Meine Eltern, ein Bruder und drei Tanten."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说一个姑姑有两个儿子，是你表兄弟",
+      "hint_en": "Say one aunt has two sons, your cousins",
+      "de": "Eine Tante hat zwei Söhne, also meine Cousins."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Und wie sieht dein Bruder aus?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说他黑头发，长相普通",
+      "hint_en": "Say he has dark hair and looks pretty ordinary",
+      "de": "Er hat dunkle Haare und sieht ganz normal aus."
+    }
+  ]
+}

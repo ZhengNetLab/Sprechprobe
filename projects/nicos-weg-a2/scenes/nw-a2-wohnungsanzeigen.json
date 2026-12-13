@@ -1,0 +1,50 @@
+{
+  "id": "nw-a2-wohnungsanzeigen",
+  "title": "Fahrradladen · 看租房广告",
+  "title_en": "Fahrradladen · Looking at flat listings",
+  "context_zh": "你是 Pepe，Yara 在看乡下的租房广告，你帮她一起看。（Nicos Weg A2 第 42 集）",
+  "context_en": "You're Pepe, looking through country flat listings with Yara. (Nicos Weg A2, episode 42)",
+  "focus_zh": "问房租、位置、押金",
+  "focus_en": "Asking about rent, location and deposit",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "说这套不错，问多少钱",
+      "hint_en": "Say this one looks nice and ask what it costs",
+      "de": "Die ist doch schön. Was kostet die Wohnung?"
+    },
+    {
+      "role": "other",
+      "speaker": "Yara",
+      "de": "1200 Euro kalt. Mit Nebenkosten sind das bestimmt 1500 Euro."
+    },
+    {
+      "role": "me",
+      "hint_zh": "吃惊，问在哪儿",
+      "hint_en": "Be shocked and ask where it is",
+      "de": "Was? Wo liegt die denn?"
+    },
+    {
+      "role": "other",
+      "speaker": "Yara",
+      "de": "Und die hier: Dachgeschoss, teilweise möbliert, 60 Quadratmeter, 550 Euro warm."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问要不要付押金",
+      "hint_en": "Ask if you have to pay a deposit",
+      "de": "Muss man eine Kaution bezahlen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Yara",
+      "de": "Sicher. Zwei Kaltmieten."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说听着不错，问要不要约看房",
+      "hint_en": "Say it sounds good and ask if she wants to arrange a viewing",
+      "de": "Das klingt gut. Willst du eine Besichtigung vereinbaren?"
+    }
+  ]
+}

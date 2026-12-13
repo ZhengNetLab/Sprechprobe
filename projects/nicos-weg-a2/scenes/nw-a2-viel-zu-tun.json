@@ -1,0 +1,39 @@
+{
+  "id": "nw-a2-viel-zu-tun",
+  "title": "Fahrradladen · 说要处理很多事",
+  "title_en": "Fahrradladen · Saying you've got a lot on",
+  "context_zh": "你是 Yara，离开店好几周，回来后有一堆事要处理，Tarek 来看你。（Nicos Weg A2 第 7 集）",
+  "context_en": "You're Yara, back at the shop after weeks away with a pile of things to sort out, and Tarek drops by. (Nicos Weg A2, episode 7)",
+  "focus_zh": "列举待办、道谢",
+  "focus_en": "Listing jobs and thanking someone",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Hast du viel zu tun?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说离开很久，要处理很多事",
+      "hint_en": "Say you were away a long time and have a lot to do",
+      "de": "Ja. Ich war lange weg und muss sehr viel erledigen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "列出几件事",
+      "hint_en": "List a few of the jobs",
+      "de": "Rechnungen bezahlen, E-Mails beantworten, Bestellungen aufgeben."
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Klingt nach viel Arbeit."
+    },
+    {
+      "role": "me",
+      "hint_zh": "谢谢他们帮你处理了房租",
+      "hint_en": "Thank them for sorting out the rent",
+      "de": "Danke übrigens, dass ihr euch um die Miete gekümmert habt."
+    }
+  ]
+}

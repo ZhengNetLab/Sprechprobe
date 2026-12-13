@@ -1,0 +1,39 @@
+{
+  "id": "nw-a2-feste",
+  "title": "餐馆 · 计划节日活动",
+  "title_en": "Restaurant · Planning festivals",
+  "context_zh": "你是 Max，和 Tarek 商量餐馆以后要庆祝哪些节日。（Nicos Weg A2 第 58 集）",
+  "context_en": "You're Max, discussing with Tarek which festivals the restaurant should celebrate. (Nicos Weg A2, episode 58)",
+  "focus_zh": "提出建议、说明安排",
+  "focus_en": "Making suggestions and explaining a plan",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "说你们也该庆祝几个德国民间节日",
+      "hint_en": "Say you should celebrate some German folk festivals too",
+      "de": "Wir sollten auch mal ein paar deutsche Volksfeste feiern."
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Du meinst Karneval? Wer ein Kostüm trägt, bekommt ein Getränk umsonst."
+    },
+    {
+      "role": "me",
+      "hint_zh": "提议春天办葡萄酒节，配本地新酒",
+      "hint_en": "Suggest a wine festival in spring, with young local wines",
+      "de": "Oder ein Weinfest im Frühling, mit jungen Weinen aus der Region."
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Wie wäre es mit einem Oktoberfest?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说可以，但你得穿皮短裤来",
+      "hint_en": "Say fine, but then he comes in lederhosen",
+      "de": "Gern, aber dann kommst du in Lederhosen!"
+    }
+  ]
+}

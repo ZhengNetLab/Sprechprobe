@@ -1,0 +1,61 @@
+{
+  "id": "nw-a2-website",
+  "title": "Fahrradladen · 请人做网站",
+  "title_en": "Fahrradladen · Asking for a website",
+  "context_zh": "你是 Yara，请侄子 Pepe 的公司帮你的小店做网站。（Nicos Weg A2 第 30 集）",
+  "context_en": "You're Yara, asking your nephew Pepe's company to make a website for your small shop. (Nicos Weg A2, episode 30)",
+  "focus_zh": "请求帮忙、坚持",
+  "focus_en": "Asking a favour and insisting",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "问他公司是不是做网站",
+      "hint_en": "Ask if his company makes websites",
+      "de": "Deine Firma erstellt doch Internetseiten, oder?"
+    },
+    {
+      "role": "other",
+      "speaker": "Pepe",
+      "de": "Wir designen digitale Lösungen: Marketingkonzepte, Blogs …"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说需要更多顾客，新网站有用吗",
+      "hint_en": "Say you need more customers; would a new website help",
+      "de": "Ich brauche mehr Kunden. Hilft da eine neue Website?"
+    },
+    {
+      "role": "other",
+      "speaker": "Pepe",
+      "de": "Eine Website allein reicht nicht. Du musst in den sozialen Netzwerken aktiv sein."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说你从不用社交网络",
+      "hint_en": "Say you never use social networks",
+      "de": "Ich benutze nie soziale Netzwerke."
+    },
+    {
+      "role": "other",
+      "speaker": "Pepe",
+      "de": "Dann solltest du vielleicht mal damit anfangen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问他能不能直接帮你做个网站",
+      "hint_en": "Ask if he can't just make you a website",
+      "de": "Kannst du mir nicht einfach eine Website machen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Pepe",
+      "de": "Dein Laden ist zu klein. Das lohnt sich nicht."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说可我是你姑姑啊",
+      "hint_en": "Say but you're his aunt!",
+      "de": "Aber ich bin deine Tante!"
+    }
+  ]
+}

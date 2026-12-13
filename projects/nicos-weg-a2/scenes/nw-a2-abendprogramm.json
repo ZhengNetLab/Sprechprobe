@@ -1,0 +1,55 @@
+{
+  "id": "nw-a2-abendprogramm",
+  "title": "Fahrradladen · 晚上去哪儿",
+  "title_en": "Fahrradladen · Where to go tonight",
+  "context_zh": "你是 Sarah，和 Yara 一起挑今晚的活动。（Nicos Weg A2 第 56 集）",
+  "context_en": "You're Sarah, choosing tonight's entertainment with Yara. (Nicos Weg A2, episode 56)",
+  "focus_zh": "评价选项、问买票",
+  "focus_en": "Reacting to options and asking about tickets",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Yara",
+      "de": "Im Club gibt es heute Rockmusik."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说这个听着好多了",
+      "hint_en": "Say that sounds better",
+      "de": "Das hört sich schon besser an."
+    },
+    {
+      "role": "other",
+      "speaker": "Yara",
+      "de": "Aber ich glaube, die Tickets sind ausverkauft."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问晚场售票处还有没有票",
+      "hint_en": "Ask if there are tickets at the box office on the night",
+      "de": "Gibt es keine Karten an der Abendkasse?"
+    },
+    {
+      "role": "other",
+      "speaker": "Yara",
+      "de": "Wir können auch ins Theater gehen. Da gibt es bestimmt noch Tickets."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说听着不错",
+      "hint_en": "Say that sounds good",
+      "de": "Klingt gut."
+    },
+    {
+      "role": "other",
+      "speaker": "Yara",
+      "de": "Hast du Lust, meinen Neffen Nico kennenzulernen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说好啊，为什么不",
+      "hint_en": "Say yes, why not",
+      "de": "Ja, warum nicht?"
+    }
+  ]
+}

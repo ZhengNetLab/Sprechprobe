@@ -1,0 +1,45 @@
+{
+  "id": "nw-a2-umzug-gefaehrlich",
+  "title": "搬家现场 · 搬家有风险",
+  "title_en": "At a move · Moving is dangerous",
+  "context_zh": "你是 Selma，刚出院的爸爸在搬家，Nico 想来帮忙，你急着找理由拒绝。（Nicos Weg A2 第 44 集）",
+  "context_en": "You're Selma. Your father, just out of hospital, is moving house; Nico wants to help and you need a reason to say no. (Nicos Weg A2, episode 44)",
+  "focus_zh": "劝人休息、讲受伤风险",
+  "focus_en": "Telling someone to rest and describing injury risks",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "劝爸爸别累着，要休息",
+      "hint_en": "Tell your dad not to overdo it; he has to rest",
+      "de": "Papa, streng dich bitte nicht an! Du musst dich ausruhen."
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Ich helfe gern beim Umzug."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不行，他没有保险",
+      "hint_en": "Say that won't work, he isn't insured",
+      "de": "Das geht nicht. Du bist nicht versichert."
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Kein Problem. Mir passiert sicher nichts."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说人人都这么想，搬家很容易受伤",
+      "hint_en": "Say everyone thinks that; you get hurt very quickly when moving",
+      "de": "Das denkt man immer. Bei einem Umzug verletzt man sich ganz schnell."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说柜子可能砸脚，或者在楼梯上摔倒",
+      "hint_en": "Say a wardrobe can fall on your foot, or you can fall on the stairs",
+      "de": "Ein Schrank kann dir auf den Fuß fallen, oder du stürzt auf der Treppe."
+    }
+  ]
+}

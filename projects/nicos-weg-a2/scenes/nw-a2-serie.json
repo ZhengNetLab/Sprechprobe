@@ -1,0 +1,45 @@
+{
+  "id": "nw-a2-serie",
+  "title": "公园 · 打听那部剧",
+  "title_en": "In the park · Asking about the series",
+  "context_zh": "你是 Nico，下周就要去剧组实习，想多了解这部剧。（Nicos Weg A2 第 66 集）",
+  "context_en": "You're Nico, starting on the film set next week, and you want to know more about the series. (Nicos Weg A2, episode 66)",
+  "focus_zh": "打听内容、问在哪儿播",
+  "focus_en": "Asking what it's about and where it's shown",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "问他对这部剧了解多少，讲什么",
+      "hint_en": "Ask what he knows about the series and what it's about",
+      "de": "Weißt du mehr über die Serie? Worum geht es?"
+    },
+    {
+      "role": "other",
+      "speaker": "Pepe",
+      "de": "Eine Krimikomödie: Ein Kommissar muss mit seinem Gegner zusammenarbeiten."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说听起来很有意思",
+      "hint_en": "Say that sounds exciting",
+      "de": "Das klingt ja spannend."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问在哪儿播",
+      "hint_en": "Ask where the series is shown",
+      "de": "Und wo läuft die Serie?"
+    },
+    {
+      "role": "other",
+      "speaker": "Pepe",
+      "de": "Im Fernsehen und, glaube ich, auch im Internet."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说那你马上开始看",
+      "hint_en": "Say then you'll start watching it straight away",
+      "de": "Dann fange ich gleich an, sie zu schauen."
+    }
+  ]
+}

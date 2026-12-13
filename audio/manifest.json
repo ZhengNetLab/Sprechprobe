@@ -4120,5 +4120,3465 @@
         "duration": 3.3
       }
     }
+  ],
+  "nw-a2-abendprogramm": [
+    {
+      "file": "ba767c8754ffcfae.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "c541fac46bd37255.mp3",
+        "duration": 1.9
+      },
+      "female": {
+        "file": "68e837c7e8f4fa44.mp3",
+        "duration": 1.9
+      }
+    },
+    {
+      "file": "c4101c252794c59f.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "d95d91652fbb5f82.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "87707aa7c9e8cf66.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "d31d9148ece8cb8c.mp3",
+      "duration": 3.8
+    },
+    {
+      "male": {
+        "file": "2bea4a5649ef535c.mp3",
+        "duration": 1.1
+      },
+      "female": {
+        "file": "4dfd7ccdb429b9d9.mp3",
+        "duration": 1.2
+      }
+    },
+    {
+      "file": "b410eaac872604a5.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "f67528828a1b0a32.mp3",
+        "duration": 1.6
+      },
+      "female": {
+        "file": "b640450b879b0ec0.mp3",
+        "duration": 1.7
+      }
+    }
+  ],
+  "nw-a2-anruf-bewerbung": [
+    {
+      "file": "b88a021d94479adf.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "f22b54d64b68e028.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "6c514915332c5efc.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "8bc1a53edff555a1.mp3",
+      "duration": 1.4
+    },
+    {
+      "male": {
+        "file": "94830f082707436b.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "777bbddbf83745bf.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "a0968c9d0e3da993.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "91a7758879a8b501.mp3",
+        "duration": 4.4
+      },
+      "female": {
+        "file": "219721fc6771bf6f.mp3",
+        "duration": 4.2
+      }
+    },
+    {
+      "male": {
+        "file": "0692dce47075609e.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "2d08ab621a3d11b8.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "33b475c20d1d8e7a.mp3",
+      "duration": 2.1
+    }
+  ],
+  "nw-a2-app-konzept": [
+    {
+      "male": {
+        "file": "8046eedd0345a940.mp3",
+        "duration": 5.4
+      },
+      "female": {
+        "file": "89182b20f05c2ffe.mp3",
+        "duration": 5.6
+      }
+    },
+    {
+      "file": "2c15599fd2d2e568.mp3",
+      "duration": 5.4
+    },
+    {
+      "male": {
+        "file": "397ae6132303388f.mp3",
+        "duration": 4.7
+      },
+      "female": {
+        "file": "fd06d5f8ba6f2af1.mp3",
+        "duration": 4.7
+      }
+    },
+    {
+      "file": "7204d84154a19906.mp3",
+      "duration": 5.7
+    },
+    {
+      "male": {
+        "file": "1d9002ba49e90950.mp3",
+        "duration": 3.6
+      },
+      "female": {
+        "file": "82f1e89433aaac41.mp3",
+        "duration": 3.7
+      }
+    }
+  ],
+  "nw-a2-ausbildung": [
+    {
+      "file": "8c77a75156e083e6.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "23fa28066c511ee2.mp3",
+        "duration": 4.2
+      },
+      "female": {
+        "file": "6f2e8868eab0c68e.mp3",
+        "duration": 4.1
+      }
+    },
+    {
+      "male": {
+        "file": "3b374c775ed602a2.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "2b7cf825bd5aca35.mp3",
+        "duration": 2.1
+      }
+    }
+  ],
+  "nw-a2-ausflug": [
+    {
+      "file": "71fe698691ede805.mp3",
+      "duration": 1.5
+    },
+    {
+      "male": {
+        "file": "ce64c902c1c57f29.mp3",
+        "duration": 2.3
+      },
+      "female": {
+        "file": "fe7c614c2c5eca7d.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "7a798098685b7463.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "054867f79c9a139e.mp3",
+        "duration": 4.3
+      },
+      "female": {
+        "file": "d9d9916c6579f392.mp3",
+        "duration": 4.3
+      }
+    },
+    {
+      "male": {
+        "file": "cba419c340176cc6.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "c170f9c5b79a6add.mp3",
+        "duration": 2.3
+      }
+    },
+    {
+      "file": "c8a35ca8cbcc5d40.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "5dc67507f3d6cd1b.mp3",
+        "duration": 4
+      },
+      "female": {
+        "file": "aa3e6014068c1035.mp3",
+        "duration": 4.1
+      }
+    }
+  ],
+  "nw-a2-ausstellung": [
+    {
+      "male": {
+        "file": "93dbac3c27cc2222.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "abf4e6035ead2355.mp3",
+        "duration": 2.6
+      }
+    },
+    {
+      "file": "3b519f5567b1b25a.mp3",
+      "duration": 5
+    },
+    {
+      "male": {
+        "file": "bf45f79e4b187f27.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "09b93bc1086966f0.mp3",
+        "duration": 2
+      }
+    },
+    {
+      "file": "ad9d95ff4aff8c1e.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "48066b1d8a32d930.mp3",
+        "duration": 4.6
+      },
+      "female": {
+        "file": "04daa7967c19587e.mp3",
+        "duration": 4.5
+      }
+    }
+  ],
+  "nw-a2-bankautomat": [
+    {
+      "file": "de3a8b738e3fb434.mp3",
+      "duration": 1.7
+    },
+    {
+      "male": {
+        "file": "d93bdb3cf65268dd.mp3",
+        "duration": 4.1
+      },
+      "female": {
+        "file": "84d0a13358649400.mp3",
+        "duration": 4.2
+      }
+    },
+    {
+      "male": {
+        "file": "535a6b16831bdec9.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "4cceae3d8d4ab2b7.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "eb74e41d07f9bcba.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "4df208fa97ae5841.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "e4aad40479a460e8.mp3",
+        "duration": 3.3
+      }
+    }
+  ],
+  "nw-a2-beschweren": [
+    {
+      "male": {
+        "file": "39f772791ef8056a.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "c2e2bdd17839a6e7.mp3",
+        "duration": 3.5
+      }
+    },
+    {
+      "file": "3670c1716bf3359c.mp3",
+      "duration": 0.7
+    },
+    {
+      "male": {
+        "file": "ca6751d1ecb333c9.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "eb4b3406280be184.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "32e66eaa061d7fa0.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "9648cdecf910d6c4.mp3",
+        "duration": 3.4
+      },
+      "female": {
+        "file": "c32b6d4cfd2596f8.mp3",
+        "duration": 3.6
+      }
+    }
+  ],
+  "nw-a2-bruder-abweisen": [
+    {
+      "file": "ad7abfab087fdff2.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "1d101b4e683f666a.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "0d5048dcbf453553.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "04f21231bda5f052.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "03301e21623b2382.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "19d18bdfd7624e54.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "72f3c9de297697c9.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "88c9da9ccad73e4f.mp3",
+        "duration": 1.7
+      },
+      "female": {
+        "file": "ec37ef9c822d7ce3.mp3",
+        "duration": 1.7
+      }
+    }
+  ],
+  "nw-a2-bruder-aerger": [
+    {
+      "file": "d9a5275dff32948f.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "d15078117a7bc677.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "2c4aaf077b7a3591.mp3",
+        "duration": 3.8
+      }
+    },
+    {
+      "file": "b4777c44d9a27b0e.mp3",
+      "duration": 3.2
+    },
+    {
+      "male": {
+        "file": "b9c4f9678062e173.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "b2e9477c61212920.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "05bef13957b98219.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "11dd308e0d5ad670.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "34de0b9a7241c3eb.mp3",
+        "duration": 2.9
+      }
+    }
+  ],
+  "nw-a2-dativ-geschenke": [
+    {
+      "file": "767284cbe18c9dc5.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "73b2176b359a2f6b.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "1f826fc03749d8cc.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "9eef3fa7b9f5f6a8.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "211b3e8a8b06f120.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "23ec34dacb2b199c.mp3",
+        "duration": 2.2
+      }
+    },
+    {
+      "file": "a5c7637c27c0312f.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "5d8ac159c0e6564e.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "50576b2c964c26f4.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "256e00a1c32e3af4.mp3",
+      "duration": 1
+    },
+    {
+      "male": {
+        "file": "52f34084e95df661.mp3",
+        "duration": 4.1
+      },
+      "female": {
+        "file": "2fffc3bbca746066.mp3",
+        "duration": 4.2
+      }
+    }
+  ],
+  "nw-a2-dessert": [
+    {
+      "file": "8b8d21458247ebec.mp3",
+      "duration": 1.5
+    },
+    {
+      "male": {
+        "file": "aaa71a7f354ce040.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "589020ea8a5eb657.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "c0baed1a399612be.mp3",
+      "duration": 4.2
+    },
+    {
+      "male": {
+        "file": "5c4ac1df97a5da6a.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "256acdce1e507689.mp3",
+        "duration": 3.1
+      }
+    },
+    {
+      "file": "1a382061d5472def.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "8459b2f13bd548c0.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "131ef14d84c263b0.mp3",
+        "duration": 3.8
+      }
+    },
+    {
+      "file": "1d4c2b9e335f2f96.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "03cc498a58d52ad3.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "7d6ff305a0a72424.mp3",
+        "duration": 2.5
+      }
+    }
+  ],
+  "nw-a2-eltern-zuhoeren": [
+    {
+      "file": "66e56d96f1af1bfd.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "fd7a99bad9522c58.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "b6c3d85712208504.mp3",
+        "duration": 3.5
+      }
+    },
+    {
+      "file": "faa13d0343c4f997.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "ee63ac6014605c93.mp3",
+        "duration": 3.6
+      },
+      "female": {
+        "file": "e52a170a2b184292.mp3",
+        "duration": 3.6
+      }
+    }
+  ],
+  "nw-a2-fahrrad-geschenk": [
+    {
+      "male": {
+        "file": "15bbffcb4621e3b5.mp3",
+        "duration": 4.2
+      },
+      "female": {
+        "file": "3d41a32bb2c68bd9.mp3",
+        "duration": 4
+      }
+    },
+    {
+      "file": "38ed324b9ee571a1.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "5d00fd66f31d1d72.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "41c762abe15a4e25.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "7c981f6b627522b2.mp3",
+      "duration": 3.2
+    },
+    {
+      "male": {
+        "file": "f1a9d6140cb062fe.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "fd59f69c11794be9.mp3",
+        "duration": 3.1
+      }
+    },
+    {
+      "male": {
+        "file": "423fe9804ee07d78.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "35de7091d846817c.mp3",
+        "duration": 3.8
+      }
+    }
+  ],
+  "nw-a2-familie-beschreiben": [
+    {
+      "file": "838265ce154b6735.mp3",
+      "duration": 3.7
+    },
+    {
+      "male": {
+        "file": "413e82404fbf79d0.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "c9bfe11eb692e623.mp3",
+        "duration": 3.4
+      }
+    },
+    {
+      "male": {
+        "file": "9812d408a5e5469e.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "b02b831f8100415f.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "d4e19cbf04174819.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "eba2972997dca5ac.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "2e576429a58dc8d1.mp3",
+        "duration": 3.3
+      }
+    }
+  ],
+  "nw-a2-feste": [
+    {
+      "male": {
+        "file": "54e0c619d50c6741.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "003d6095817f6d5c.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "3f521832c5840d4f.mp3",
+      "duration": 4.9
+    },
+    {
+      "male": {
+        "file": "1909f516e16b02c4.mp3",
+        "duration": 4.3
+      },
+      "female": {
+        "file": "2bb712342e7996ce.mp3",
+        "duration": 4.4
+      }
+    },
+    {
+      "file": "76ba5dde8316c3dc.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "1172706960b6f9fb.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "ed26f8efdcabebf4.mp3",
+        "duration": 3.3
+      }
+    }
+  ],
+  "nw-a2-filmklappe": [
+    {
+      "male": {
+        "file": "c2ec199967b834f4.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "7bffa3ffe682c3da.mp3",
+        "duration": 2.3
+      }
+    },
+    {
+      "file": "5135e7c88a1d454b.mp3",
+      "duration": 1.5
+    },
+    {
+      "male": {
+        "file": "f56518c0c32abb21.mp3",
+        "duration": 4
+      },
+      "female": {
+        "file": "659f3188640825e9.mp3",
+        "duration": 3.8
+      }
+    },
+    {
+      "male": {
+        "file": "6d9ada906600b15b.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "1191587fd21de265.mp3",
+        "duration": 2.6
+      }
+    },
+    {
+      "file": "8d78dbd69d649b05.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "933ad1130c154534.mp3",
+        "duration": 5.7
+      },
+      "female": {
+        "file": "cfa3589c257bc6ea.mp3",
+        "duration": 5.7
+      }
+    }
+  ],
+  "nw-a2-foto-beschreiben": [
+    {
+      "file": "f22b65fb414decba.mp3",
+      "duration": 4
+    },
+    {
+      "male": {
+        "file": "628c44aa9af338fa.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "07dc69cbb1b9f505.mp3",
+        "duration": 3.1
+      }
+    },
+    {
+      "male": {
+        "file": "ebba712570558ecf.mp3",
+        "duration": 4.1
+      },
+      "female": {
+        "file": "ca0d5972b8308923.mp3",
+        "duration": 4.2
+      }
+    },
+    {
+      "male": {
+        "file": "46d11ae45432c3ea.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "77a63729c04cf5d3.mp3",
+        "duration": 3
+      }
+    }
+  ],
+  "nw-a2-fotoprojekt": [
+    {
+      "file": "c5dab8519cfcd8b2.mp3",
+      "duration": 4.3
+    },
+    {
+      "male": {
+        "file": "8754146538149033.mp3",
+        "duration": 1.3
+      },
+      "female": {
+        "file": "95fd4a0f7367e835.mp3",
+        "duration": 1.3
+      }
+    },
+    {
+      "file": "aebd5cc0660e0c5a.mp3",
+      "duration": 5.4
+    },
+    {
+      "male": {
+        "file": "0c4cc9af8a3d2fae.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "0ead327bacc7b72a.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "file": "bf57ae11f459dcf0.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "4b9d4dd9b2e3cc84.mp3",
+        "duration": 3.6
+      },
+      "female": {
+        "file": "76ac6eab22d6facc.mp3",
+        "duration": 3.7
+      }
+    }
+  ],
+  "nw-a2-frueher-heute": [
+    {
+      "male": {
+        "file": "9516113c3825d462.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "feef2c25474c315d.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "file": "5e14c2b3ca5ab1b0.mp3",
+      "duration": 4.8
+    },
+    {
+      "male": {
+        "file": "d6ffbc2606440a8a.mp3",
+        "duration": 3.9
+      },
+      "female": {
+        "file": "ed19335a2c40d837.mp3",
+        "duration": 3.9
+      }
+    },
+    {
+      "male": {
+        "file": "4a6d7a8a6a8b27c2.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "1b4df4a762378373.mp3",
+        "duration": 3.8
+      }
+    },
+    {
+      "file": "0b1a5ae0c26c0351.mp3",
+      "duration": 3.8
+    },
+    {
+      "male": {
+        "file": "0cf9484902b50c66.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "0548127135814b7d.mp3",
+        "duration": 3
+      }
+    }
+  ],
+  "nw-a2-geburtstag-ueberraschung": [
+    {
+      "file": "d93d688af21ecd5c.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "9b0930b2878e7df2.mp3",
+        "duration": 4
+      },
+      "female": {
+        "file": "ce73ea90ceceac2f.mp3",
+        "duration": 3.9
+      }
+    },
+    {
+      "file": "76101f856326577b.mp3",
+      "duration": 0.9
+    },
+    {
+      "male": {
+        "file": "e8072cc7c3585f36.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "90902098691abf35.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "a17d2892e77323c7.mp3",
+      "duration": 3.7
+    },
+    {
+      "male": {
+        "file": "841104b9bf1a2809.mp3",
+        "duration": 4.2
+      },
+      "female": {
+        "file": "0f3074686ec491d2.mp3",
+        "duration": 4.2
+      }
+    }
+  ],
+  "nw-a2-grosseltern": [
+    {
+      "file": "2edff8d911a361e0.mp3",
+      "duration": 3.4
+    },
+    {
+      "male": {
+        "file": "117b7c2ed1ff4a65.mp3",
+        "duration": 4.2
+      },
+      "female": {
+        "file": "bccd55fbadd96946.mp3",
+        "duration": 4.4
+      }
+    },
+    {
+      "male": {
+        "file": "83c2ebf4cef1f171.mp3",
+        "duration": 2.3
+      },
+      "female": {
+        "file": "91437dc3aa430df4.mp3",
+        "duration": 2.3
+      }
+    }
+  ],
+  "nw-a2-guenther": [
+    {
+      "file": "61f193dc2c1572ba.mp3",
+      "duration": 2.9
+    },
+    {
+      "male": {
+        "file": "bdff1340e5771a40.mp3",
+        "duration": 5.6
+      },
+      "female": {
+        "file": "b9f9645878c5545f.mp3",
+        "duration": 5.6
+      }
+    },
+    {
+      "file": "f097970d2563ce78.mp3",
+      "duration": 1.5
+    },
+    {
+      "male": {
+        "file": "e23ce1cc184ddabe.mp3",
+        "duration": 4.1
+      },
+      "female": {
+        "file": "88a48db39f29e39a.mp3",
+        "duration": 4.2
+      }
+    },
+    {
+      "file": "3408fe66e84e9250.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "8168bb67df8b5b17.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "2ae3faba470fd5ff.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "611fde1f9ddd16da.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "8b154d31149d74ca.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "621cd0da169df35f.mp3",
+        "duration": 2.2
+      }
+    }
+  ],
+  "nw-a2-heimat-zuhause": [
+    {
+      "file": "0a760d7c3480be44.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "c6cafa6a5f4171fd.mp3",
+        "duration": 5.2
+      },
+      "female": {
+        "file": "e74b719178800fda.mp3",
+        "duration": 4.9
+      }
+    },
+    {
+      "file": "40bcbbdf4a4dd4bf.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "1d8608e5e9712e8f.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "1af50bed026f5fc4.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "male": {
+        "file": "f6f8e5773081def2.mp3",
+        "duration": 3.6
+      },
+      "female": {
+        "file": "354c924380596e38.mp3",
+        "duration": 3.7
+      }
+    }
+  ],
+  "nw-a2-heute-erledigen": [
+    {
+      "file": "a273af73a4ccb1ef.mp3",
+      "duration": 3.1
+    },
+    {
+      "male": {
+        "file": "31c8862499f5a35b.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "82335163362d53ee.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "file": "9d502b227fc0744c.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "ec80a0b8607591c6.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "a6e7a696ec2d8ef9.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "male": {
+        "file": "47dce794b97c269e.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "22a388ff0aca2616.mp3",
+        "duration": 3.8
+      }
+    }
+  ],
+  "nw-a2-hobby-suchen": [
+    {
+      "file": "9d1729f31f467dc2.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "68d943fa699975c1.mp3",
+        "duration": 3.6
+      },
+      "female": {
+        "file": "fb1ee3c9ffbc1bf1.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "fe9a5a9d878e1f7d.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "576aef6f51ecab0d.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "9a58b388080bd2b7.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "16a742aa4eea6d42.mp3",
+      "duration": 3.2
+    },
+    {
+      "male": {
+        "file": "67b214ae71c64f94.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "781e95190dcc76ff.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "92ba6441c77ca9c8.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "0e38e5600daec895.mp3",
+        "duration": 3.6
+      },
+      "female": {
+        "file": "bce9db46baa8800d.mp3",
+        "duration": 3.7
+      }
+    }
+  ],
+  "nw-a2-hotel": [
+    {
+      "male": {
+        "file": "e3a023cdfb25f54d.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "c82b45a9db4f4585.mp3",
+        "duration": 2.2
+      }
+    },
+    {
+      "file": "20e0ae8eac8176bd.mp3",
+      "duration": 3.1
+    },
+    {
+      "male": {
+        "file": "f5abc6c7fae76cd4.mp3",
+        "duration": 3.6
+      },
+      "female": {
+        "file": "e3db3f4e69cb10ee.mp3",
+        "duration": 3.5
+      }
+    },
+    {
+      "file": "dfe9aff101a95817.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "8df9e322a7112bc2.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "ea1cd57999f28994.mp3",
+        "duration": 2.6
+      }
+    }
+  ],
+  "nw-a2-interessen": [
+    {
+      "file": "07401093ee752445.mp3",
+      "duration": 3.5
+    },
+    {
+      "male": {
+        "file": "71f24174ab83c446.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "aaf55a6eac964850.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "02aa800f194866fc.mp3",
+      "duration": 3.6
+    },
+    {
+      "male": {
+        "file": "b69e88720bede6c0.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "42b43bc9308101b6.mp3",
+        "duration": 2.9
+      }
+    },
+    {
+      "file": "3775badd4ecff399.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "01e9a2674adbe55a.mp3",
+        "duration": 4.3
+      },
+      "female": {
+        "file": "a450b51c305541e4.mp3",
+        "duration": 4.4
+      }
+    },
+    {
+      "male": {
+        "file": "c7d777adb10c4866.mp3",
+        "duration": 1.5
+      },
+      "female": {
+        "file": "3093ff35cca7b0e0.mp3",
+        "duration": 1.6
+      }
+    }
+  ],
+  "nw-a2-jubilaeum": [
+    {
+      "file": "c8f849a376294bbf.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "84b7fe78e77578de.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "d1274f7e6fba55a6.mp3",
+        "duration": 3.1
+      }
+    },
+    {
+      "male": {
+        "file": "1765032c7a611cfe.mp3",
+        "duration": 3.8
+      },
+      "female": {
+        "file": "1a2a9d103d2c8145.mp3",
+        "duration": 3.9
+      }
+    },
+    {
+      "file": "07eef68feda8f065.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "e8b25dbe74892832.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "99dd178a4d608559.mp3",
+        "duration": 3.2
+      }
+    }
+  ],
+  "nw-a2-keine-zeit": [
+    {
+      "male": {
+        "file": "2c45bd941a6fbcd0.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "ce97e84717197ecc.mp3",
+        "duration": 3.4
+      }
+    },
+    {
+      "file": "02e76072a626d12d.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "65daa6f8a0e47a56.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "73d234643805d2f7.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "a32e9ac301996cef.mp3",
+      "duration": 1.3
+    },
+    {
+      "male": {
+        "file": "4b181af7fac6fd33.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "813fda26eb40d975.mp3",
+        "duration": 3.5
+      }
+    },
+    {
+      "file": "af540a40d0e3b43b.mp3",
+      "duration": 1.5
+    },
+    {
+      "male": {
+        "file": "71a92f48262a12d0.mp3",
+        "duration": 4.5
+      },
+      "female": {
+        "file": "3e972440af66d86c.mp3",
+        "duration": 4.6
+      }
+    },
+    {
+      "file": "08d7cd0e3dd1a86d.mp3",
+      "duration": 1.2
+    },
+    {
+      "male": {
+        "file": "99bda9ebfee38e45.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "7793d722059c65a1.mp3",
+        "duration": 2.5
+      }
+    }
+  ],
+  "nw-a2-kochen-hilfe": [
+    {
+      "male": {
+        "file": "4bd73e60fbc7c88d.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "02055e2d73f95057.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "a32e9ac301996cef.mp3",
+      "duration": 1.3
+    },
+    {
+      "male": {
+        "file": "c90a101f1647484b.mp3",
+        "duration": 3.6
+      },
+      "female": {
+        "file": "c82e8e649b1e249d.mp3",
+        "duration": 3.6
+      }
+    },
+    {
+      "file": "74f92d1d03c2acaf.mp3",
+      "duration": 1.3
+    },
+    {
+      "male": {
+        "file": "f40bbb6f7dacea0c.mp3",
+        "duration": 4.4
+      },
+      "female": {
+        "file": "a41d7e550fe6b8da.mp3",
+        "duration": 4.3
+      }
+    },
+    {
+      "file": "649ec81a6f5efaf1.mp3",
+      "duration": 4.2
+    },
+    {
+      "male": {
+        "file": "112abc004e06ae53.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "eb2b867236673017.mp3",
+        "duration": 2.1
+      }
+    }
+  ],
+  "nw-a2-konto-eroeffnen": [
+    {
+      "file": "ebf599961e9d3044.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "9529b53d621e6c7a.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "d8f3b0a0198535f7.mp3",
+        "duration": 2.4
+      }
+    },
+    {
+      "file": "e21eb4c83353b8ff.mp3",
+      "duration": 3.5
+    },
+    {
+      "male": {
+        "file": "9b79d41dce1ac9e4.mp3",
+        "duration": 2.3
+      },
+      "female": {
+        "file": "93705bce75c0962a.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "f0055d1e47349220.mp3",
+      "duration": 3.9
+    },
+    {
+      "male": {
+        "file": "6c493a9dd1f5f116.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "302c58e6a449f11b.mp3",
+        "duration": 2.6
+      }
+    }
+  ],
+  "nw-a2-kultur": [
+    {
+      "file": "c4757e75c2b55fed.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "312a3691a79d5b47.mp3",
+        "duration": 4.9
+      },
+      "female": {
+        "file": "b42778d6dbcbfa18.mp3",
+        "duration": 4.9
+      }
+    },
+    {
+      "file": "2e93efeaad360068.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "7e3e9d26a4609e70.mp3",
+        "duration": 4.7
+      },
+      "female": {
+        "file": "e2b1130a2aa0338f.mp3",
+        "duration": 4.9
+      }
+    }
+  ],
+  "nw-a2-lebenslauf": [
+    {
+      "male": {
+        "file": "cefeceaa2c5cdf67.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "ebf1a4fac68e5adb.mp3",
+        "duration": 3.1
+      }
+    },
+    {
+      "file": "ef3ac93851c4b7cd.mp3",
+      "duration": 1.6
+    },
+    {
+      "male": {
+        "file": "4b483b12f6ec0e2b.mp3",
+        "duration": 4
+      },
+      "female": {
+        "file": "0e625ea0f2ee9c0c.mp3",
+        "duration": 4
+      }
+    },
+    {
+      "file": "48b33ec8cd13bec7.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "657b03822af89011.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "ae1e6ec1bb083701.mp3",
+        "duration": 3.6
+      }
+    },
+    {
+      "file": "2c506745576eeeef.mp3",
+      "duration": 1.7
+    },
+    {
+      "male": {
+        "file": "af67425cf2acd342.mp3",
+        "duration": 5.5
+      },
+      "female": {
+        "file": "4aefdf7d1fb7e11f.mp3",
+        "duration": 5.6
+      }
+    }
+  ],
+  "nw-a2-lieblingsfest": [
+    {
+      "file": "f386b218356aad5a.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "d402f5e252d904cc.mp3",
+        "duration": 3.9
+      },
+      "female": {
+        "file": "88682c6d3a8a4958.mp3",
+        "duration": 4.2
+      }
+    },
+    {
+      "file": "299907a3c2c07a80.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "25079c1655df2949.mp3",
+        "duration": 4.2
+      },
+      "female": {
+        "file": "79ebb8c2e035c620.mp3",
+        "duration": 4.3
+      }
+    },
+    {
+      "male": {
+        "file": "cb6c9f78cc975c88.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "a29c21bbbb010a65.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "male": {
+        "file": "80a912e9a0eab2d9.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "8a6fa9b78e65cec4.mp3",
+        "duration": 2.9
+      }
+    },
+    {
+      "file": "80bde2595493bd51.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "ecab8596c914f66b.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "2ba99fdda84a0cda.mp3",
+        "duration": 3.1
+      }
+    }
+  ],
+  "nw-a2-lieblingssohn": [
+    {
+      "file": "fd0b5dacc83c34f3.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "8904cb6ec67156f1.mp3",
+        "duration": 4
+      },
+      "female": {
+        "file": "f60c24f4d579ee53.mp3",
+        "duration": 4
+      }
+    },
+    {
+      "file": "b6bffa17b426b10d.mp3",
+      "duration": 1.5
+    },
+    {
+      "male": {
+        "file": "d09d914480f625a8.mp3",
+        "duration": 4.3
+      },
+      "female": {
+        "file": "ef2a38063e612314.mp3",
+        "duration": 4.5
+      }
+    },
+    {
+      "male": {
+        "file": "c5b5090553a133c0.mp3",
+        "duration": 4.2
+      },
+      "female": {
+        "file": "a57108cccdac32bf.mp3",
+        "duration": 4.2
+      }
+    },
+    {
+      "file": "f9c901d6e9c134d5.mp3",
+      "duration": 3.4
+    },
+    {
+      "male": {
+        "file": "74101115ad07cf76.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "ab0c1f53a7d85c26.mp3",
+        "duration": 2.9
+      }
+    },
+    {
+      "file": "928e1afe70398845.mp3",
+      "duration": 2.9
+    },
+    {
+      "male": {
+        "file": "f71f56afbc5f8b9d.mp3",
+        "duration": 2.3
+      },
+      "female": {
+        "file": "de267dd9b14bef5f.mp3",
+        "duration": 2.2
+      }
+    }
+  ],
+  "nw-a2-lieferservice": [
+    {
+      "male": {
+        "file": "96d56dd66ee82c3b.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "c51770dec7c1f89e.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "cb0590b74a9ee2c5.mp3",
+      "duration": 5.2
+    },
+    {
+      "male": {
+        "file": "11784e78bf617a28.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "29acadf6cec15635.mp3",
+        "duration": 2.7
+      }
+    },
+    {
+      "file": "7ba6d5c9d1821e2e.mp3",
+      "duration": 3.8
+    },
+    {
+      "male": {
+        "file": "38e62f6b84e5a151.mp3",
+        "duration": 4
+      },
+      "female": {
+        "file": "aebdabe4cb429234.mp3",
+        "duration": 4.2
+      }
+    },
+    {
+      "file": "76a97c590fcdb018.mp3",
+      "duration": 3.7
+    },
+    {
+      "male": {
+        "file": "3e17cfdeb10a5f07.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "69ae1c86c52c65d6.mp3",
+        "duration": 3.5
+      }
+    }
+  ],
+  "nw-a2-mieterhoehung": [
+    {
+      "file": "4de476249c7e923b.mp3",
+      "duration": 4.9
+    },
+    {
+      "male": {
+        "file": "034f170536a5741e.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "f2ac9716fa157e95.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "34ea00b80b1cc83e.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "72dfd024e36b63e8.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "f53889ce531b815a.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "2bb8d5d187121849.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "23b537cc6510a496.mp3",
+        "duration": 4.4
+      },
+      "female": {
+        "file": "e422a7259ce8486f.mp3",
+        "duration": 4.5
+      }
+    },
+    {
+      "file": "63d7d58ce45316bd.mp3",
+      "duration": 3.8
+    },
+    {
+      "male": {
+        "file": "9ca4ef756c5afad5.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "883c51d476169444.mp3",
+        "duration": 3
+      }
+    }
+  ],
+  "nw-a2-muelltonne": [
+    {
+      "male": {
+        "file": "224910fc36b95a05.mp3",
+        "duration": 5.4
+      },
+      "female": {
+        "file": "d1d19e02bea69149.mp3",
+        "duration": 5.3
+      }
+    },
+    {
+      "file": "8e1555a72902c44e.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "8461805685a83b1a.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "ac02daf337d0b5f9.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "c3a4584d01bb6f61.mp3",
+      "duration": 5.5
+    },
+    {
+      "male": {
+        "file": "bd012bcd42b6d68d.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "2b0d8dde6783c4c4.mp3",
+        "duration": 3
+      }
+    }
+  ],
+  "nw-a2-pepe-sorgen": [
+    {
+      "file": "56726963ca318c88.mp3",
+      "duration": 4.2
+    },
+    {
+      "male": {
+        "file": "702c71542cdfed94.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "27f1bdbba1ce90c5.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "4e72d93a34e01a51.mp3",
+      "duration": 3.4
+    },
+    {
+      "male": {
+        "file": "61c9dc4776d3c9a9.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "0194e25289c6aec7.mp3",
+        "duration": 2.4
+      }
+    },
+    {
+      "file": "0647ca9ab35dc700.mp3",
+      "duration": 1.5
+    },
+    {
+      "male": {
+        "file": "5c04a490acaf4e8b.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "f90544aa610fb1f0.mp3",
+        "duration": 3.5
+      }
+    },
+    {
+      "file": "a98e59ac6d07cacd.mp3",
+      "duration": 4.6
+    },
+    {
+      "male": {
+        "file": "30512cd30dea48f9.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "4a6897fc993e6036.mp3",
+        "duration": 3
+      }
+    }
+  ],
+  "nw-a2-plaene": [
+    {
+      "file": "270c77c8a4ec496d.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "d8a425ce02f8729d.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "0ae10565523453e4.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "06c5868188980190.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "d525a3b204a00c3b.mp3",
+        "duration": 1.7
+      },
+      "female": {
+        "file": "ff814996fa1144f8.mp3",
+        "duration": 1.6
+      }
+    },
+    {
+      "file": "3476001b327bc221.mp3",
+      "duration": 3.8
+    },
+    {
+      "male": {
+        "file": "6396361712c48f1a.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "234a453a4955d251.mp3",
+        "duration": 2.9
+      }
+    },
+    {
+      "file": "59ce7719af83d65a.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "19072fe5926a5f6c.mp3",
+        "duration": 1.4
+      },
+      "female": {
+        "file": "f7327debcbe493ff.mp3",
+        "duration": 1.5
+      }
+    }
+  ],
+  "nw-a2-praktikum-film": [
+    {
+      "male": {
+        "file": "83f01653fa4cfa20.mp3",
+        "duration": 4.1
+      },
+      "female": {
+        "file": "41371b259ccb8131.mp3",
+        "duration": 4
+      }
+    },
+    {
+      "file": "77e0e4355e97ed19.mp3",
+      "duration": 3.6
+    },
+    {
+      "male": {
+        "file": "0e49e88e94f2983a.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "af5e2af28b153e05.mp3",
+        "duration": 2.9
+      }
+    },
+    {
+      "file": "79dbafd578dbfb0c.mp3",
+      "duration": 4.7
+    },
+    {
+      "male": {
+        "file": "89a2d7d01a68f5ff.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "216ebae03addaa4a.mp3",
+        "duration": 2.7
+      }
+    },
+    {
+      "file": "dc5505b560f0f860.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "46c57898976c1373.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "1a799eae435efa03.mp3",
+        "duration": 2.6
+      }
+    }
+  ],
+  "nw-a2-rechnung": [
+    {
+      "male": {
+        "file": "edd48a386c36618e.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "b6ab9927c6484287.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "69ecf06b78b02f81.mp3",
+      "duration": 4.2
+    },
+    {
+      "male": {
+        "file": "959ed449e1c91258.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "0312a8d99b7468c2.mp3",
+        "duration": 2.2
+      }
+    },
+    {
+      "file": "a161004bcfc20227.mp3",
+      "duration": 3.4
+    },
+    {
+      "male": {
+        "file": "c4917bbdaacee84c.mp3",
+        "duration": 2.3
+      },
+      "female": {
+        "file": "b8afe074fcdd66ee.mp3",
+        "duration": 2.4
+      }
+    },
+    {
+      "file": "680b3e6b05d9c4a2.mp3",
+      "duration": 4.4
+    },
+    {
+      "male": {
+        "file": "9726af74d6be07f2.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "794229d1b02c1ab5.mp3",
+        "duration": 3.1
+      }
+    }
+  ],
+  "nw-a2-redewendungen": [
+    {
+      "file": "009f7782401aa093.mp3",
+      "duration": 4
+    },
+    {
+      "male": {
+        "file": "dcf03a74caf7c061.mp3",
+        "duration": 4.6
+      },
+      "female": {
+        "file": "6ab27fd5363de47f.mp3",
+        "duration": 4.6
+      }
+    },
+    {
+      "file": "1b7c3595a8a1497b.mp3",
+      "duration": 3.4
+    },
+    {
+      "male": {
+        "file": "a8915bb769764893.mp3",
+        "duration": 4.5
+      },
+      "female": {
+        "file": "d1bd698fbbf4a69e.mp3",
+        "duration": 4.4
+      }
+    }
+  ],
+  "nw-a2-reklamation": [
+    {
+      "male": {
+        "file": "41b6d20da7c86b8a.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "e216678e31f76b3c.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "file": "a699c757ffc2bc24.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "848ebc3b2e8b9529.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "788041199997b771.mp3",
+        "duration": 3.5
+      }
+    },
+    {
+      "file": "ac0c4e2aed77466f.mp3",
+      "duration": 4.6
+    },
+    {
+      "male": {
+        "file": "13bf9a976f4ee451.mp3",
+        "duration": 4.2
+      },
+      "female": {
+        "file": "4b44113f52fdb994.mp3",
+        "duration": 4.2
+      }
+    },
+    {
+      "male": {
+        "file": "c869e5542505b15f.mp3",
+        "duration": 3.9
+      },
+      "female": {
+        "file": "94603bed598de9c9.mp3",
+        "duration": 4.1
+      }
+    },
+    {
+      "file": "4216aac6f85afa63.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "06346bc151427bb2.mp3",
+        "duration": 4.4
+      },
+      "female": {
+        "file": "11eeaefe6b45c677.mp3",
+        "duration": 4.3
+      }
+    },
+    {
+      "file": "a498059ac684ef03.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "cb688871cae54e79.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "06757c2f9f5e2178.mp3",
+        "duration": 3
+      }
+    }
+  ],
+  "nw-a2-saugroboter": [
+    {
+      "male": {
+        "file": "320ba31787d3bb7e.mp3",
+        "duration": 3.9
+      },
+      "female": {
+        "file": "26bcf390d6398d76.mp3",
+        "duration": 4
+      }
+    },
+    {
+      "file": "1888811657405550.mp3",
+      "duration": 0.9
+    },
+    {
+      "male": {
+        "file": "a9a452629bc3c4fa.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "a66f29db719056b6.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "b5ae25cc1e55732f.mp3",
+      "duration": 3.7
+    },
+    {
+      "male": {
+        "file": "1b4ffcd43c97b65f.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "403ee73fec465237.mp3",
+        "duration": 3.1
+      }
+    },
+    {
+      "file": "3972c9e9a1430b92.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "72fb195d8e70a2a1.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "0f923c74eb23e6c1.mp3",
+        "duration": 2.5
+      }
+    }
+  ],
+  "nw-a2-schauspieler": [
+    {
+      "male": {
+        "file": "f0e6bdb3e5ba21cb.mp3",
+        "duration": 2.3
+      },
+      "female": {
+        "file": "fb20f7be156ad3d1.mp3",
+        "duration": 2.4
+      }
+    },
+    {
+      "file": "ccdc5722088183d5.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "5d1ef783824697d6.mp3",
+        "duration": 4.6
+      },
+      "female": {
+        "file": "911b2e6571401d66.mp3",
+        "duration": 4.6
+      }
+    },
+    {
+      "file": "c8c3b09fb6e1caf6.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "73c161eb5aeb17b6.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "fce92c195b31de48.mp3",
+        "duration": 2.2
+      }
+    },
+    {
+      "file": "f1fc3d77ead3c7f0.mp3",
+      "duration": 4.7
+    }
+  ],
+  "nw-a2-schwanger": [
+    {
+      "file": "a69e50a2a69bb44f.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "9802b7db4bbbec75.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "2227a23e97c9ead5.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "36506fa177d44346.mp3",
+      "duration": 3.8
+    },
+    {
+      "male": {
+        "file": "185c25f7e8f2f117.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "7b1307bb5baafdf0.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "male": {
+        "file": "d71cc95381c1c35d.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "cf5e01ca1d3bf0cb.mp3",
+        "duration": 2.4
+      }
+    },
+    {
+      "file": "bb521f4ddf78d8ac.mp3",
+      "duration": 3.6
+    },
+    {
+      "male": {
+        "file": "193f03f156876aab.mp3",
+        "duration": 1.7
+      },
+      "female": {
+        "file": "b9c489f9634c6b57.mp3",
+        "duration": 1.6
+      }
+    }
+  ],
+  "nw-a2-serie": [
+    {
+      "male": {
+        "file": "b5c4271d525db8c6.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "6c688cdc8cbb58df.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "file": "7b1df75109f88d58.mp3",
+      "duration": 5.1
+    },
+    {
+      "male": {
+        "file": "90bb5807e8745c9f.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "8d0eabaf8baf0280.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "male": {
+        "file": "d8769e52a3875147.mp3",
+        "duration": 1.9
+      },
+      "female": {
+        "file": "1da54925b775bae1.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "51759cb99c2f2890.mp3",
+      "duration": 4
+    },
+    {
+      "male": {
+        "file": "3ea150c09618e6dc.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "20f3ac65a358cd94.mp3",
+        "duration": 2.5
+      }
+    }
+  ],
+  "nw-a2-sport-frueher": [
+    {
+      "file": "c6f2ff27929ee640.mp3",
+      "duration": 3.7
+    },
+    {
+      "male": {
+        "file": "21e2c2f014bc6c2c.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "5b71c554dc818a49.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "9beb32a859bb477d.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "3295af50762b68d4.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "c02372860464f019.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "male": {
+        "file": "6beda0b573dd33f7.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "ebbb910042686ece.mp3",
+        "duration": 2.3
+      }
+    },
+    {
+      "file": "3f841f4549ea41e8.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "d7015ae87136f2ee.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "4266e748ebebb157.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "file": "2b278b9a4576c171.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "edd3b9992154ea93.mp3",
+        "duration": 1.6
+      },
+      "female": {
+        "file": "5e1c5cc78436d87b.mp3",
+        "duration": 1.8
+      }
+    }
+  ],
+  "nw-a2-stadt-land": [
+    {
+      "file": "1fbaa35b8602c09f.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "544071dcb232f9a9.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "e5630f908ee49a17.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "981fa41067a75e79.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "511233158314ed6e.mp3",
+        "duration": 5.2
+      },
+      "female": {
+        "file": "f6f9c0aab4eb2168.mp3",
+        "duration": 5.4
+      }
+    },
+    {
+      "male": {
+        "file": "f8505ce737edcc8b.mp3",
+        "duration": 4.2
+      },
+      "female": {
+        "file": "0e7bcec13db08b44.mp3",
+        "duration": 4.2
+      }
+    },
+    {
+      "file": "d6afbe4162507732.mp3",
+      "duration": 4.4
+    },
+    {
+      "male": {
+        "file": "e1177fc1ee4dbcc1.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "867afc0f17b50400.mp3",
+        "duration": 4
+      }
+    }
+  ],
+  "nw-a2-stadt-veraendert": [
+    {
+      "male": {
+        "file": "685969af45d3cc19.mp3",
+        "duration": 5.7
+      },
+      "female": {
+        "file": "52c0bf31875c8e46.mp3",
+        "duration": 5.7
+      }
+    },
+    {
+      "file": "02b40523ed9ab049.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "4eaff1080e3803b4.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "dea9207a1f9311d5.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "1b5041ecd415a3a5.mp3",
+      "duration": 3.2
+    },
+    {
+      "male": {
+        "file": "5c6c6c832a9d4ba2.mp3",
+        "duration": 1.7
+      },
+      "female": {
+        "file": "aca90b3137b1bf68.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "bf532b5a54687665.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "9915eb964b7dae44.mp3",
+        "duration": 1.3
+      },
+      "female": {
+        "file": "2a1147ba180c2a7b.mp3",
+        "duration": 1.3
+      }
+    },
+    {
+      "file": "4867060bb2f6c7af.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "68e9c0912c4b8521.mp3",
+        "duration": 4.7
+      },
+      "female": {
+        "file": "47788b8a30fb52d7.mp3",
+        "duration": 4.6
+      }
+    }
+  ],
+  "nw-a2-streit-pepe": [
+    {
+      "file": "ba65150b1c40f473.mp3",
+      "duration": 4.4
+    },
+    {
+      "male": {
+        "file": "d304dc2064f14ea9.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "768be84b2dbb306d.mp3",
+        "duration": 2.6
+      }
+    },
+    {
+      "file": "3b623f271129adcf.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "85b770b020c82cfb.mp3",
+        "duration": 4.5
+      },
+      "female": {
+        "file": "1183a44e63d9b6a3.mp3",
+        "duration": 4.7
+      }
+    },
+    {
+      "file": "b0b7cac3f46b069b.mp3",
+      "duration": 1.3
+    },
+    {
+      "male": {
+        "file": "5f372ed9767423e5.mp3",
+        "duration": 4.9
+      },
+      "female": {
+        "file": "cf51e3e8db4caac2.mp3",
+        "duration": 4.9
+      }
+    },
+    {
+      "file": "eac18c4e9af25dd6.mp3",
+      "duration": 2.9
+    },
+    {
+      "male": {
+        "file": "4ec7ecc23620a719.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "b606bddedd32b087.mp3",
+        "duration": 2.5
+      }
+    }
+  ],
+  "nw-a2-tisch-teilen": [
+    {
+      "male": {
+        "file": "77d469c8784aa51d.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "642899cc7c3df7bd.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "d6cf287640dd1659.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "c0383f174fdf8595.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "30dd38025f29e6b0.mp3",
+        "duration": 2.7
+      }
+    },
+    {
+      "file": "b6cf4b629264b556.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "dc2567cbb5852055.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "f4082d57bec45761.mp3",
+        "duration": 2.7
+      }
+    },
+    {
+      "file": "4aae72254d3ab3fc.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "b3f32b58c6b4f382.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "9afc23c294165b64.mp3",
+        "duration": 2.9
+      }
+    },
+    {
+      "male": {
+        "file": "67a62dc67f153ed0.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "b7c1e8848ac317d9.mp3",
+        "duration": 3.3
+      }
+    }
+  ],
+  "nw-a2-tradition": [
+    {
+      "file": "be0612f4dd0505f9.mp3",
+      "duration": 3.7
+    },
+    {
+      "male": {
+        "file": "5e1aa5926e17cf03.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "9529b26235df9ad6.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "0029e666ec609663.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "934b85b5ec8e6fdb.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "a3983550f45e8562.mp3",
+        "duration": 3.1
+      }
+    },
+    {
+      "file": "3ffcc2dbabc85abc.mp3",
+      "duration": 3.4
+    },
+    {
+      "male": {
+        "file": "724457a7cdd38894.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "73632db7b9f27812.mp3",
+        "duration": 3.5
+      }
+    },
+    {
+      "file": "9043ccc7c156987f.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "3995caec544610c9.mp3",
+        "duration": 5.7
+      },
+      "female": {
+        "file": "d52339926e707a30.mp3",
+        "duration": 5.9
+      }
+    }
+  ],
+  "nw-a2-treffen-abgesagt": [
+    {
+      "file": "dc6ed625acd03fed.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "43f024ad9b359943.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "681a443d3db272fc.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "32439ccaabd166a4.mp3",
+      "duration": 4.9
+    },
+    {
+      "male": {
+        "file": "5dd4fae51655fb45.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "2fda0b0b78fd83fe.mp3",
+        "duration": 2.2
+      }
+    },
+    {
+      "file": "7d11aeb0c96f9ac0.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "b84cb42a03c6f0e3.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "ebe95c823892a383.mp3",
+        "duration": 2.1
+      }
+    }
+  ],
+  "nw-a2-umzug-gefaehrlich": [
+    {
+      "male": {
+        "file": "16ff6ad82ed90321.mp3",
+        "duration": 4
+      },
+      "female": {
+        "file": "4575eb2f41182b10.mp3",
+        "duration": 4.1
+      }
+    },
+    {
+      "file": "5fc2908848372281.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "83a5f7f457598c3e.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "ae31e5a6f06e5d28.mp3",
+        "duration": 2.7
+      }
+    },
+    {
+      "file": "295038bd56a753b1.mp3",
+      "duration": 2.9
+    },
+    {
+      "male": {
+        "file": "abdd856ee687bf00.mp3",
+        "duration": 4.3
+      },
+      "female": {
+        "file": "66800ded54f1415d.mp3",
+        "duration": 4.3
+      }
+    },
+    {
+      "male": {
+        "file": "d8487b081a4315a7.mp3",
+        "duration": 4
+      },
+      "female": {
+        "file": "b8523f4faa210c6c.mp3",
+        "duration": 4.2
+      }
+    }
+  ],
+  "nw-a2-vater-krank": [
+    {
+      "file": "add8e32b795f72b5.mp3",
+      "duration": 1.6
+    },
+    {
+      "male": {
+        "file": "2c18821872267d6a.mp3",
+        "duration": 3.4
+      },
+      "female": {
+        "file": "d8d93a2040f61de6.mp3",
+        "duration": 3.4
+      }
+    },
+    {
+      "file": "946f9d5053f140a2.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "91aa78deedaed0d0.mp3",
+        "duration": 3.6
+      },
+      "female": {
+        "file": "109cd1cc20b0a30f.mp3",
+        "duration": 3.6
+      }
+    }
+  ],
+  "nw-a2-viel-zu-tun": [
+    {
+      "file": "e1088024d0dad68d.mp3",
+      "duration": 1.6
+    },
+    {
+      "male": {
+        "file": "2f357a98bf440f4e.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "c7a4497745a203e4.mp3",
+        "duration": 3.8
+      }
+    },
+    {
+      "male": {
+        "file": "251bf7c1fe5efbaa.mp3",
+        "duration": 4.5
+      },
+      "female": {
+        "file": "36373e69f1241336.mp3",
+        "duration": 4.6
+      }
+    },
+    {
+      "file": "b2313588faa20d9d.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "59c8c379364cc14b.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "6424579582bce19d.mp3",
+        "duration": 3.2
+      }
+    }
+  ],
+  "nw-a2-vorstellungsgespraech": [
+    {
+      "file": "ce20b8005628cc6f.mp3",
+      "duration": 3.7
+    },
+    {
+      "male": {
+        "file": "3f47e21e7874c781.mp3",
+        "duration": 3.8
+      },
+      "female": {
+        "file": "bbe5c9d8fabc926f.mp3",
+        "duration": 3.9
+      }
+    },
+    {
+      "file": "f3f7cd3b3be8095f.mp3",
+      "duration": 1.5
+    },
+    {
+      "male": {
+        "file": "8efbc4e19adfc90b.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "0857f3c24199a522.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "bc5da7ca1d68d1bd.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "198e1311e02bd207.mp3",
+        "duration": 4.5
+      },
+      "female": {
+        "file": "93515e16aa789b0b.mp3",
+        "duration": 4.6
+      }
+    },
+    {
+      "file": "d425c26a15c19b3f.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "7a09411002554864.mp3",
+        "duration": 5.5
+      },
+      "female": {
+        "file": "9978136b71ea3996.mp3",
+        "duration": 5.6
+      }
+    },
+    {
+      "file": "136654ba983350bf.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "20afcdd3f1e31bb1.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "640febb03a68e1e7.mp3",
+        "duration": 2.1
+      }
+    }
+  ],
+  "nw-a2-website": [
+    {
+      "male": {
+        "file": "2f00d9b4d0f94a78.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "ddf64861de98fdd1.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "2903ce1a599af771.mp3",
+      "duration": 4.6
+    },
+    {
+      "male": {
+        "file": "d567b5361f8f99c9.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "1c79401955c1cb41.mp3",
+        "duration": 3.6
+      }
+    },
+    {
+      "file": "0f58b6557b935588.mp3",
+      "duration": 5.4
+    },
+    {
+      "male": {
+        "file": "4e03e6147dad85fa.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "69a9c4029ab2b648.mp3",
+        "duration": 2.6
+      }
+    },
+    {
+      "file": "f71256d331e01699.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "58762e5c9ba98946.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "abd643c0d5511390.mp3",
+        "duration": 2.6
+      }
+    },
+    {
+      "file": "55ad95104b566967.mp3",
+      "duration": 3.4
+    },
+    {
+      "male": {
+        "file": "b0cdfe860dff9f55.mp3",
+        "duration": 1.9
+      },
+      "female": {
+        "file": "beddda972ca16145.mp3",
+        "duration": 2
+      }
+    }
+  ],
+  "nw-a2-welche-linie": [
+    {
+      "male": {
+        "file": "cbf55cff91db4d5d.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "79b3dddfef732053.mp3",
+        "duration": 3.5
+      }
+    },
+    {
+      "file": "023fa2e17a4a9a63.mp3",
+      "duration": 6.1
+    },
+    {
+      "male": {
+        "file": "caa366f349fc60db.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "d6994161ffc48cd9.mp3",
+        "duration": 2.7
+      }
+    },
+    {
+      "file": "94c19e983b28d4bd.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "a991ca04fb5edccc.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "5cf3a8dfaf6ee86d.mp3",
+        "duration": 2.9
+      }
+    }
+  ],
+  "nw-a2-werbung": [
+    {
+      "file": "72a544a5ca575926.mp3",
+      "duration": 6.5
+    },
+    {
+      "male": {
+        "file": "f90aaf2906827484.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "f9f0124b30cf407b.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "89dd0444b91144ff.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "ba9282b7a93bb980.mp3",
+        "duration": 4.1
+      },
+      "female": {
+        "file": "e64dc3c919116139.mp3",
+        "duration": 4
+      }
+    },
+    {
+      "file": "0b60830a9b4f2672.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "ee8f985f937ce1ea.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "d749d1cc8071db63.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "c1585f6b66c05eeb.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "fbf2d74109778903.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "a54ac93f5759d5b7.mp3",
+        "duration": 1.8
+      }
+    }
+  ],
+  "nw-a2-wette-bestellen": [
+    {
+      "file": "6c04dc4d1f2722ba.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "db6faa1953feecb7.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "9d83bbe8b58e4365.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "b7b00f566940961d.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "81eb0372f5ab6035.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "100e7d136aa304dd.mp3",
+        "duration": 2.9
+      }
+    },
+    {
+      "file": "6a19b9868dd7dfc9.mp3",
+      "duration": 3.6
+    },
+    {
+      "male": {
+        "file": "88a7c62baca387fb.mp3",
+        "duration": 1.3
+      },
+      "female": {
+        "file": "b7d9322b9a44f72c.mp3",
+        "duration": 1.3
+      }
+    },
+    {
+      "file": "55280404306c41eb.mp3",
+      "duration": 1.6
+    },
+    {
+      "male": {
+        "file": "4b7dc9714095b485.mp3",
+        "duration": 4.3
+      },
+      "female": {
+        "file": "527fc10973581bb9.mp3",
+        "duration": 4.5
+      }
+    },
+    {
+      "male": {
+        "file": "60d9a3c72e1a1ca8.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "45d44293d73d1096.mp3",
+        "duration": 2
+      }
+    }
+  ],
+  "nw-a2-wg-chaos": [
+    {
+      "file": "5b7a5a01fde9cdd1.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "59323c2ed3e89c1f.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "7ab7d1aa7c0d5b80.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "male": {
+        "file": "13e21699d069c737.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "f562e370ff53d9a4.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "male": {
+        "file": "9d437d2b89d368c5.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "2591443536236860.mp3",
+        "duration": 2.9
+      }
+    }
+  ],
+  "nw-a2-wie-lange-hier": [
+    {
+      "file": "d48c0695d271bb0c.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "0a0107e6d6018d8d.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "9f3fbe715d8b9a5f.mp3",
+        "duration": 3.4
+      }
+    },
+    {
+      "file": "6155fa1f4d622f8a.mp3",
+      "duration": 3.6
+    },
+    {
+      "male": {
+        "file": "288c95df6820d54d.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "a358b80ca2ecb6c1.mp3",
+        "duration": 2.4
+      }
+    }
+  ],
+  "nw-a2-wohnen-frueher": [
+    {
+      "file": "2fe3db93b04902c5.mp3",
+      "duration": 1.7
+    },
+    {
+      "male": {
+        "file": "55bb2222850f099f.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "33827acddcefa7f2.mp3",
+        "duration": 3.6
+      }
+    },
+    {
+      "file": "c2bc7dc8f029a58f.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "b5045fd937a2d336.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "b376a85e0c372f54.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "9f8dbc061099451e.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "be02ba6995e2e733.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "6e749dd6b107750f.mp3",
+        "duration": 2.4
+      }
+    }
+  ],
+  "nw-a2-wohnungsanzeigen": [
+    {
+      "male": {
+        "file": "09fd20e665836fb6.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "d8b5719ca29e2e68.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "bc3cc98c93219a1f.mp3",
+      "duration": 6.3
+    },
+    {
+      "male": {
+        "file": "fcc276e807da6591.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "6914a13e862297b0.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "66efb32c9be24321.mp3",
+      "duration": 7.2
+    },
+    {
+      "male": {
+        "file": "a8359c0c764be315.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "e48dd3f04e1955ad.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "34d098cee44180df.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "dbbf9e5c0c952ad7.mp3",
+        "duration": 3.4
+      },
+      "female": {
+        "file": "d963726aea4575de.mp3",
+        "duration": 3.4
+      }
+    }
+  ],
+  "nw-a2-zu-viel": [
+    {
+      "male": {
+        "file": "35a8b21be33eed64.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "070b6ef73f5fcc98.mp3",
+        "duration": 3.4
+      }
+    },
+    {
+      "file": "4de6b5b0f0dd6adb.mp3",
+      "duration": 0.9
+    },
+    {
+      "male": {
+        "file": "24489d4be559ebd6.mp3",
+        "duration": 5.2
+      },
+      "female": {
+        "file": "c49e9b8ba6dd7ab1.mp3",
+        "duration": 5.4
+      }
+    },
+    {
+      "file": "5a8bd2560cf34e6b.mp3",
+      "duration": 5.2
+    },
+    {
+      "male": {
+        "file": "1d156d1bd0f91367.mp3",
+        "duration": 4.4
+      },
+      "female": {
+        "file": "cdb9cab2dfd22794.mp3",
+        "duration": 4.4
+      }
+    }
+  ],
+  "nw-a2-zugreise": [
+    {
+      "file": "0f990cf2e5db5fba.mp3",
+      "duration": 4
+    },
+    {
+      "male": {
+        "file": "8b76b375586e31f8.mp3",
+        "duration": 1.7
+      },
+      "female": {
+        "file": "76f20d8157084351.mp3",
+        "duration": 1.9
+      }
+    },
+    {
+      "file": "de60c3404a7c91ac.mp3",
+      "duration": 3.9
+    },
+    {
+      "male": {
+        "file": "7223f5b7f8555827.mp3",
+        "duration": 2.3
+      },
+      "female": {
+        "file": "917fe67d80ee9463.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "67cd94816ce1fd4d.mp3",
+      "duration": 4.3
+    },
+    {
+      "male": {
+        "file": "298799cc1280ddce.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "5ce8c73b34ea4da9.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "19f510d5f46d0985.mp3",
+      "duration": 2.2
+    }
   ]
 }

@@ -1,0 +1,55 @@
+{
+  "id": "nw-a2-guenther",
+  "title": "餐馆 · 说起亡夫",
+  "title_en": "Restaurant · Talking about your late husband",
+  "context_zh": "你是 Inge，Tarek 劝你回复 Jacques，你却想起了丈夫 Günther。（Nicos Weg A2 第 39 集）",
+  "context_en": "You're Inge. Tarek urges you to reply to Jacques, but you keep thinking of your husband Günther. (Nicos Weg A2, episode 39)",
+  "focus_zh": "讲感情经历",
+  "focus_en": "Talking about a relationship",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Du hast doch gesagt, Jacques ist ein netter Mann."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说那晚很美好，但他让你想起 Günther",
+      "hint_en": "Say you had a wonderful evening, but he reminds you of Günther",
+      "de": "Ja, wir hatten einen wunderbaren Abend. Aber er erinnert mich an Günther."
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "An deinen Ehemann?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说他不只是丈夫，也是最好的朋友",
+      "hint_en": "Say he wasn't just your husband, he was also your best friend",
+      "de": "Günther war nicht nur mein Ehemann. Er war auch mein bester Freund."
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Wann habt ihr geheiratet?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说很晚，订婚了很久",
+      "hint_en": "Say quite late; you were engaged for a long time",
+      "de": "Ziemlich spät. Wir waren sehr lange verlobt."
+    },
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Inge, das Leben geht weiter."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说 Günther 也总这么说",
+      "hint_en": "Say Günther always said that too",
+      "de": "Das hat Günther auch immer gesagt."
+    }
+  ]
+}

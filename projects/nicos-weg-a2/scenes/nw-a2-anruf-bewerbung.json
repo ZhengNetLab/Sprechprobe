@@ -1,0 +1,55 @@
+{
+  "id": "nw-a2-anruf-bewerbung",
+  "title": "练习 · 打电话申请工作",
+  "title_en": "Practice · Phoning about a job",
+  "context_zh": "你是 Ibrahim，想应聘快餐店的工作。Lisa 帮你练习打电话。（Nicos Weg A2 第 51 集）",
+  "context_en": "You're Ibrahim, applying for a job at a fast-food restaurant. Lisa helps you practise the phone call. (Nicos Weg A2, episode 51)",
+  "focus_zh": "电话里说明来意、礼貌地问面试",
+  "focus_en": "Stating why you're calling and politely asking about an interview",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Gut, zuerst der Anruf. Was sagen Sie?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说打电话是想应聘",
+      "hint_en": "Say you're calling because you'd like to apply",
+      "de": "Ich rufe an, weil ich mich bei Ihnen bewerben möchte."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Für welche Stelle?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说应聘餐厅员工",
+      "hint_en": "Say as a restaurant worker",
+      "de": "Als Mitarbeiter im Restaurant."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Jetzt fragen Sie höflich nach einem Termin."
+    },
+    {
+      "role": "me",
+      "hint_zh": "礼貌地问怎么约面试",
+      "hint_en": "Politely ask how you can get an interview appointment",
+      "de": "Können Sie mir sagen, wie ich einen Termin für ein Bewerbungsgespräch bekomme?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "问要不要也说自己的资历",
+      "hint_en": "Ask whether you should mention your qualifications too",
+      "de": "Soll ich auch meine Qualifikationen nennen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Nur wenn man Sie danach fragt."
+    }
+  ]
+}

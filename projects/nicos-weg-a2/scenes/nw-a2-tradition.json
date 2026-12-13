@@ -1,0 +1,55 @@
+{
+  "id": "nw-a2-tradition",
+  "title": "公园 · 家里的传统",
+  "title_en": "In the park · Family traditions",
+  "context_zh": "你是 Selma，刚学会骑车。Nico 问你父母为什么不让你们见面。（Nicos Weg A2 第 47 集）",
+  "context_en": "You're Selma, who has just learned to ride a bike. Nico asks why your parents don't want you to meet. (Nicos Weg A2, episode 47)",
+  "focus_zh": "解释家庭传统",
+  "focus_en": "Explaining family traditions",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Letzte Woche konntest du noch gar nicht Fahrrad fahren. Toll!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说谢谢，真好玩",
+      "hint_en": "Say thanks, it's really fun",
+      "de": "Danke … Das macht richtig Spaß!"
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Warum wollen deine Eltern nicht, dass wir uns sehen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说他们不想让你单独见男人",
+      "hint_en": "Say they don't want you to meet men alone",
+      "de": "Sie wollen nicht, dass ich mich allein mit Männern treffe."
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Du bist erwachsen. Du kannst machen, was du willst!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说在你们那儿，女人不能随便见人",
+      "hint_en": "Say where you're from, as a woman you can't just meet someone",
+      "de": "Bei uns kann ich als Frau nicht einfach jemanden treffen."
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Kommst du mit deinen Eltern nicht zurecht?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说你爱父母，但他们希望你尊重传统",
+      "hint_en": "Say you love your parents, but they expect you to respect your traditions",
+      "de": "Doch, ich liebe meine Eltern. Aber sie erwarten, dass ich unsere Tradition respektiere."
+    }
+  ]
+}

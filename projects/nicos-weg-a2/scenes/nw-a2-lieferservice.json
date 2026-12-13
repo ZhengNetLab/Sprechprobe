@@ -1,0 +1,50 @@
+{
+  "id": "nw-a2-lieferservice",
+  "title": "餐馆 · 送餐生意",
+  "title_en": "Restaurant · A delivery business",
+  "context_zh": "你是 Yara。Max 和 Pepe 想开自行车送餐服务，想拉你入伙。（Nicos Weg A2 第 73 集）",
+  "context_en": "You're Yara. Max and Pepe want to start a bike delivery service and want you on board. (Nicos Weg A2, episode 73)",
+  "focus_zh": "询问计划、说明顾虑",
+  "focus_en": "Asking about a plan and stating your concerns",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "问他们打算做什么",
+      "hint_en": "Ask what they're planning",
+      "de": "Also, was habt ihr vor?"
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Einen Lieferservice für das Restaurant, mit dem Fahrrad. Das ist umweltfreundlich."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说所以你们想要你的自行车",
+      "hint_en": "Say so they want bikes from you",
+      "de": "Und dafür wollt ihr Fahrräder von mir."
+    },
+    {
+      "role": "other",
+      "speaker": "Pepe",
+      "de": "Nicht nur. Du könntest als Geschäftspartnerin einsteigen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说主意不错，但你现在没法贷款",
+      "hint_en": "Say the idea is good, but you can't take out a loan right now",
+      "de": "Die Idee ist gut. Aber ich kann jetzt keinen Kredit aufnehmen."
+    },
+    {
+      "role": "other",
+      "speaker": "Pepe",
+      "de": "Das ist vielleicht nicht nötig. Ich kenne einen Investor."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问投资人？生意要做多大",
+      "hint_en": "Ask an investor? How big is this business supposed to get",
+      "de": "Einen Investor? Wie groß soll das Geschäft denn werden?"
+    }
+  ]
+}

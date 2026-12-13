@@ -1,0 +1,44 @@
+{
+  "id": "nw-a2-bruder-aerger",
+  "title": "WG · 说起哥哥",
+  "title_en": "WG · Talking about your brother",
+  "context_zh": "你是 Nico，室友们问起你在德国开公司的哥哥 Pepe。（Nicos Weg A2 第 23 集）",
+  "context_en": "You're Nico, and your flatmates ask about your brother Pepe, who runs a company in Germany. (Nicos Weg A2, episode 23)",
+  "focus_zh": "介绍家人、表达不满",
+  "focus_en": "Describing a family member and expressing annoyance",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Dein Bruder arbeitet also in Deutschland?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说是，几年了，他有自己的公司",
+      "hint_en": "Say yes, for a few years; he has his own company",
+      "de": "Ja, seit ein paar Jahren. Er hat eine eigene Firma."
+    },
+    {
+      "role": "other",
+      "speaker": "Sebastian",
+      "de": "Und warum will er, dass du zurück nach Spanien gehst?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说他总听父母的，根本不在乎你",
+      "hint_en": "Say he always does what your parents say; he doesn't care about you",
+      "de": "Er macht immer, was meine Eltern sagen. Ich bin ihm egal."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Du ärgerst dich über deinen Bruder, oder?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说是，你常为他生气",
+      "hint_en": "Say yes, he often annoys you",
+      "de": "Ja, ich ärgere mich oft über ihn."
+    }
+  ]
+}

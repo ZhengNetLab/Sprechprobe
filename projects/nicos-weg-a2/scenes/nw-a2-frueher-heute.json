@@ -1,0 +1,45 @@
+{
+  "id": "nw-a2-frueher-heute",
+  "title": "散步 · 从前和现在",
+  "title_en": "On a walk · Then and now",
+  "context_zh": "你是 Inge，和 Jacques 聊起你们年轻时没有手机的日子。（Nicos Weg A2 第 45 集）",
+  "context_en": "You're Inge, chatting with Jacques about the days when you were young and had no mobile phones. (Nicos Weg A2, episode 45)",
+  "focus_zh": "比较过去和现在",
+  "focus_en": "Comparing the past with today",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "说五十年前还没有手机",
+      "hint_en": "Say fifty years ago you didn't have mobile phones",
+      "de": "Vor 50 Jahren hatten wir noch keine Handys."
+    },
+    {
+      "role": "other",
+      "speaker": "Jacques",
+      "de": "Mein Vater durfte nie nach Frankreich telefonieren. Er musste Briefe schreiben."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说是啊，以前打电话比现在贵多了",
+      "hint_en": "Say true, phoning used to be much more expensive than today",
+      "de": "Stimmt, telefonieren war früher viel teurer als heute."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说那时没网，但人们更有时间",
+      "hint_en": "Say you had no internet, but people had more time",
+      "de": "Wir hatten kein Internet, aber die Leute hatten mehr Zeit."
+    },
+    {
+      "role": "other",
+      "speaker": "Jacques",
+      "de": "Als ich ein Kind war, sind wir mit dem Zug in den Urlaub gefahren."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说有时真想回到过去",
+      "hint_en": "Say sometimes you wish the old days back",
+      "de": "Manchmal wünsche ich mir die alten Zeiten zurück."
+    }
+  ]
+}

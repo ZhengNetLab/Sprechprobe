@@ -1,0 +1,39 @@
+{
+  "id": "nw-a2-hotel",
+  "title": "Hotel · 入住订房",
+  "title_en": "Hotel · Checking in",
+  "context_zh": "你是 Pepe，晚上临时到一家酒店要房间。（Nicos Weg A2 第 18 集）",
+  "context_en": "You're Pepe, turning up at a hotel in the evening without a booking. (Nicos Weg A2, episode 18)",
+  "focus_zh": "订单人间、选不带早餐",
+  "focus_en": "Booking a single room without breakfast",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "说今晚需要一间房",
+      "hint_en": "Say you need a room for tonight",
+      "de": "Ich bräuchte ein Zimmer für heute Nacht."
+    },
+    {
+      "role": "other",
+      "speaker": "Rezeptionistin",
+      "de": "Für eine Nacht oder für mehrere Nächte?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说先住一晚，也许多住",
+      "hint_en": "Say one night for now, maybe longer",
+      "de": "Erst einmal für eine Nacht. Vielleicht bleibe ich länger."
+    },
+    {
+      "role": "other",
+      "speaker": "Rezeptionistin",
+      "de": "Ein Einzelzimmer? Mit oder ohne Frühstück?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说要哪种房间、早餐要不要",
+      "hint_en": "Say what kind of room, and whether you want breakfast",
+      "de": "Ein Einzelzimmer, ohne Frühstück."
+    }
+  ]
+}

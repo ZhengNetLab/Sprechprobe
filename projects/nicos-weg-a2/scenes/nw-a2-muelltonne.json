@@ -1,0 +1,39 @@
+{
+  "id": "nw-a2-muelltonne",
+  "title": "Fahrradladen · 垃圾桶又挡门",
+  "title_en": "Fahrradladen · The bin is in the way again",
+  "context_zh": "你是 Yara，房东 Friese 又把垃圾桶放在你店门口，而你正急着安排朋友的观光。（Nicos Weg A2 第 54 集）",
+  "context_en": "You're Yara. Mr Friese has put the bin in front of your shop again, and you're busy planning a sightseeing day for a friend. (Nicos Weg A2, episode 54)",
+  "focus_zh": "投诉、打断对方、礼貌拒绝建议",
+  "focus_en": "Complaining, cutting someone short, politely declining advice",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "说不想垃圾桶放店门口，要说多少遍",
+      "hint_en": "Say you don't want the bin in front of your shop; how often must you say it",
+      "de": "Ich will nicht, dass die Mülltonne vor meinem Laden steht. Wie oft soll ich das noch sagen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Hauke",
+      "de": "Sie sollten sich einfach mal entspannen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说没空争论，你有客人要来",
+      "hint_en": "Say you've no time to argue; you have a visitor coming",
+      "de": "Ich habe jetzt keine Zeit für Diskussionen. Ich bekomme Besuch."
+    },
+    {
+      "role": "other",
+      "speaker": "Hauke",
+      "de": "Dann gehen Sie unbedingt ins Stadtschloss. Und das Stadtmuseum ist ein echter Geheimtipp."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说谢谢，但你宁可自己安排",
+      "hint_en": "Say thanks, but you'd rather plan it yourself",
+      "de": "Danke, aber ich plane das lieber selbst."
+    }
+  ]
+}
