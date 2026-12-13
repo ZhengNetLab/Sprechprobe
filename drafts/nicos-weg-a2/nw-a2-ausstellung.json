@@ -1,0 +1,39 @@
+{
+  "id": "nw-a2-ausstellung",
+  "title": "城里 · 看完展览",
+  "title_en": "In town · After the exhibition",
+  "context_zh": "你是 Yara，老朋友 Sarah 从苏黎世来看你，你们刚看完展览。（Nicos Weg A2 第 55 集）",
+  "context_en": "You're Yara. Your old friend Sarah is visiting from Zurich, and you've just seen an exhibition. (Nicos Weg A2, episode 55)",
+  "focus_zh": "问感受、问停留多久、推荐下一站",
+  "focus_en": "Asking for an opinion, how long someone is staying, suggesting the next stop",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "问她觉得展览怎么样",
+      "hint_en": "Ask what she thought of the exhibition",
+      "de": "Und? Wie fandest du die Ausstellung?"
+    },
+    {
+      "role": "other",
+      "speaker": "Sarah",
+      "de": "Das Schloss war beeindruckend, aber die Ausstellung war eher langweilig."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问她打算待多久",
+      "hint_en": "Ask how long she's actually staying",
+      "de": "Wie lange bleibst du eigentlich?"
+    },
+    {
+      "role": "other",
+      "speaker": "Sarah",
+      "de": "Nicht lange. Ich reise gerade herum."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说这里有个作曲家的小博物馆，问要不要去",
+      "hint_en": "Say there's a small museum about a composer here; suggest going",
+      "de": "Hier gibt es ein kleines Museum über einen Komponisten. Wollen wir da hingehen?"
+    }
+  ]
+}

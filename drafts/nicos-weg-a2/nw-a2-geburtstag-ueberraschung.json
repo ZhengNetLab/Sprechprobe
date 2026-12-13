@@ -1,0 +1,44 @@
+{
+  "id": "nw-a2-geburtstag-ueberraschung",
+  "title": "公园 · 生日惊喜",
+  "title_en": "In the park · A birthday surprise",
+  "context_zh": "你是 Selma，Nico 把你约到公园，给了你一个生日惊喜。（Nicos Weg A2 第 69 集）",
+  "context_en": "You're Selma. Nico has asked you to the park and has a birthday surprise for you. (Nicos Weg A2, episode 69)",
+  "focus_zh": "表达惊喜和担心",
+  "focus_en": "Expressing delight and worry",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Alles Gute zum Geburtstag!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说好漂亮的自行车，真是给你的吗",
+      "hint_en": "Say what a beautiful bike, is it really for you",
+      "de": "So ein schönes Fahrrad! Ist das wirklich für mich?"
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Ja!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "问父母问起来源怎么办",
+      "hint_en": "Ask what if your parents ask where you got it",
+      "de": "Und wenn meine Eltern fragen, woher ich es habe?"
+    },
+    {
+      "role": "other",
+      "speaker": "Nico",
+      "de": "Dann sag einfach, es ist von Lisa. Sie weiß Bescheid."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说太棒了，这是很久以来最好的生日",
+      "hint_en": "Say fantastic; it's the best birthday in ages",
+      "de": "Fantastisch! Das ist der beste Geburtstag seit Langem!"
+    }
+  ]
+}

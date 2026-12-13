@@ -1,0 +1,45 @@
+{
+  "id": "nw-a2-fahrrad-geschenk",
+  "title": "Fahrradladen · 想送一辆旧自行车",
+  "title_en": "Fahrradladen · A second-hand bike as a gift",
+  "context_zh": "你是 Nico，想送 Selma 一辆自行车当生日礼物，请姑姑 Yara 帮忙。（Nicos Weg A2 第 62 集）",
+  "context_en": "You're Nico. You want to give Selma a bike for her birthday and ask your aunt Yara for help. (Nicos Weg A2, episode 62)",
+  "focus_zh": "说送礼打算、请求帮忙、承诺还钱",
+  "focus_en": "Explaining a gift idea, asking for help, promising to pay back",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "说 Selma 快生日了，想送她自行车",
+      "hint_en": "Say Selma's birthday is soon; you want to give her a bike",
+      "de": "Selma hat bald Geburtstag. Ich möchte ihr ein Fahrrad schenken."
+    },
+    {
+      "role": "other",
+      "speaker": "Yara",
+      "de": "Das kannst du dir doch gar nicht leisten."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不必是新的，二手的就行",
+      "hint_en": "Say it doesn't have to be new; a used one will do",
+      "de": "Es muss ja kein neues sein. Ein gebrauchtes reicht."
+    },
+    {
+      "role": "other",
+      "speaker": "Yara",
+      "de": "Du solltest lieber mehr Zeit mit der Jobsuche verbringen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说别担心，你很快会找到",
+      "hint_en": "Say don't worry, you'll find something soon",
+      "de": "Mach dir keine Sorgen. Ich finde bald etwas."
+    },
+    {
+      "role": "me",
+      "hint_zh": "恳求，说会尽快还钱",
+      "hint_en": "Plead and say you'll pay her back as soon as possible",
+      "de": "Bitte! Ich zahle dir das Geld so schnell wie möglich zurück."
+    }
+  ]
+}

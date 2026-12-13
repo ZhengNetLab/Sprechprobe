@@ -1,0 +1,33 @@
+{
+  "id": "nw-a2-kultur",
+  "title": "餐馆 · 聊文化活动",
+  "title_en": "Restaurant · Talking about culture",
+  "context_zh": "你是 Nico，正在复习“艺术与文化”这一课，Max 和你聊起来。（Nicos Weg A2 第 53 集）",
+  "context_en": "You're Nico, revising a lesson on art and culture, and Max starts chatting with you about it. (Nicos Weg A2, episode 53)",
+  "focus_zh": "说喜欢和不喜欢的文化活动、说计划",
+  "focus_en": "Saying which cultural activities you like and what you plan",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Du interessierst dich nicht für Kultur?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说喜欢看电影，但觉得戏剧挺无聊",
+      "hint_en": "Say you like going to the cinema, but find theatre rather boring",
+      "de": "Ins Kino gehe ich gern, aber Theater finde ich ziemlich langweilig."
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Und Musik? Warst du schon mal auf einem Festival?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说没去过，但明年夏天一定要去露天音乐节",
+      "hint_en": "Say no, but next summer you really want to go to an open-air festival",
+      "de": "Nein, aber nächsten Sommer will ich unbedingt auf ein Open-Air-Festival."
+    }
+  ]
+}
