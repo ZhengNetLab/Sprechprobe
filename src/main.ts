@@ -24,6 +24,7 @@ import { settingsPage } from './pages/settings.ts';
 import * as player from './player.ts';
 import { h } from './dom.ts';
 import { setLanguage } from './i18n.ts';
+import { countView } from './analytics.ts';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
 const settings = loadSettings();
@@ -95,6 +96,7 @@ function showPage(page: HTMLElement): void {
 async function render(): Promise<void> {
   const mine = ++renderCount;
   const route = location.hash.replace(/^#/, '') || '/';
+  countView(route);
   player.stop();
   openRadio?.remove();
   openRadio = null;
