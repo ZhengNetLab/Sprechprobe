@@ -6,7 +6,7 @@
 // nothing is sent while GOATCOUNTER_CODE is empty.
 
 /** The site code from goatcounter.com: the "xyz" in https://xyz.goatcounter.com. */
-const GOATCOUNTER_CODE: string = 'xinecon';
+const GOATCOUNTER_CODE: string = 'sprechprobe';
 
 const enabled =
   GOATCOUNTER_CODE !== '' && import.meta.env.PROD && location.hostname === 'zhengnetlab.github.io';
