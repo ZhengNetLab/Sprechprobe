@@ -1,0 +1,50 @@
+{
+  "id": "nw-a2-ausflug",
+  "title": "餐馆 · 旅行回来",
+  "title_en": "Restaurant · Back from a trip",
+  "context_zh": "你是 Inge，旅行回来又到 Max 和 Tarek 的餐馆。（Nicos Weg A2 第 38 集）",
+  "context_en": "You're Inge, back from your trip and at Max and Tarek's restaurant again. (Nicos Weg A2, episode 38)",
+  "focus_zh": "点菜偏好、评价旅行",
+  "focus_en": "Saying what you'd like to eat and rating a trip",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Tarek",
+      "de": "Was hättest du denn gern?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说今天不想吃肉",
+      "hint_en": "Say you don't want to eat meat today",
+      "de": "Ich möchte heute kein Fleisch essen."
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Sag mal, wie war eigentlich dein Ausflug?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说一般，没组织好，天气也差",
+      "hint_en": "Say so-so; it was disorganised and the weather was bad",
+      "de": "Na ja. Es war unorganisiert und das Wetter war schlecht."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说不过还是挺喜欢的",
+      "hint_en": "Say you still enjoyed it though",
+      "de": "Es hat mir aber trotzdem gut gefallen."
+    },
+    {
+      "role": "other",
+      "speaker": "Max",
+      "de": "Hast du jemanden kennengelernt?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说团里其他人只聊病",
+      "hint_en": "Say the others in the group only talked about illnesses",
+      "de": "Die anderen in der Gruppe haben sich nur über Krankheiten unterhalten."
+    }
+  ]
+}

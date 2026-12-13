@@ -1,0 +1,50 @@
+{
+  "id": "nw-a2-rechnung",
+  "title": "小酒馆 · 替他付账",
+  "title_en": "Pub · Paying for him",
+  "context_zh": "你是 Inge。Jacques 说要请客，结果钱包落在了酒店。（Nicos Weg A2 第 36 集）",
+  "context_en": "You're Inge. Jacques insists on paying, then realises he left his wallet at the hotel. (Nicos Weg A2, episode 36)",
+  "focus_zh": "问经历、替人付账、开玩笑",
+  "focus_en": "Asking about someone's career, paying for them, teasing",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "问他为什么现在开餐厅",
+      "hint_en": "Ask why he now owns restaurants",
+      "de": "Warum sind Sie jetzt Restaurantbesitzer?"
+    },
+    {
+      "role": "other",
+      "speaker": "Jacques",
+      "de": "Irgendwann wollte ich nicht mehr kritisieren. Ich wollte es besser machen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说听起来真有意思",
+      "hint_en": "Say that sounds really exciting",
+      "de": "Das klingt wirklich spannend."
+    },
+    {
+      "role": "other",
+      "speaker": "Jacques",
+      "de": "Mein Portemonnaie … Ich habe es im Hotel vergessen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说没事，你来付",
+      "hint_en": "Say no problem, you'll take care of it",
+      "de": "Kein Problem, ich übernehme das."
+    },
+    {
+      "role": "other",
+      "speaker": "Jacques",
+      "de": "Das ist mir sehr peinlich! Ich gebe Ihnen das Geld natürlich zurück."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说他打赌输了，忘了吗",
+      "hint_en": "Say he lost the bet, has he forgotten",
+      "de": "Sie haben die Wette verloren. Schon vergessen?"
+    }
+  ]
+}

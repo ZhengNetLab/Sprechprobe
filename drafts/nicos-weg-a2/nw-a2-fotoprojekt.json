@@ -1,0 +1,44 @@
+{
+  "id": "nw-a2-fotoprojekt",
+  "title": "WG · 答应参加摄影项目",
+  "title_en": "WG · Agreeing to join a photo project",
+  "context_zh": "你是 Lisa，Nico 搬进 WG，Sebastian 说他和 Nico 去搬家具，但有个条件。（Nicos Weg A2 第 21 集）",
+  "context_en": "You're Lisa. Nico is moving into the WG, and Sebastian offers to carry the furniture, on one condition. (Nicos Weg A2, episode 21)",
+  "focus_zh": "问条件、提要求、答应",
+  "focus_en": "Asking about a condition, adding a wish, agreeing",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Sebastian",
+      "de": "Nico und ich tragen die Möbel. Aber nur unter einer Bedingung."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问什么条件",
+      "hint_en": "Ask what condition",
+      "de": "Welche Bedingung?"
+    },
+    {
+      "role": "other",
+      "speaker": "Sebastian",
+      "de": "Du machst bei meinem Fotoprojekt mit. Ich möchte deutsche Redewendungen mit Fotos darstellen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问照片能不能也用在你的语言练习里",
+      "hint_en": "Ask if you can also use the photos for your language exercises",
+      "de": "Kann ich die Fotos auch für meine Sprachübungen benutzen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Sebastian",
+      "de": "Klar! Also bist du dabei?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说现在空闲时间够，很期待",
+      "hint_en": "Say you have enough free time right now and you're looking forward to it",
+      "de": "Im Moment habe ich genug Freizeit. Ich freue mich drauf!"
+    }
+  ]
+}

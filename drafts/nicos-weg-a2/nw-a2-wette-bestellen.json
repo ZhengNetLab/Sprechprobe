@@ -1,0 +1,61 @@
+{
+  "id": "nw-a2-wette-bestellen",
+  "title": "小酒馆 · 打赌和点菜",
+  "title_en": "Pub · A bet and ordering",
+  "context_zh": "你是 Inge，Jacques 说德国人总点一样的菜，你不服气。（Nicos Weg A2 第 34 集）",
+  "context_en": "You're Inge. Jacques claims Germans always order the same thing, and you disagree. (Nicos Weg A2, episode 34)",
+  "focus_zh": "反驳、打赌、点菜",
+  "focus_en": "Disagreeing, making a bet, ordering",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jacques",
+      "de": "Deutsche essen doch sowieso immer das Gleiche."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说胡说八道",
+      "hint_en": "Say what nonsense",
+      "de": "Ach, so ein Quatsch."
+    },
+    {
+      "role": "other",
+      "speaker": "Jacques",
+      "de": "Die Frau da drüben nimmt sicher wieder die Tomatensuppe."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说你打赌她会点别的",
+      "hint_en": "Say you bet she'll order something else",
+      "de": "Ich wette, die Frau bestellt etwas anderes."
+    },
+    {
+      "role": "other",
+      "speaker": "Jacques",
+      "de": "Wenn Sie verlieren, müssen Sie sich noch einmal mit mir treffen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "说成交",
+      "hint_en": "Say agreed",
+      "de": "Einverstanden."
+    },
+    {
+      "role": "other",
+      "speaker": "Kellnerin",
+      "de": "Was darf ich Ihnen bringen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "点猪肝配土豆泥，要小份",
+      "hint_en": "Order the pork liver with mashed potatoes, a small portion",
+      "de": "Ich nehme die Schweineleber mit Kartoffelpüree. Bitte eine kleine Portion."
+    },
+    {
+      "role": "me",
+      "hint_zh": "再要一杯水",
+      "hint_en": "Ask for a glass of water too",
+      "de": "Und noch ein Glas Wasser, bitte."
+    }
+  ]
+}
