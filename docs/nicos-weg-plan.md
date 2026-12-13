@@ -93,3 +93,9 @@ Scenes adapted from DW's Nicos Weg course. Each lesson's dialogue (Manuskript) i
 | 18 Eine neue Heimat | 75 Anders als zu Hause | nw-a1-unterschiede | 已入库 |
 | 18 Eine neue Heimat | 76 Ich träume von … | nw-a1-traum | 已入库 |
 | Abschlusstest | 77 Abschlusstest A1 | — | 跳过 |
+
+## A2 (project `nicos-weg-a2`, ids `nw-a2-*`)
+
+Lessons 1–76 drafted as 70 scenes (Dec 13). Lines are condensed and reworded; greetings, filler and repeats dropped.
+Skipped: 31 (text messages), 57 (song), 59 and 60 (argument / reminiscing, overlaps earlier scenes), 70 (phone monologue), 72 (football commentary), 76 (cliffhanger), 77 (final test).
+Audio estimate: about 32,300 characters (both "me" voices), about 14,200 credits.
