@@ -6,6 +6,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Scene } from '../src/scene.ts';
+import { lineText } from '../src/scene.ts';
 import { loadDrafts, loadProjects } from './lib/projects.ts';
 
 const root = join(import.meta.dirname, '..');
@@ -24,7 +25,7 @@ function sceneBlock(scene: Scene, draft: boolean): string[] {
     `${scene.title_en} — ${scene.focus_en}`,
     '',
   ];
-  for (const l of scene.lines) if (l.role === 'me') out.push(`- ${l.de}`);
+  for (const l of scene.lines) if (l.role === 'me') out.push(`- ${lineText(l)}`);
   out.push('');
   return out;
 }

@@ -52,6 +52,8 @@ export function buildContent(root: string): BuiltContent {
       title_en: p.meta.title_en,
       description: p.meta.description ?? '',
       description_en: p.meta.description_en ?? '',
+      // Only non-German projects carry it, so German projects keep their version hash.
+      ...(p.meta.language && p.meta.language !== 'de' ? { language: p.meta.language } : {}),
       scenes: p.scenes,
       audio: audioMap,
     };

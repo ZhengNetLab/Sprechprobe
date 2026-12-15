@@ -7,7 +7,7 @@
 // `version` is a hash of the project's data: when it changes, sync downloads
 // the project again. Audio files never change (their name is a content hash),
 // so sync only fetches the ones the phone doesn't have yet.
-import type { Scene } from './scene.ts';
+import type { ContentLanguage, Scene } from './scene.ts';
 import type { ManifestLine, MyVoice } from './audio.ts';
 
 export interface CatalogEntry {
@@ -35,6 +35,8 @@ export interface ProjectData {
   title_en?: string;
   description: string;
   description_en?: string;
+  /** The language practised; missing means German. */
+  language?: ContentLanguage;
   version: string;
   scenes: Scene[];
   /** Per scene id: one entry per line, same order as scene.lines. */

@@ -1,7 +1,7 @@
 // Reads and checks everything under projects/ and private/projects/. Shared
 // by the validate and audio scripts and by the build (vite.config.ts).
 //
-//   projects/<project-id>/project.json      { title, title_en, description?, description_en?, order? }
+//   projects/<project-id>/project.json      { title, title_en, description?, description_en?, order?, language? }
 //   projects/<project-id>/scenes/<id>.json  one scene per file (spec §6)
 //
 // private/ has the same layout (private/projects/, private/audio/) for
@@ -13,8 +13,8 @@
 // phone is stored per scene id.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { validateScene } from '../../src/scene.ts';
-import type { Scene } from '../../src/scene.ts';
+import { CONTENT_LANGUAGES, sceneLanguage, validateScene } from '../../src/scene.ts';
+import type { ContentLanguage, Scene } from '../../src/scene.ts';
 
 export interface ProjectMeta {
   /** Chinese title and description; English in the _en fields (spec §6). */
@@ -24,7 +24,12 @@ export interface ProjectMeta {
   description_en?: string;
   /** Position in the library; lower comes first. */
   order?: number;
+  /** Language the learner practises; lines carry their text under this key. Default "de". */
+  language?: ContentLanguage;
 }
+
+/** A project's language, "de" unless project.json says otherwise. */
+export const projectLanguage = (meta: ProjectMeta): ContentLanguage => meta.language ?? 'de';
 
 export interface LoadedProject {
   id: string;
@@ -35,7 +40,7 @@ export interface LoadedProject {
 }
 
 const ID_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
-const KNOWN_META_KEYS = new Set(['title', 'title_en', 'description', 'description_en', 'order']);
+const KNOWN_META_KEYS = new Set(['title', 'title_en', 'description', 'description_en', 'order', 'language']);
 
 /** The repo root plus private/ when it exists. Each has projects/ and audio/. */
 export function contentBases(root: string): { base: string; label: string }[] {
@@ -71,6 +76,9 @@ function checkMeta(data: unknown, label: string, errors: string[]): data is Proj
   }
   if (('description' in m) !== ('description_en' in m)) errors.push(`${label}: description and description_en go together`);
   if ('order' in m && typeof m.order !== 'number') errors.push(`${label}: order must be a number`);
+  if ('language' in m && !CONTENT_LANGUAGES.includes(m.language as ContentLanguage)) {
+    errors.push(`${label}: language must be one of ${CONTENT_LANGUAGES.join(', ')}`);
+  }
   return errors.length === before;
 }
 
@@ -117,6 +125,10 @@ export function loadProjects(root: string): { projects: LoadedProject[]; errors:
       if (problems.length > 0) continue;
       const scene = data as Scene;
       if (file !== `${scene.id}.json`) errors.push(`${where}: file should be named ${scene.id}.json`);
+      const language = projectLanguage(meta);
+      if (sceneLanguage(scene) !== language) {
+        errors.push(`${where}: the project's language is "${language}", so each line's text goes under "${language}"`);
+      }
       const owner = sceneOwner.get(scene.id);
       if (owner) errors.push(`${where}: scene id "${scene.id}" is also used by ${owner} (ids must be unique across all projects)`);
       else sceneOwner.set(scene.id, where);

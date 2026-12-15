@@ -5,17 +5,25 @@
 
 export type Role = 'me' | 'other';
 
-export interface MyLine {
+/** The language learners practise in a scene. Each line holds its text under this key. */
+export type ContentLanguage = 'de' | 'en';
+export const CONTENT_LANGUAGES: readonly ContentLanguage[] = ['de', 'en'];
+
+/** A line's text is under `de` (German projects) or `en` (English projects), never both. */
+interface LineText {
+  de?: string;
+  en?: string;
+}
+
+export interface MyLine extends LineText {
   role: 'me';
-  de: string;
   /** What to say, as a cue in the learner's language. hint_zh and hint_en come as a pair. */
   hint_zh?: string;
   hint_en?: string;
 }
 
-export interface OtherLine {
+export interface OtherLine extends LineText {
   role: 'other';
-  de: string;
   speaker?: string;
 }
 
@@ -41,7 +49,17 @@ export const SOFT_MAX_MY_LINES = 5;
 export const SOFT_MAX_WORDS = 12;
 const ID_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const KNOWN_SCENE_KEYS = new Set(['id', 'title', 'title_en', 'context_zh', 'context_en', 'focus_zh', 'focus_en', 'lines']);
-const KNOWN_LINE_KEYS = new Set(['role', 'de', 'speaker', 'hint_zh', 'hint_en']);
+const KNOWN_LINE_KEYS = new Set(['role', 'de', 'en', 'speaker', 'hint_zh', 'hint_en']);
+
+/** What is said in a line, in the scene's language. */
+export function lineText(line: Line): string {
+  return line.de ?? line.en ?? '';
+}
+
+/** The language of a (valid) scene: all its lines use the same key. */
+export function sceneLanguage(scene: Scene): ContentLanguage {
+  return scene.lines[0]?.en !== undefined ? 'en' : 'de';
+}
 
 function isNonEmptyString(v: unknown): v is string {
   return typeof v === 'string' && v.trim().length > 0;
@@ -70,6 +88,7 @@ export function validateScene(data: unknown): string[] {
   }
 
   let myLines = 0;
+  const languages = new Set<string>();
   s.lines.forEach((raw: unknown, i: number) => {
     const at = `lines[${i}]`;
     if (typeof raw !== 'object' || raw === null) {
@@ -89,28 +108,34 @@ export function validateScene(data: unknown): string[] {
     } else {
       errors.push(`${at} role must be "me" or "other"`);
     }
-    if (!isNonEmptyString(line.de)) errors.push(`${at} de must not be empty`);
+    const keys = CONTENT_LANGUAGES.filter((k) => k in line);
+    if (keys.length !== 1) errors.push(`${at} needs the line's text in exactly one of: ${CONTENT_LANGUAGES.join(', ')}`);
+    for (const k of keys) {
+      languages.add(k);
+      if (!isNonEmptyString(line[k])) errors.push(`${at} ${k} must not be empty`);
+    }
     for (const key of ['speaker', 'hint_zh', 'hint_en']) {
       if (key in line && !isNonEmptyString(line[key])) errors.push(`${at} ${key} must not be an empty string`);
     }
   });
 
   if (myLines === 0) errors.push('a scene needs at least one line with role "me"');
+  if (languages.size > 1) errors.push(`all lines must be in one language, found ${[...languages].join(' and ')}`);
 
   return errors;
 }
 
 /** Lowercase, punctuation removed, single spaces: used to compare my lines. */
-export function normalizeLine(de: string): string {
-  return de
+export function normalizeLine(text: string): string {
+  return text
     .toLowerCase()
     .replace(/['’]/g, '')
     .replace(/[^\p{L}\p{N}]+/gu, ' ')
     .trim();
 }
 
-export function wordCount(de: string): number {
-  const n = normalizeLine(de);
+export function wordCount(text: string): number {
+  const n = normalizeLine(text);
   return n ? n.split(' ').length : 0;
 }
 
@@ -123,8 +148,8 @@ export function sceneWarnings(scene: Scene): string[] {
   }
   scene.lines.forEach((line, i) => {
     if (line.role !== 'me') return;
-    const words = wordCount(line.de);
-    if (words > SOFT_MAX_WORDS) warnings.push(`lines[${i}] has ${words} words; aim for at most ${SOFT_MAX_WORDS}: "${line.de}"`);
+    const words = wordCount(lineText(line));
+    if (words > SOFT_MAX_WORDS) warnings.push(`lines[${i}] has ${words} words; aim for at most ${SOFT_MAX_WORDS}: "${lineText(line)}"`);
   });
   return warnings;
 }

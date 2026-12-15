@@ -2,7 +2,7 @@
 // warnings for near-duplicates, long scenes and lines, and repeated focus_zh.
 // Used by scripts/validate.ts.
 import type { Scene } from '../../src/scene.ts';
-import { normalizeLine, sceneWarnings } from '../../src/scene.ts';
+import { lineText, normalizeLine, sceneLanguage, sceneWarnings } from '../../src/scene.ts';
 import { unlistedAbbreviations } from './pronunciation.ts';
 
 export interface CheckedScene {
@@ -67,8 +67,10 @@ export function checkAll(entries: CheckedScene[]): { errors: string[]; warnings:
   for (const e of entries) for (const w of sceneWarnings(e.scene)) warnings.push(`${e.where}: ${w}`);
 
   for (const e of entries) {
+    // pronunciation.json holds German readings; English TTS reads abbreviations fine.
+    if (sceneLanguage(e.scene) !== 'de') continue;
     for (const line of e.scene.lines) {
-      for (const w of unlistedAbbreviations(line.de)) {
+      for (const w of unlistedAbbreviations(lineText(line))) {
         warnings.push(`${e.where}: abbreviation "${w}" has no reading in scripts/pronunciation.json, so TTS may spell it out in English`);
       }
     }
@@ -85,13 +87,16 @@ export function checkAll(entries: CheckedScene[]): { errors: string[]; warnings:
   // My lines: exact duplicates (after normalizing) are errors, near ones warnings.
   const mine = entries.flatMap((e) =>
     e.scene.lines.flatMap((l, i) =>
-      l.role === 'me' ? [{ at: `${e.where} lines[${i}]`, de: l.de, norm: normalizeLine(l.de) }] : [],
+      l.role === 'me'
+        ? [{ at: `${e.where} lines[${i}]`, de: lineText(l), norm: normalizeLine(lineText(l)), lang: sceneLanguage(e.scene) }]
+        : [],
     ),
   );
   for (let i = 0; i < mine.length; i++) {
     for (let j = 0; j < i; j++) {
       const a = mine[i];
       const b = mine[j];
+      if (a.lang !== b.lang) continue;
       if (a.norm === b.norm) {
         errors.push(`${a.at}: my line duplicates ${b.at}: "${a.de}"`);
         continue;
