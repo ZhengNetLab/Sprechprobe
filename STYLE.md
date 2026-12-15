@@ -48,6 +48,12 @@ Follow this guide when writing new scenes or editing existing ones. The data for
 - Use technical terms the way the industry does, such as Causal Inference in English.
 - Write German abbreviations (VWL, BWL, WG…) as usual, but add the German reading to `scripts/pronunciation.json`, or TTS may read them as English letters.
 
+## English projects
+
+- Lines go under `en`. My lines follow the same rules: short, common, natural spoken English, no repeats within English projects.
+- `hint_en` is shown in the English interface, so it must give the intent without using the answer's key words.
+- Gemini voices: female roles go in `speakers` in `scripts/voices-en.json`; male roles use `other_default`. A delivery note per speaker can go in `styles`.
+
 ## Review checklist
 
 1. Would a native speaker say this in this situation?

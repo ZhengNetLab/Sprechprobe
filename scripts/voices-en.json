@@ -1,0 +1,25 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "output_format": "mp3_24000_64",
+  "voices": {
+    "Iapetus": "Iapetus",
+    "Erinome": "Erinome",
+    "Sadaltager": "Sadaltager",
+    "Sulafat": "Sulafat",
+    "Charon": "Charon",
+    "Kore": "Kore"
+  },
+  "me": {
+    "male": "Iapetus",
+    "female": "Erinome"
+  },
+  "other_default": "Sadaltager",
+  "speakers": {
+    "Recruiter": "Sulafat",
+    "Hiring Manager": "Kore"
+  },
+  "styles": {
+    "me": "a job candidate in an interview, calm, clear and confident, natural conversational pace"
+  }
+}

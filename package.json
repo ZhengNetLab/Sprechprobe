@@ -17,6 +17,7 @@
     "preview": "vite preview"
   },
   "devDependencies": {
+    "@breezystack/lamejs": "1.2.7",
     "@resvg/resvg-js": "2.6.2",
     "@types/node": "^26.6.11",
     "typescript": "^7.0.2",

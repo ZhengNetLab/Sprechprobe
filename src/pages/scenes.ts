@@ -1,6 +1,7 @@
 // Scene list (spec §9): every scene with where it stands in the schedule.
 // Tap a scene to see its script; tap a line to hear it.
 import type { Scene } from '../scene.ts';
+import { lineText, sceneLanguage } from '../scene.ts';
 import type { ProjectData } from '../project.ts';
 import type { Scheduler, SceneStatus } from '../scheduler.ts';
 import { dayStart } from '../scheduler.ts';
@@ -41,8 +42,8 @@ function scriptView(project: ProjectData, scene: Scene, settings: Settings): HTM
   scene.lines.forEach((line, i) => {
     const who = line.role === 'me' ? msg('me') : (line.speaker ?? msg('other'));
     const audio = lineAudio(project, scene.id, i, settings.myVoice);
-    const text = h('span', 'script-de', line.de);
-    text.lang = 'de';
+    const text = h('span', 'script-de', lineText(line));
+    text.lang = sceneLanguage(scene);
     const item = h(
       'li',
       `script-line script-${line.role}`,

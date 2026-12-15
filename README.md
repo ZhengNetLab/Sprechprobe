@@ -20,6 +20,7 @@ src/                                 app code (Vite + TypeScript, no framework)
 ```
 
 - `private/` has the same layout as the repository root. The dev server, `npm run validate`, `npm run audio` and a local `npm run build` include it; GitHub never sees it, so the published site only has the public projects. The job-search project (`bewerbung`) lives there. Back up `private/` yourself: it is not in git.
+- A project practises German unless its `project.json` says `"language": "en"`. In an English project, each line's text goes under `en` instead of `de`; validation checks that the two match. English audio comes from Gemini TTS (voices in `scripts/voices-en.json`, key `GEMINI_API_KEY` in `.env`); German audio comes from ElevenLabs (`scripts/voices.json`, `ELEVEN_API_KEY`). Duplicate-line checks only compare lines in the same language.
 - Project ids (folder names) and scene ids use only lowercase letters, digits and hyphens.
 - Scene ids must be unique **across all projects**, because learning progress on the phone is stored by scene id.
 - To add a project, create `projects/<id>/project.json` and a `scenes/` folder.
@@ -35,7 +36,8 @@ npm install          install dependencies
 npm run dev          local dev server
 npm run validate     validate all projects and scenes (add -- --with-drafts to include drafts)
 npm run index        generate the phrase index docs/phrase-index.md (add -- --with-drafts to include drafts)
-npm run audio        generate TTS audio for new lines (ElevenLabs; voices in scripts/voices.json)
+npm run audio        generate TTS audio for new lines (German: ElevenLabs, scripts/voices.json; English: Gemini, scripts/voices-en.json)
+                     add -- --scenes=id1,id2 to only generate those scenes; stops when a daily quota runs out, run again later
 npm run audio:prune  same, and delete audio that's no longer used
 npm run build        validate + type check + bundle into dist/ (including content/ and sw.js for offline use)
 npm run preview      preview the build locally (same path as production: /Sprechprobe/)

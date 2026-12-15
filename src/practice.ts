@@ -10,6 +10,7 @@
 // Hold to talk: press and hold records, release sends, slide up cancels (§4.4).
 // Which scene comes next is decided by the FSRS scheduler (scheduler.ts).
 import type { Line, OtherLine, Scene } from './scene.ts';
+import { lineText, sceneLanguage } from './scene.ts';
 import type { ProjectData } from './project.ts';
 import { lineAudio } from './audio.ts';
 import * as player from './player.ts';
@@ -162,8 +163,8 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     const audio = lineAudio(project, scene.id, i, settings.myVoice);
     const duration = audio?.duration;
     const body = voiceBody(duration, 92 + Math.min(duration ?? 2, 12) * 8);
-    const transcript = h('div', 'transcript', line.de);
-    transcript.lang = 'de';
+    const transcript = h('div', 'transcript', lineText(line));
+    transcript.lang = sceneLanguage(scene);
     transcript.hidden = true;
     const bubble = h('div', 'bubble bubble-other', body);
     const speaker = line.speaker;
@@ -185,8 +186,8 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
   /** Adds the standard-answer bubble; returns a function that plays it. */
   function addAnswer(i: number, line: Line): () => Promise<player.PlayResult> {
     const audio = lineAudio(project, scene.id, i, settings.myVoice);
-    const text = h('div', 'answer-text', line.de);
-    text.lang = 'de';
+    const text = h('div', 'answer-text', lineText(line));
+    text.lang = sceneLanguage(scene);
     const bubble = h(
       'div',
       'bubble bubble-answer',
