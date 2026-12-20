@@ -54,5 +54,7 @@ The app itself is cached for offline use by a service worker, and Sync also chec
 Pushing to main triggers GitHub Actions, which builds the app and publishes it to GitHub Pages:
 https://zhengnetlab.github.io/Sprechprobe/
 
+Visitor statistics: [GoatCounter](https://www.goatcounter.com) (no cookies, no personal data). The site code is `GOATCOUNTER_CODE` in `src/analytics.ts`; while it is empty nothing is counted. Only the published site counts, and each screen counts under its route (e.g. `/p/nicos-weg-a1`).
+
 TTS doesn't run in CI. Generate audio for new lines locally with `npm run audio` and commit the mp3s along with them (the build fails if audio is missing).
 The app icon (a sound wave) comes from `scripts/icon.svg`. After editing it, run `node scripts/make-icons.ts` to regenerate the PNGs in public/icons/.
