@@ -6,7 +6,7 @@ import type { Language } from './i18n.ts';
 
 export interface Settings {
   language: Language;
-  /** Which voice reads my lines: male = Brian, female = Alice (scripts/voices.json). */
+  /** Which voice reads my lines: male or female. */
   myVoice: MyVoice;
   /** Play the other side's message once when it arrives (spec §4.2). */
   autoPlayOther: boolean;

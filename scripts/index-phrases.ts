@@ -1,5 +1,5 @@
 // Writes docs/phrase-index.md: every scene with its focus and all my lines,
-// to check new scenes against before writing them (STYLE.md).
+// to check new scenes against before writing them.
 // Generated file, not committed.
 // Run: npm run index                    projects/ only
 //      npm run index -- --with-drafts   also drafts/

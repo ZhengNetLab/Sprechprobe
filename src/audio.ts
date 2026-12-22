@@ -1,5 +1,5 @@
 // Audio lookup for scene lines. audio/manifest.json (written by
-// scripts/generate-audio.ts) lists, per scene id, one entry per line in the
+// private/tools/generate-audio.ts) lists, per scene id, one entry per line in the
 // same order as scene.lines; the build copies each project's part of it into
 // that project's data file. My lines have one entry per voice variant
 // (male / female), other lines a single entry.

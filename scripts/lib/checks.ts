@@ -67,11 +67,11 @@ export function checkAll(entries: CheckedScene[]): { errors: string[]; warnings:
   for (const e of entries) for (const w of sceneWarnings(e.scene)) warnings.push(`${e.where}: ${w}`);
 
   for (const e of entries) {
-    // pronunciation.json holds German readings; English TTS reads abbreviations fine.
+    // Only German projects use the pronunciation dictionary.
     if (sceneLanguage(e.scene) !== 'de') continue;
     for (const line of e.scene.lines) {
       for (const w of unlistedAbbreviations(lineText(line))) {
-        warnings.push(`${e.where}: abbreviation "${w}" has no reading in scripts/pronunciation.json, so TTS may spell it out in English`);
+        warnings.push(`${e.where}: abbreviation "${w}" has no entry in the pronunciation dictionary`);
       }
     }
   }

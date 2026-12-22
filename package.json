@@ -10,8 +10,8 @@
     "dev": "vite",
     "validate": "node scripts/validate.ts",
     "index": "node scripts/index-phrases.ts",
-    "audio": "node scripts/generate-audio.ts",
-    "audio:prune": "node scripts/generate-audio.ts --prune",
+    "audio": "node private/tools/generate-audio.ts",
+    "audio:prune": "node private/tools/generate-audio.ts --prune",
     "typecheck": "tsc --noEmit",
     "build": "npm run validate && npm run typecheck && vite build",
     "preview": "vite preview"
