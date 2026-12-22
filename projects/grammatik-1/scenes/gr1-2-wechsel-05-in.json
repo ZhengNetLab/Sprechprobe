@@ -1,0 +1,44 @@
+{
+  "id": "gr1-2-wechsel-05-in",
+  "title": "Freizeit · 这几天的安排",
+  "title_en": "Freizeit · Plans for the next few days",
+  "context_zh": "你今晚去看电影，明天全天在办公室，周六去蒸桑拿。朋友想约你。",
+  "context_en": "You're seeing a film tonight, working at the office all day tomorrow and going to the sauna on Saturday. A friend wants to meet up.",
+  "focus_zh": "in：去里面、在里面",
+  "focus_en": "in: going in vs. being in",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Hast du heute Abend schon was vor?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "去看电影，叫他一起",
+      "hint_en": "You're seeing a film. Ask him along",
+      "de": "Ja, ich gehe ins Kino. Kommst du mit?"
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Heute kann ich nicht. Vielleicht morgen Mittag?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "不太行，全天在办公室",
+      "hint_en": "Difficult, you're at the office all day",
+      "de": "Schwierig, morgen bin ich den ganzen Tag im Büro."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Und am Samstag?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "去蒸桑拿，再叫他一次",
+      "hint_en": "Sauna. Invite him again",
+      "de": "Da gehe ich in die Sauna, komm doch mit!"
+    }
+  ]
+}

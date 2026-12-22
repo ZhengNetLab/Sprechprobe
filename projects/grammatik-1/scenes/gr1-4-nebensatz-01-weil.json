@@ -1,0 +1,44 @@
+{
+  "id": "gr1-4-nebensatz-01-weil",
+  "title": "Kennenlernen · 为什么学德语",
+  "title_en": "Kennenlernen · Why you're learning German",
+  "context_zh": "你住在慕尼黑，用英语也能过，但很多话听不懂。晚上没时间，所以没报班。新认识的朋友问你为什么学德语。",
+  "context_en": "You live in Munich and get by in English, but miss a lot. You're too busy in the evenings for a course. A new friend asks why you're learning German.",
+  "focus_zh": "weil 后面动词放最后",
+  "focus_en": "weil sends the verb to the end",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Warum lernst du eigentlich Deutsch?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "因为住在慕尼黑",
+      "hint_en": "Because Munich is home now",
+      "de": "Weil ich hier in München lebe."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Kommst du mit Englisch nicht auch durch?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "能，但很多听不懂，很烦",
+      "hint_en": "Yes, but missing so much is annoying",
+      "de": "Doch, aber das nervt, weil ich vieles nicht verstehe."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Und warum machst du keinen Kurs?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "晚上一般没空",
+      "hint_en": "You're usually too busy in the evenings",
+      "de": "Weil ich abends meistens keine Zeit habe."
+    }
+  ]
+}

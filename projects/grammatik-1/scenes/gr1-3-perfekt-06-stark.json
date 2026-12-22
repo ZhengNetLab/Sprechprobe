@@ -1,0 +1,44 @@
+{
+  "id": "gr1-3-perfekt-06-stark",
+  "title": "Party · 昨晚的聚会",
+  "title_en": "Party · Last night's party",
+  "context_zh": "你昨晚参加聚会，认识了不少人，只吃了蛋糕，最后还帮忙收拾，两点才走。",
+  "context_en": "At last night's party you met a lot of people, ate nothing but cake, stayed to help clear up and left at two.",
+  "focus_zh": "不规则动词的过去分词",
+  "focus_en": "Irregular past participles",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Und, wie war die Party gestern?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "很棒，遇到很多友善的人",
+      "hint_en": "Great, lots of nice people",
+      "de": "Super, ich habe viele nette Leute getroffen."
+    },
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Und wie war das Essen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "不知道，只吃了蛋糕",
+      "hint_en": "No idea, you only had cake",
+      "de": "Keine Ahnung, ich habe nur Kuchen gegessen."
+    },
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Typisch! Warst du lange da?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "到两点，还帮忙收拾",
+      "hint_en": "Until two. You helped clear up",
+      "de": "Bis zwei. Ich habe noch beim Aufräumen geholfen."
+    }
+  ]
+}

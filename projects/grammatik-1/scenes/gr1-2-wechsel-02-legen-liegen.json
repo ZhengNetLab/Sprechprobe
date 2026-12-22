@@ -1,0 +1,55 @@
+{
+  "id": "gr1-2-wechsel-02-legen-liegen",
+  "title": "WG · 找钥匙",
+  "title_en": "WG · Lost keys",
+  "context_zh": "室友又找不到钥匙和手机了。你记得钥匙在厨房桌上，可能被报纸盖住了；手机在她外套里。",
+  "context_en": "Your flatmate has lost her keys and phone again. You remember the keys on the kitchen table, maybe covered by the newspaper. Her phone is in her jacket.",
+  "focus_zh": "legen、liegen 和 stecken",
+  "focus_en": "legen, liegen and stecken",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Hast du meinen Schlüssel gesehen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "在厨房桌上",
+      "hint_en": "Kitchen table",
+      "de": "Ja, der liegt auf dem Küchentisch."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Nein, da ist nur die Zeitung."
+    },
+    {
+      "role": "me",
+      "hint_zh": "肯定被报纸盖住了",
+      "hint_en": "It must be covered by the paper",
+      "de": "Dann liegt er bestimmt unter der Zeitung."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Stimmt! Und mein Handy?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "在她外套里",
+      "hint_en": "It's in her jacket",
+      "de": "Das steckt in deiner Jacke."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Ich verliere wirklich immer alles."
+    },
+    {
+      "role": "me",
+      "hint_zh": "建议钥匙固定放在五斗柜上",
+      "hint_en": "Suggest always putting the key on the chest of drawers",
+      "de": "Leg den Schlüssel doch immer auf die Kommode."
+    }
+  ]
+}

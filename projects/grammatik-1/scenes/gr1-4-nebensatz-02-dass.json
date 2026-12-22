@@ -1,0 +1,44 @@
+{
+  "id": "gr1-4-nebensatz-02-dass",
+  "title": "Wohnungssuche · 看完房以后",
+  "title_en": "Wohnungssuche · After the viewing",
+  "context_zh": "你和朋友刚看完一套房子。房子不错，但太贵，你还担心申请的人很多。",
+  "context_en": "You and a friend have just viewed a flat. It's nice but too expensive, and you're worried about the competition.",
+  "focus_zh": "dass：看法、担心",
+  "focus_en": "dass: opinions and worries",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Und, wie fandest du die Wohnung?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "不错，但觉得太贵",
+      "hint_en": "Nice, but too expensive, you think",
+      "de": "Schön, aber ich glaube, dass sie zu teuer ist."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Für die Lage ist das aber normal."
+    },
+    {
+      "role": "me",
+      "hint_zh": "知道这里房租高",
+      "hint_en": "You know rents are high here",
+      "de": "Ich weiß, dass die Mieten hier hoch sind."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Dann bewirb dich doch einfach!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "好，但怕申请的人太多",
+      "hint_en": "OK, but you fear there'll be lots of applicants",
+      "de": "Ja, aber ich fürchte, dass sich sehr viele bewerben."
+    }
+  ]
+}

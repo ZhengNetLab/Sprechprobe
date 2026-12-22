@@ -1,0 +1,44 @@
+{
+  "id": "gr1-7-praeposition-08-vor-von",
+  "title": "Reise · 第一次坐飞机",
+  "title_en": "Reise · Your first flight",
+  "context_zh": "你明天和 Lisa 飞去日本，这是你第一次坐飞机。你有点怕，但这趟旅行你盼了很久。Lisa 去过很多地方。",
+  "context_en": "You're flying to Japan with Lisa tomorrow. It's your first flight and you're a bit scared, but you've long dreamed of this trip. Lisa has travelled a lot.",
+  "focus_zh": "Angst vor、träumen、erzählen von",
+  "focus_en": "Angst vor, träumen von, erzählen von",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Morgen geht es los! Bist du aufgeregt?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "有点怕坐飞机",
+      "hint_en": "Yes, flying scares you a little",
+      "de": "Ja, ich habe ein bisschen Angst vor dem Flug."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Und trotzdem willst du so weit weg?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "当然，向往日本很久了",
+      "hint_en": "Of course, Japan is a long-held dream",
+      "de": "Natürlich, ich träume schon lange von Japan."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Was machen wir, wenn das Flugzeug wackelt?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "让她讲讲以前的旅行",
+      "hint_en": "She can tell you about her travels",
+      "de": "Dann erzählst du mir von deinen Reisen."
+    }
+  ]
+}

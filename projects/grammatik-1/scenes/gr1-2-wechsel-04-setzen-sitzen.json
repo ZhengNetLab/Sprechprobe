@@ -1,0 +1,44 @@
+{
+  "id": "gr1-2-wechsel-04-setzen-sitzen",
+  "title": "Geburtstag · 安排座位",
+  "title_en": "Geburtstag · Who sits where",
+  "context_zh": "你在家给奶奶过生日，客人到了，你来安排座位。",
+  "context_en": "You're hosting your grandma's birthday. The guests are arriving and you decide who sits where.",
+  "focus_zh": "setzen 和 sitzen",
+  "focus_en": "setzen vs. sitzen",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Wo ist denn noch Platz für mich?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "让她坐你旁边",
+      "hint_en": "Invite her to sit with you",
+      "de": "Setz dich doch neben mich!"
+    },
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Gern! Und wohin mit Jonas?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "让他坐在孩子们中间",
+      "hint_en": "Put him in the middle of the children",
+      "de": "Den setzen wir zwischen die Kinder."
+    },
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Der Arme! Und wo sind deine Eltern?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "已经坐在奶奶旁边了",
+      "hint_en": "Already seated beside your grandma",
+      "de": "Die sitzen schon neben meiner Oma."
+    }
+  ]
+}

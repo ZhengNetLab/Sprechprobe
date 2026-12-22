@@ -1,0 +1,44 @@
+{
+  "id": "gr1-1-dativ-09-mir-ist",
+  "title": "Büro · 身体不舒服",
+  "title_en": "Büro · Feeling unwell",
+  "context_zh": "你在办公室突然觉得恶心、发冷，同事看出来了。",
+  "context_en": "You suddenly feel sick and cold at the office, and a colleague notices.",
+  "focus_zh": "mir ist…、es geht mir…",
+  "focus_en": "mir ist… and es geht mir…",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Alles in Ordnung? Du bist ganz blass."
+    },
+    {
+      "role": "me",
+      "hint_zh": "有点恶心",
+      "hint_en": "You feel slightly sick",
+      "de": "Mir ist ein bisschen schlecht."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Hast du auch Fieber?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "不知道，但觉得很冷",
+      "hint_en": "Not sure, but you're freezing",
+      "de": "Keine Ahnung, aber mir ist total kalt."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Dann geh lieber nach Hause und ruh dich aus."
+    },
+    {
+      "role": "me",
+      "hint_zh": "同意，说明天应该会好",
+      "hint_en": "Agree, and sound hopeful about tomorrow",
+      "de": "Mache ich. Morgen geht es mir bestimmt besser."
+    }
+  ]
+}

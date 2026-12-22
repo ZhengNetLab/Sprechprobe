@@ -1,0 +1,44 @@
+{
+  "id": "gr1-4-nebensatz-09-perfekt",
+  "title": "Reklamation · 台灯是坏的",
+  "title_en": "Reklamation · A faulty lamp",
+  "context_zh": "你昨天买的台灯拆开就不亮。小票好像扔了，不过你是刷卡付的钱。",
+  "context_en": "The lamp you bought yesterday didn't work straight out of the box. You've probably thrown away the receipt, but you paid by card.",
+  "focus_zh": "从句里的 Perfekt",
+  "focus_en": "Perfekt inside a clause",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Verkäuferin",
+      "de": "Was stimmt denn mit der Lampe nicht?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "拆开时就不亮",
+      "hint_en": "It didn't work straight out of the box",
+      "de": "Sie ging schon nicht, als ich sie ausgepackt habe."
+    },
+    {
+      "role": "other",
+      "speaker": "Verkäuferin",
+      "de": "Haben Sie den Kassenbon noch?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "没有，好像扔了",
+      "hint_en": "No, you think it went in the bin",
+      "de": "Nein, ich glaube, dass ich ihn weggeworfen habe."
+    },
+    {
+      "role": "other",
+      "speaker": "Verkäuferin",
+      "de": "Ohne Bon ist das leider schwierig."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问刷卡记录有没有用",
+      "hint_en": "Ask if paying by card helps",
+      "de": "Hilft es, dass ich mit Karte bezahlt habe?"
+    }
+  ]
+}

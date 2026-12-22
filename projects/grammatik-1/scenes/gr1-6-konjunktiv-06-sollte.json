@@ -1,0 +1,44 @@
+{
+  "id": "gr1-6-konjunktiv-06-sollte",
+  "title": "Büro · 劝同事休息",
+  "title_en": "Büro · Telling a colleague to rest",
+  "context_zh": "同事头疼好几天了，还在赶报告。你劝她看医生、早点下班，还愿意帮她写完报告。",
+  "context_en": "A colleague has had a headache for days but is still working on a report. You suggest a doctor and an early finish, and offer to complete the report.",
+  "focus_zh": "solltest、könnte：建议和帮忙",
+  "focus_en": "solltest and könnte: advice and offers",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Kollegin",
+      "de": "Ich habe schon seit Tagen Kopfschmerzen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "建议看医生",
+      "hint_en": "Suggest seeing a doctor",
+      "de": "Du solltest mal zum Arzt gehen."
+    },
+    {
+      "role": "other",
+      "speaker": "Kollegin",
+      "de": "Dafür habe ich im Moment keine Zeit."
+    },
+    {
+      "role": "me",
+      "hint_zh": "至少早点下班",
+      "hint_en": "At least she could finish early",
+      "de": "Dann solltest du wenigstens früher Schluss machen."
+    },
+    {
+      "role": "other",
+      "speaker": "Kollegin",
+      "de": "Aber der Bericht muss heute noch fertig werden."
+    },
+    {
+      "role": "me",
+      "hint_zh": "主动帮她写完",
+      "hint_en": "Offer to finish it for her",
+      "de": "Den könnte ich für dich zu Ende schreiben."
+    }
+  ]
+}

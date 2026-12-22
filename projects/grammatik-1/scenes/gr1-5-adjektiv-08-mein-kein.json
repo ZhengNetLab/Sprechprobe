@@ -1,0 +1,55 @@
+{
+  "id": "gr1-5-adjektiv-08-mein-kein",
+  "title": "Fotos · 看家庭照片",
+  "title_en": "Fotos · Family pictures",
+  "context_zh": "你给 Lisa 看手机里的照片：妹妹、最好的老同学、妹妹的两个小儿子，后面是一家酒店的大房子。",
+  "context_en": "You're showing Lisa photos: your younger sister, your oldest school friend and your sister's two small sons, in front of a big hotel.",
+  "focus_zh": "mein、ihr、kein 后面的词尾",
+  "focus_en": "Endings after mein, ihr and kein",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Wer ist die Frau auf dem Foto?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "你的妹妹",
+      "hint_en": "Your sister, younger than you",
+      "de": "Das ist meine jüngere Schwester."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Und der Mann neben ihr?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "认识最久的老同学",
+      "hint_en": "Your oldest friend from school",
+      "de": "Das ist mein ältester Freund aus der Schule."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Und die Kinder da vorne? Sind das deine?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "不是，是妹妹的两个小儿子",
+      "hint_en": "No, your sister's two little boys",
+      "de": "Nein, das sind ihre beiden kleinen Söhne."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Süß! Und das große Haus dahinter ist eures?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "不是，可惜没有这么大的房子",
+      "hint_en": "No, sadly yours isn't that big",
+      "de": "Nein, wir haben leider kein so großes Haus."
+    }
+  ]
+}

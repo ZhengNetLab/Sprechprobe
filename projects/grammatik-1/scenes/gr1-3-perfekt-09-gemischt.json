@@ -1,0 +1,44 @@
+{
+  "id": "gr1-3-perfekt-09-gemischt",
+  "title": "Grillen · 忘了带木炭",
+  "title_en": "Grillen · No charcoal",
+  "context_zh": "朋友们在伊萨尔河边烤肉。你一路从地铁站跑来，带了蔬菜，却没想到要带木炭。",
+  "context_en": "Friends are having a barbecue by the Isar. You ran all the way from the U-Bahn and brought vegetables, but charcoal never crossed your mind.",
+  "focus_zh": "rennen、bringen、denken",
+  "focus_en": "rennen, bringen and denken",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Du bist ja ganz verschwitzt!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "从地铁站一路跑来",
+      "hint_en": "You ran all the way from the U-Bahn",
+      "de": "Ich bin von der U-Bahn bis hierher gerannt."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "So eilig war es doch nicht! Was ist in der Tüte?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "带了可以烤的蔬菜",
+      "hint_en": "Vegetables for the barbecue",
+      "de": "Ich habe Gemüse zum Grillen mitgebracht."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Super! Und die Kohle?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "糟糕，没想到",
+      "hint_en": "Oh no, it never crossed your mind",
+      "de": "Oh nein, daran habe ich nicht gedacht."
+    }
+  ]
+}

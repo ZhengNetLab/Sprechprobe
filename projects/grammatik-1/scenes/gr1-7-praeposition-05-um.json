@@ -1,0 +1,44 @@
+{
+  "id": "gr1-7-praeposition-05-um",
+  "title": "Nachbarn · 请邻居浇花",
+  "title_en": "Nachbarn · A favour from next door",
+  "context_zh": "你要出门两周，想请邻居 Huber 女士帮忙浇花。猫由你姐姐照顾。",
+  "context_en": "You're going away for two weeks and want Frau Huber to water your plants. Your sister is looking after the cat.",
+  "focus_zh": "bitten、es geht、sich kümmern um",
+  "focus_en": "bitten, es geht, sich kümmern um",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Frau Huber",
+      "de": "Guten Morgen! Wie geht es Ihnen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "很好，想请她帮个忙",
+      "hint_en": "Fine. You have a favour to ask",
+      "de": "Gut, danke! Darf ich Sie um einen Gefallen bitten?"
+    },
+    {
+      "role": "other",
+      "speaker": "Frau Huber",
+      "de": "Natürlich! Was gibt es denn?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "是植物的事，你要出门两周",
+      "hint_en": "It's the plants, you're away for two weeks",
+      "de": "Es geht um meine Pflanzen, ich bin zwei Wochen weg."
+    },
+    {
+      "role": "other",
+      "speaker": "Frau Huber",
+      "de": "Die gieße ich gern. Und Ihre Katze?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "猫由姐姐照顾",
+      "hint_en": "Your sister has that covered",
+      "de": "Um die kümmert sich meine Schwester."
+    }
+  ]
+}

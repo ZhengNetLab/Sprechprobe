@@ -1,0 +1,44 @@
+{
+  "id": "gr1-3-perfekt-02-regelmaessig",
+  "title": "Regentag · 在家待了一天",
+  "title_en": "Regentag · A day indoors",
+  "context_zh": "昨天下大雨。你在家学德语，下午和邻居打牌，后来一起做了饭。",
+  "context_en": "It poured yesterday. You stayed in and studied German, played cards with your neighbours in the afternoon and then cooked with them.",
+  "focus_zh": "规则动词的过去分词",
+  "focus_en": "Regular past participles",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Gestern hat es ja nur geregnet. Was hast du gemacht?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说学了一整天德语",
+      "hint_en": "Claim you studied German all day",
+      "de": "Ich habe den ganzen Tag Deutsch gelernt."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Den ganzen Tag? Wirklich?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "承认下午还打了牌",
+      "hint_en": "Admit to some cards in the afternoon",
+      "de": "Na gut, am Nachmittag habe ich auch Karten gespielt."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Ach so! Mit wem denn?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "和邻居，后来还一起做饭",
+      "hint_en": "The neighbours, and dinner together afterwards",
+      "de": "Mit meinen Nachbarn. Und danach haben wir zusammen gekocht."
+    }
+  ]
+}

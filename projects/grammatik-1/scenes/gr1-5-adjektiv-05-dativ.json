@@ -1,0 +1,44 @@
+{
+  "id": "gr1-5-adjektiv-05-dativ",
+  "title": "Bahnhof · 怎么认出我姐姐",
+  "title_en": "Bahnhof · Spotting your sister",
+  "context_zh": "Jonas 帮你去火车站接姐姐。她短头发，拖着红色大箱子，会在入口旁的小面包店前等。",
+  "context_en": "Jonas is meeting your sister at the station for you. She has short hair and a big red suitcase, and will wait by the small bakery at the entrance.",
+  "focus_zh": "第三格的词尾都是 -en",
+  "focus_en": "Dative endings: always -en",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Wie erkenne ich deine Schwester?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "拖着红色大箱子",
+      "hint_en": "Look for a big red suitcase",
+      "de": "Sie kommt mit einem großen roten Koffer."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Davon gibt es am Bahnhof aber viele."
+    },
+    {
+      "role": "me",
+      "hint_zh": "短头发的那位",
+      "hint_en": "She's the one with short hair",
+      "de": "Sie ist die Frau mit den kurzen Haaren."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Okay. Und wo treffe ich sie?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "入口旁的小面包店前",
+      "hint_en": "By the small bakery at the entrance",
+      "de": "Vor der kleinen Bäckerei am Eingang."
+    }
+  ]
+}

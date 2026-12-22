@@ -1,0 +1,44 @@
+{
+  "id": "gr1-6-konjunktiv-05-an-deiner-stelle",
+  "title": "Ratschlag · 邻居太吵",
+  "title_en": "Ratschlag · A noisy neighbour",
+  "context_zh": "Paula 的邻居每晚都很吵，她来向你诉苦。你给她出主意。",
+  "context_en": "Paula's neighbour is noisy every night, and she tells you about it. You give her some advice.",
+  "focus_zh": "an deiner Stelle：给建议",
+  "focus_en": "an deiner Stelle: giving advice",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Mein Nachbar hört jede Nacht laut Musik."
+    },
+    {
+      "role": "me",
+      "hint_zh": "换作是你，会找他谈谈",
+      "hint_en": "Say you'd have a word with him",
+      "de": "An deiner Stelle würde ich mal mit ihm reden."
+    },
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Das habe ich schon zweimal versucht."
+    },
+    {
+      "role": "me",
+      "hint_zh": "那就写信给房东",
+      "hint_en": "Next step: a letter to the landlord",
+      "de": "Dann würde ich dem Vermieter schreiben."
+    },
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Und wenn das auch nichts hilft?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "换作是你就搬走",
+      "hint_en": "You'd move out",
+      "de": "Also, ich würde dann ausziehen."
+    }
+  ]
+}

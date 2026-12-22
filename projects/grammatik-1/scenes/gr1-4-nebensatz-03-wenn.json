@@ -1,0 +1,44 @@
+{
+  "id": "gr1-4-nebensatz-03-wenn",
+  "title": "Wochenende · 去湖边吗",
+  "title_en": "Wochenende · Off to the lake?",
+  "context_zh": "朋友提议周六去湖边。要看天气，看 Jonas 上不上班，也看车里坐不坐得下。",
+  "context_en": "A friend suggests going to the lake on Saturday. It depends on the weather, on Jonas's shifts and on space in the car.",
+  "focus_zh": "wenn：条件",
+  "focus_en": "wenn: conditions",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Fahren wir am Samstag an den See?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "好啊，只要不下雨",
+      "hint_en": "Yes, weather permitting",
+      "de": "Gern, wenn es nicht regnet."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Kommt Jonas auch mit?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "会的，只要他不上班",
+      "hint_en": "Surely, unless he's on shift",
+      "de": "Bestimmt, wenn er nicht arbeitet."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Soll ich euch mit dem Auto abholen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "太好了，如果坐得下",
+      "hint_en": "Great, provided there's room",
+      "de": "Ja, super, wenn du noch Platz hast."
+    }
+  ]
+}

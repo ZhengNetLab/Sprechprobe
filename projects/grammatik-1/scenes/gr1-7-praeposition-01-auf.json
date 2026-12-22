@@ -1,0 +1,44 @@
+{
+  "id": "gr1-7-praeposition-01-auf",
+  "title": "WG · 等包裹",
+  "title_en": "WG · Waiting for a parcel",
+  "context_zh": "外面天气很好，但你在家等包裹，里面是去阿尔卑斯山要穿的登山鞋。明天你要上班，只能靠邻居代收。",
+  "context_en": "It's lovely outside, but you're waiting in for a parcel: hiking boots for your trip to the Alps. You're working tomorrow, so the neighbours would have to take it in.",
+  "focus_zh": "warten、sich freuen、sich verlassen auf",
+  "focus_en": "warten, sich freuen, sich verlassen auf",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Kommst du mit raus? Es ist so schön heute."
+    },
+    {
+      "role": "me",
+      "hint_zh": "不行，在等包裹",
+      "hint_en": "You can't, there's a parcel coming",
+      "de": "Ich kann nicht, ich warte auf ein Paket."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Was ist denn drin?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "登山鞋，很期待去阿尔卑斯山",
+      "hint_en": "Hiking boots. You can't wait for the Alps",
+      "de": "Meine Wanderschuhe. Ich freue mich so auf die Alpen!"
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Und wenn es heute nicht mehr kommt?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "明天只能靠邻居了",
+      "hint_en": "Tomorrow it's up to the neighbours",
+      "de": "Dann muss ich mich morgen auf die Nachbarn verlassen."
+    }
+  ]
+}

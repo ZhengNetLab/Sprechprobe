@@ -1,0 +1,55 @@
+{
+  "id": "gr1-7-praeposition-09-worauf-auf-wen",
+  "title": "Telefon · 信号不好",
+  "title_en": "Telefon · A bad line",
+  "context_zh": "Jonas 打电话说周六的演唱会，信号很差，你听不清他说的是什么事、什么人。",
+  "context_en": "Jonas is calling about Saturday's concert. The line is terrible, and you can't make out what or who he means.",
+  "focus_zh": "worauf、darauf 和 auf wen、auf sie",
+  "focus_en": "worauf/darauf vs. auf wen/auf sie",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Ich freue mich schon so auf das Konzert!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "没听清是什么事，问他",
+      "hint_en": "You didn't catch what he's excited about",
+      "de": "Worauf freust du dich? Ich höre dich schlecht."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Auf das Konzert am Samstag!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "明白了，你也很期待",
+      "hint_en": "Oh, right! So are you",
+      "de": "Ach so! Ja, darauf freue ich mich auch."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Wir müssen aber noch auf Lena warten."
+    },
+    {
+      "role": "me",
+      "hint_zh": "没听清是谁，再问",
+      "hint_en": "You missed the name. Ask who",
+      "de": "Auf wen müssen wir warten?"
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Auf Lena! Sie arbeitet bis sieben."
+    },
+    {
+      "role": "me",
+      "hint_zh": "没关系，等她就是了",
+      "hint_en": "No problem, you'll wait for her",
+      "de": "Kein Problem, dann warten wir eben auf sie."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "gr1-6-konjunktiv-07-haette-partizip",
+  "title": "Reiseplanung · 机票涨价了",
+  "title_en": "Reiseplanung · Flights have gone up",
+  "context_zh": "你和 Jonas 打算一起旅行，机票一周涨了一倍。Lena 早在十月就买好了，你们不知道。",
+  "context_en": "You and Jonas are planning a trip, and flights have doubled in a week. Lena bought hers back in October, which you didn't know.",
+  "focus_zh": "hätte + 过去分词：早知道就好了",
+  "focus_en": "hätte + participle: if only",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Die Flüge kosten jetzt vierhundert Euro!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "后悔没早点订",
+      "hint_en": "Wish you'd booked sooner",
+      "de": "Oh nein, hätten wir doch früher gebucht!"
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Letzte Woche waren sie noch halb so teuer."
+    },
+    {
+      "role": "me",
+      "hint_zh": "没想到涨这么快",
+      "hint_en": "That fast? You're surprised",
+      "de": "So schnell? Das hätte ich nicht gedacht."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Lena hat ihren schon im Oktober gekauft."
+    },
+    {
+      "role": "me",
+      "hint_zh": "早知道就跟着订了",
+      "hint_en": "Had you known, you'd have done the same",
+      "de": "Hätte ich das gewusst, hätte ich auch gleich gebucht."
+    }
+  ]
+}

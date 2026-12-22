@@ -1,0 +1,55 @@
+{
+  "id": "gr1-5-adjektiv-03-der-nominativ",
+  "title": "Garderobe · 取回外套",
+  "title_en": "Garderobe · Collecting your things",
+  "context_zh": "聚餐结束，你在餐馆衣帽间取东西：有腰带的黑色长外套、红雨伞和蓝围巾。",
+  "context_en": "After a meal out you're collecting your things from the cloakroom: a long black jacket with a belt, a red umbrella and a blue scarf.",
+  "focus_zh": "der、die、das 后面的词尾（第一格）",
+  "focus_en": "Endings after der/die/das (nominative)",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Kellner",
+      "de": "Welche Jacke gehört Ihnen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "后面那件黑的",
+      "hint_en": "The black one at the back",
+      "de": "Die schwarze da hinten."
+    },
+    {
+      "role": "other",
+      "speaker": "Kellner",
+      "de": "Da hängen aber zwei."
+    },
+    {
+      "role": "me",
+      "hint_zh": "长的、有腰带的那件",
+      "hint_en": "Yours is long and has a belt",
+      "de": "Meine ist die lange mit dem Gürtel."
+    },
+    {
+      "role": "other",
+      "speaker": "Kellner",
+      "de": "Bitte schön. Und welcher Schirm?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "门边那把红的",
+      "hint_en": "The red one by the door",
+      "de": "Der rote neben der Tür."
+    },
+    {
+      "role": "other",
+      "speaker": "Kellner",
+      "de": "War das dann alles?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "蓝围巾也是你的",
+      "hint_en": "No, the blue scarf is yours too",
+      "de": "Nein, das blaue Tuch gehört mir auch."
+    }
+  ]
+}

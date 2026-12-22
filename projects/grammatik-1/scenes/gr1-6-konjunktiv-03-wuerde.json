@@ -1,0 +1,44 @@
+{
+  "id": "gr1-6-konjunktiv-03-wuerde",
+  "title": "Kneipe · 要是中了彩票",
+  "title_en": "Kneipe · If you won the lottery",
+  "context_zh": "你和 Jonas 在酒馆聊天，想象中了一百万：在慕尼黑买房，或者搬去海边，一周只工作两天。",
+  "context_en": "You're in a pub with Jonas, imagining a million-euro win: buying a flat in Munich or moving to the seaside, and working two days a week.",
+  "focus_zh": "würde：想象会怎么做",
+  "focus_en": "würde: what you would do",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Stell dir vor, du gewinnst eine Million!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "马上买房子",
+      "hint_en": "You'd get a flat straight away",
+      "de": "Dann würde ich sofort eine Wohnung kaufen."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "In München? Da reicht das gerade für zwei Zimmer!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "那就搬去海边",
+      "hint_en": "In that case, off to the seaside",
+      "de": "Dann würde ich eben ans Meer ziehen."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Und dein Job?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "一周只上两天班",
+      "hint_en": "Two days a week, no more",
+      "de": "Ich würde nur noch zwei Tage pro Woche arbeiten."
+    }
+  ]
+}

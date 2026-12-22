@@ -1,0 +1,44 @@
+{
+  "id": "gr1-7-praeposition-06-mit-ueber",
+  "title": "Hausverwaltung · 暖气不热",
+  "title_en": "Hausverwaltung · No heating",
+  "context_zh": "你家暖气坏了，跟楼里的管理员说过两次都没用。你打电话找物业的 Berger 先生。",
+  "context_en": "Your heating is broken, and telling the caretaker twice hasn't helped. You phone the property management and ask for Herr Berger.",
+  "focus_zh": "sprechen mit / über、sich beschweren über",
+  "focus_en": "sprechen mit / über, sich beschweren über",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Empfang",
+      "de": "Hausverwaltung Berger, guten Tag!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "想找 Berger 先生",
+      "hint_en": "You want a word with Herr Berger",
+      "de": "Guten Tag, ich würde gern mit Herrn Berger sprechen."
+    },
+    {
+      "role": "other",
+      "speaker": "Empfang",
+      "de": "Der ist gerade nicht da. Kann ich Ihnen helfen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "要投诉暖气",
+      "hint_en": "You have a complaint about the heating",
+      "de": "Ich muss mich leider über die Heizung beschweren."
+    },
+    {
+      "role": "other",
+      "speaker": "Empfang",
+      "de": "Oh, weiß der Hausmeister schon Bescheid?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "已经跟他谈过两次",
+      "hint_en": "Yes, you've raised it with him twice",
+      "de": "Ja, ich habe schon zweimal mit ihm darüber gesprochen."
+    }
+  ]
+}

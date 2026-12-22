@@ -1,0 +1,44 @@
+{
+  "id": "gr1-4-nebensatz-06-fragewort",
+  "title": "Bahnhof · 火车晚点了",
+  "title_en": "Bahnhof · A delayed train",
+  "context_zh": "你要去奥格斯堡，在慕尼黑火车站找 12 号站台。听说火车晚点，你又问晚点多久、为什么。",
+  "context_en": "You're off to Augsburg and looking for platform 12 at Munich station. The train turns out to be late, so you ask how long and why.",
+  "focus_zh": "用疑问词的礼貌问句",
+  "focus_en": "Polite indirect questions",
+  "lines": [
+    {
+      "role": "me",
+      "hint_zh": "礼貌地问 12 号站台",
+      "hint_en": "Politely ask for platform 12",
+      "de": "Entschuldigung, wissen Sie, wo Gleis zwölf ist?"
+    },
+    {
+      "role": "other",
+      "speaker": "Mitarbeiter",
+      "de": "Da vorne links. Wollen Sie nach Augsburg? Der Zug hat Verspätung."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问晚点多久",
+      "hint_en": "Ask how late it is",
+      "de": "Oh! Können Sie mir sagen, wie viel Verspätung er hat?"
+    },
+    {
+      "role": "other",
+      "speaker": "Mitarbeiter",
+      "de": "Ungefähr zwanzig Minuten."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问晚点原因",
+      "hint_en": "Ask for the reason",
+      "de": "Und wissen Sie, warum er so spät ist?"
+    },
+    {
+      "role": "other",
+      "speaker": "Mitarbeiter",
+      "de": "Es gibt leider eine technische Störung."
+    }
+  ]
+}

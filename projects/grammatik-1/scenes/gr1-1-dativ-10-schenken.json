@@ -1,0 +1,44 @@
+{
+  "id": "gr1-1-dativ-10-schenken",
+  "title": "Weihnachten · 送什么礼物",
+  "title_en": "Weihnachten · Who gets what",
+  "context_zh": "圣诞节快到了。你给爸爸买书，给奶奶寄照片，给邻居们送小饼干。",
+  "context_en": "Christmas is coming. Your father gets a book, your grandma some photos and the neighbours biscuits.",
+  "focus_zh": "给谁送、寄、带东西",
+  "focus_en": "Giving, sending and bringing people things",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Hast du schon Ideen für Weihnachten?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "有，给爸爸的是书",
+      "hint_en": "Yes. Say what your father gets",
+      "de": "Ja, meinem Vater schenke ich ein Buch."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Schön! Und deine Oma?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "给奶奶寄照片",
+      "hint_en": "Photos, by post",
+      "de": "Meiner Oma schicke ich ein paar Fotos."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Bekommt sonst noch jemand etwas?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "给邻居们带小饼干",
+      "hint_en": "Biscuits for the neighbours",
+      "de": "Ja, den Nachbarn bringe ich Plätzchen."
+    }
+  ]
+}

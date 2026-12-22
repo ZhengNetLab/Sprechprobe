@@ -1,0 +1,44 @@
+{
+  "id": "gr1-5-adjektiv-07-ohne-artikel",
+  "title": "Frühstück · 在朋友家吃早饭",
+  "title_en": "Frühstück · Breakfast at a friend's",
+  "context_zh": "你在 Paula 家吃早饭，喝黑咖啡，想吃新鲜面包配咸黄油。你不太爱吃肥的香肠。",
+  "context_en": "You're having breakfast at Paula's. You drink your coffee black, fancy fresh bread with salted butter, and aren't keen on fatty sausage.",
+  "focus_zh": "没有冠词时的词尾",
+  "focus_en": "Endings without an article",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Was möchtest du trinken?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "咖啡，不加奶",
+      "hint_en": "Coffee, no milk",
+      "de": "Schwarzen Kaffee, bitte."
+    },
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Gut, Milch habe ich sowieso keine mehr. Und zu essen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "问有没有新鲜面包和咸黄油",
+      "hint_en": "Ask for fresh bread and salted butter",
+      "de": "Hast du frisches Brot mit gesalzener Butter?"
+    },
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Klar. Möchtest du Käse oder Wurst dazu?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "要奶酪，不爱吃肥香肠",
+      "hint_en": "Cheese. You're not keen on fatty sausage",
+      "de": "Lieber Käse, fette Wurst mag ich nicht so."
+    }
+  ]
+}

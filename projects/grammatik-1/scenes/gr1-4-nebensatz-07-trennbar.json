@@ -1,0 +1,44 @@
+{
+  "id": "gr1-4-nebensatz-07-trennbar",
+  "title": "Telefon · 约好去车站接你",
+  "title_en": "Telefon · Being picked up at the station",
+  "context_zh": "你周五坐火车去看 Jonas，他下班后开车来接你。你下周一开始上课，所以只能待到周日。",
+  "context_en": "You're taking the train to visit Jonas on Friday, and he'll drive over after work to collect you. Your course begins on Monday, so you can only stay until Sunday.",
+  "focus_zh": "从句里的可分动词不拆开",
+  "focus_en": "Separable verbs stay together in clauses",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Wann soll ich am Bahnhof sein?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "火车从乌尔姆开出时发消息",
+      "hint_en": "You'll text when the train leaves Ulm",
+      "de": "Ich schreibe dir, sobald der Zug in Ulm abfährt."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Gut. Ich weiß aber noch nicht, wann ich Feierabend habe."
+    },
+    {
+      "role": "me",
+      "hint_zh": "没关系，他出发时打个电话",
+      "hint_en": "No problem, he can call when he sets off",
+      "de": "Kein Problem, ruf mich an, wenn du losfährst."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Mache ich. Bleibst du bis Sonntag?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "对，周一就开课了",
+      "hint_en": "Yes, no longer: your course begins on Monday",
+      "de": "Ja, länger geht nicht, weil am Montag mein Kurs anfängt."
+    }
+  ]
+}

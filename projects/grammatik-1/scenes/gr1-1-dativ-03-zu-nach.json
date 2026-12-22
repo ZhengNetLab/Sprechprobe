@@ -1,0 +1,44 @@
+{
+  "id": "gr1-1-dativ-03-zu-nach",
+  "title": "WG · 出门办事",
+  "title_en": "WG · Out running errands",
+  "context_zh": "你正要出门：先去邮局，再理发，然后去看一个女性朋友。室友问你的安排。",
+  "context_en": "You're heading out: post office, haircut, then a visit to a (female) friend. Your flatmate asks about your plans.",
+  "focus_zh": "zu、nach：去哪里、回家",
+  "focus_en": "zu and nach: going places and home",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Wo gehst du denn hin?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "去邮局取包裹",
+      "hint_en": "You have a parcel to collect",
+      "de": "Zur Post, ich muss ein Paket abholen."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Kommst du danach gleich zurück?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "还要理发，再去朋友那里",
+      "hint_en": "Mention the haircut and the friend",
+      "de": "Nein, erst noch zum Friseur und dann zu einer Freundin."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Dann wird es wohl spät?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "七点就往回走",
+      "hint_en": "You'll head back at seven",
+      "de": "Nein, um sieben fahre ich nach Hause."
+    }
+  ]
+}

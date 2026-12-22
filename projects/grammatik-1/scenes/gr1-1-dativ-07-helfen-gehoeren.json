@@ -1,0 +1,44 @@
+{
+  "id": "gr1-1-dativ-07-helfen-gehoeren",
+  "title": "Treppenhaus · 帮邻居搬东西",
+  "title_en": "Treppenhaus · Helping a neighbour",
+  "context_zh": "邻居 Huber 女士搬着很重的箱子上楼，你室友的自行车挡了路。",
+  "context_en": "Your neighbour Frau Huber is carrying a heavy box upstairs, and your (male) flatmate's bike is in the way.",
+  "focus_zh": "helfen、gehören、Bescheid sagen",
+  "focus_en": "helfen, gehören and Bescheid sagen",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Frau Huber",
+      "de": "Puh, ist die Kiste schwer!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "主动帮忙",
+      "hint_en": "Offer to lend a hand",
+      "de": "Warten Sie, ich helfe Ihnen."
+    },
+    {
+      "role": "other",
+      "speaker": "Frau Huber",
+      "de": "Das ist lieb! Ist das Ihr Fahrrad hier?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "是室友的",
+      "hint_en": "It's your flatmate's",
+      "de": "Nein, das gehört meinem Mitbewohner."
+    },
+    {
+      "role": "other",
+      "speaker": "Frau Huber",
+      "de": "Kann er es vielleicht in den Keller bringen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "答应马上告诉他",
+      "hint_en": "Promise to let him know right away",
+      "de": "Klar, ich sage ihm gleich Bescheid."
+    }
+  ]
+}

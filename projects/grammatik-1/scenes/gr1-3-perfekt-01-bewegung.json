@@ -1,0 +1,44 @@
+{
+  "id": "gr1-3-perfekt-01-bewegung",
+  "title": "Wochenende · 去了萨尔茨堡",
+  "title_en": "Wochenende · A trip to Salzburg",
+  "context_zh": "你周六和朋友坐车去了萨尔茨堡，逛了老城，爬上了城堡，周日才回来。朋友问你周末过得怎么样。",
+  "context_en": "On Saturday you went to Salzburg with friends, walked round the old town, climbed up to the fortress and only came back on Sunday. A friend asks about your weekend.",
+  "focus_zh": "移动动词用 sein",
+  "focus_en": "Verbs of movement take sein",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Na, was hast du am Wochenende gemacht?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "和朋友去了萨尔茨堡",
+      "hint_en": "A trip to Salzburg with friends",
+      "de": "Ich bin mit Freunden nach Salzburg gefahren."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Schön! Und was habt ihr da gemacht?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "逛了老城，爬上了城堡",
+      "hint_en": "The old town on foot, then up to the fortress",
+      "de": "Wir sind durch die Altstadt gelaufen und auf die Festung gestiegen."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Alles an einem Tag?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "周日才回来",
+      "hint_en": "No, you weren't back until Sunday",
+      "de": "Nein, wir sind erst am Sonntag zurückgekommen."
+    }
+  ]
+}

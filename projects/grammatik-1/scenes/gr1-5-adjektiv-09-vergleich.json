@@ -1,0 +1,44 @@
+{
+  "id": "gr1-5-adjektiv-09-vergleich",
+  "title": "Wohnungssuche · 选哪一套",
+  "title_en": "Wohnungssuche · Which flat?",
+  "context_zh": "你看了两套房子，倾向小的那套：阳台更漂亮，房租更低，离公司也最近。",
+  "context_en": "You've seen two flats and are leaning towards the smaller one: nicer balcony, lower rent and the shortest commute.",
+  "focus_zh": "比较级、最高级加词尾",
+  "focus_en": "Endings on comparatives and superlatives",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Und, welche Wohnung nimmst du?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "大概选小的",
+      "hint_en": "Probably the one with less space",
+      "de": "Wahrscheinlich die kleinere."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Warum denn? Die andere hatte doch so viel Platz."
+    },
+    {
+      "role": "me",
+      "hint_zh": "阳台更漂亮，房租更低",
+      "hint_en": "Nicer balcony, lower rent",
+      "de": "Sie hat den schöneren Balkon und die niedrigere Miete."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Und wie kommst du zur Arbeit?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "走路，那里最近",
+      "hint_en": "On foot. It's the shortest way",
+      "de": "Zu Fuß. Von da habe ich den kürzesten Weg."
+    }
+  ]
+}

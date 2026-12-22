@@ -1,0 +1,44 @@
+{
+  "id": "gr1-2-wechsel-10-unter-ueber",
+  "title": "Gewitter · 猫躲起来了",
+  "title_en": "Gewitter · The cat is hiding",
+  "context_zh": "外面打雷，朋友来做客，没看见你的猫。猫怕打雷，躲在床底下。平时它睡在暖气上方的架子上。",
+  "context_en": "There's a thunderstorm and a visiting friend can't see your cat. She's scared and hiding under the bed. She normally sleeps on the shelf above the radiator.",
+  "focus_zh": "unter、über：躲进去、待在那",
+  "focus_en": "unter and über: moving there vs. being there",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Wo ist denn deine Katze?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "在床底下",
+      "hint_en": "She's hiding below the bed",
+      "de": "Die sitzt unter dem Bett."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Warum das denn?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "她害怕，一打雷就往家具底下钻",
+      "hint_en": "She's scared, and always crawls under the furniture in a storm",
+      "de": "Sie hat Angst. Bei Gewitter kriecht sie immer unter die Möbel."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Die Arme! Und wo schläft sie sonst?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "暖气上方的架子上",
+      "hint_en": "On the shelf above the radiator",
+      "de": "Auf dem Regal über der Heizung."
+    }
+  ]
+}

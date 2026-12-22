@@ -1,0 +1,44 @@
+{
+  "id": "gr1-7-praeposition-03-an",
+  "title": "Schulfreunde · 以前的老师",
+  "title_en": "Schulfreunde · Your old teacher",
+  "context_zh": "Paula 是你的老同学。你们以前的老师明天七十岁生日，她记得，还买好了早班火车票。",
+  "context_en": "Paula is an old school friend. Your former teacher turns seventy tomorrow. She remembered, and has booked an early train.",
+  "focus_zh": "sich erinnern、denken、sich gewöhnen an",
+  "focus_en": "sich erinnern, denken, sich gewöhnen an",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Weißt du noch, Herr Krüger mit dem lustigen Hut?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "当然记得他",
+      "hint_en": "Of course, you remember him well",
+      "de": "Klar, ich erinnere mich gut an ihn."
+    },
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Er wird morgen siebzig!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "夸她记得生日",
+      "hint_en": "Praise her for remembering his birthday",
+      "de": "Toll, dass du an seinen Geburtstag gedacht hast!"
+    },
+    {
+      "role": "other",
+      "speaker": "Paula",
+      "de": "Wir besuchen ihn. Unser Zug fährt um sechs Uhr früh."
+    },
+    {
+      "role": "me",
+      "hint_zh": "这么早，永远习惯不了",
+      "hint_en": "That early? You'll never get used to it",
+      "de": "So früh? Daran werde ich mich nie gewöhnen."
+    }
+  ]
+}

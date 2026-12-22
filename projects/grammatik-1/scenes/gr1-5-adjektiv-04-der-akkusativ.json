@@ -1,0 +1,44 @@
+{
+  "id": "gr1-5-adjektiv-04-der-akkusativ",
+  "title": "Modegeschäft · 选衣服",
+  "title_en": "Modegeschäft · Choosing an outfit",
+  "context_zh": "你在服装店试衣服，看中了白衬衫和橱窗里的灰裤子。大衣不用买，旧的还能穿。",
+  "context_en": "You're trying on clothes. You like a white shirt and the grey trousers in the window. You don't need a coat, as your old one is fine.",
+  "focus_zh": "der、die、das 后面的词尾（第四格）",
+  "focus_en": "Endings after der/die/das (accusative)",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Verkäuferin",
+      "de": "Welches Hemd möchten Sie anprobieren?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "这件白的",
+      "hint_en": "This one, in white",
+      "de": "Das weiße hier, bitte."
+    },
+    {
+      "role": "other",
+      "speaker": "Verkäuferin",
+      "de": "Gern. Und eine Hose dazu?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "橱窗里那条灰的",
+      "hint_en": "The grey pair from the window",
+      "de": "Ja, ich nehme die graue aus dem Schaufenster."
+    },
+    {
+      "role": "other",
+      "speaker": "Verkäuferin",
+      "de": "Brauchen Sie vielleicht auch einen Mantel?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "不用，继续穿旧的",
+      "hint_en": "No thanks, you'll stick with your old one",
+      "de": "Nein danke, ich trage lieber den alten weiter."
+    }
+  ]
+}

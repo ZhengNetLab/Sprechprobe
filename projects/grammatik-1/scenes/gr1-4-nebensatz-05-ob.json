@@ -1,0 +1,44 @@
+{
+  "id": "gr1-4-nebensatz-05-ob",
+  "title": "Telefon · 约医生",
+  "title_en": "Telefon · Getting a doctor's appointment",
+  "context_zh": "你打电话给诊所，想这周看医生。你不确定周四上不上班，也不确定诊所还有没有你的资料。",
+  "context_en": "You phone a doctor's surgery for an appointment this week. You're not sure whether you're working on Thursday or whether they still have your details.",
+  "focus_zh": "ob：是不是、有没有",
+  "focus_en": "ob: whether",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Empfang",
+      "de": "Praxis Doktor Weber, guten Tag!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "问这周还有没有空",
+      "hint_en": "Ask about a free slot this week",
+      "de": "Guten Tag, ich wollte fragen, ob diese Woche etwas frei ist."
+    },
+    {
+      "role": "other",
+      "speaker": "Empfang",
+      "de": "Am Donnerstag um acht. Passt das?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "要先看那天上不上班",
+      "hint_en": "You need to check your shifts first",
+      "de": "Da muss ich erst schauen, ob ich arbeite."
+    },
+    {
+      "role": "other",
+      "speaker": "Empfang",
+      "de": "Gut, ich halte ihn bis morgen für Sie frei. Waren Sie schon mal bei uns?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "来过，不知道资料还在不在",
+      "hint_en": "Yes, but they may not have your details any more",
+      "de": "Ja, aber ich weiß nicht, ob Sie meine Daten noch haben."
+    }
+  ]
+}

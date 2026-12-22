@@ -1,0 +1,44 @@
+{
+  "id": "gr1-6-konjunktiv-01-koennten",
+  "title": "Hotel · 请前台叫车",
+  "title_en": "Hotel · A taxi for tomorrow",
+  "context_zh": "你住酒店，明早六点要坐出租车走，赶不上早餐。你请前台帮忙。",
+  "context_en": "You're staying at a hotel and need a taxi at six tomorrow morning, which means missing breakfast. You ask reception for help.",
+  "focus_zh": "礼貌请求：könnten、wäre",
+  "focus_en": "Polite requests: könnten, wäre",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Rezeptionistin",
+      "de": "Guten Abend, was kann ich für Sie tun?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "请她叫出租车",
+      "hint_en": "Politely ask for a taxi",
+      "de": "Könnten Sie mir bitte ein Taxi bestellen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Rezeptionistin",
+      "de": "Natürlich. Für wann?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "明早六点，问行不行",
+      "hint_en": "Six tomorrow morning. Check that's all right",
+      "de": "Für morgen früh um sechs. Wäre das möglich?"
+    },
+    {
+      "role": "other",
+      "speaker": "Rezeptionistin",
+      "de": "Kein Problem. Frühstück gibt es aber erst ab sieben."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问能不能带点吃的走",
+      "hint_en": "Ask for something to take along",
+      "de": "Könnte ich dann etwas zum Mitnehmen bekommen?"
+    }
+  ]
+}

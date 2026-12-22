@@ -1,0 +1,44 @@
+{
+  "id": "gr1-3-perfekt-07-veraenderung",
+  "title": "Büro · 睡过头了",
+  "title_en": "Büro · Overslept",
+  "context_zh": "你九点才醒，闹钟响过，但你又睡着了。昨晚睡得太晚。你匆忙赶到办公室。",
+  "context_en": "You didn't wake up until nine. The alarm did go off, but you dozed off again after a late night. You rush into the office.",
+  "focus_zh": "状态变化用 sein",
+  "focus_en": "Changes of state take sein",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Kollegin",
+      "de": "Du bist ja ganz außer Atem! Was ist los?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "九点才醒",
+      "hint_en": "You didn't wake until nine",
+      "de": "Ich bin heute erst um neun aufgewacht."
+    },
+    {
+      "role": "other",
+      "speaker": "Kollegin",
+      "de": "Hat dein Wecker nicht geklingelt?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "响了，但又睡着了",
+      "hint_en": "It did, but you dozed off again",
+      "de": "Doch, aber ich bin wieder eingeschlafen."
+    },
+    {
+      "role": "other",
+      "speaker": "Kollegin",
+      "de": "Warum bist du denn so müde?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "昨晚搞得很晚",
+      "hint_en": "It was a late night",
+      "de": "Gestern ist es ziemlich spät geworden."
+    }
+  ]
+}

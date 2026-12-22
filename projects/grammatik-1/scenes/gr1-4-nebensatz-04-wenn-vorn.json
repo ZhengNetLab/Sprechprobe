@@ -1,0 +1,44 @@
+{
+  "id": "gr1-4-nebensatz-04-wenn-vorn",
+  "title": "Urlaub · 请邻居照看房子",
+  "title_en": "Urlaub · A neighbour looks after your flat",
+  "context_zh": "你要去度假，请邻居 Huber 女士照看房子。有事打你电话；天热时植物每天要浇水；信箱满了就把信放桌上。",
+  "context_en": "You're going on holiday and Frau Huber will look after your flat. She can call if anything comes up, the plants need daily water in hot weather, and post goes on the table once the letterbox is full.",
+  "focus_zh": "wenn 从句放前面",
+  "focus_en": "Starting with the wenn clause",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Frau Huber",
+      "de": "Wie erreiche ich Sie denn im Urlaub?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "有事就打电话",
+      "hint_en": "Anything at all, she can phone",
+      "de": "Wenn etwas ist, rufen Sie mich einfach an."
+    },
+    {
+      "role": "other",
+      "speaker": "Frau Huber",
+      "de": "Und wie oft soll ich die Pflanzen gießen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "天热时每天都要",
+      "hint_en": "Daily in hot weather",
+      "de": "Wenn es heiß ist, brauchen sie jeden Tag Wasser."
+    },
+    {
+      "role": "other",
+      "speaker": "Frau Huber",
+      "de": "Und was mache ich mit der Post?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "信箱满了就放桌上",
+      "hint_en": "Once the letterbox is full, onto the table",
+      "de": "Wenn der Briefkasten voll ist, legen Sie alles auf den Tisch."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "gr1-7-praeposition-10-darauf-dass",
+  "title": "Partyplanung · 分工",
+  "title_en": "Partyplanung · Who does what",
+  "context_zh": "你和 Lena 准备在家办生日聚会。你负责饮料，提醒别太吵。蛋糕你不会烤，但很想吃。",
+  "context_en": "You and Lena are planning a birthday party at home. You're in charge of drinks and want to keep the noise down. You can't bake, but you can't wait for the cake.",
+  "focus_zh": "darum、darauf 后面接从句",
+  "focus_en": "darum and darauf plus a clause",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Wer macht was für die Party?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "你负责准备足够的饮料",
+      "hint_en": "You'll see to it there's plenty to drink",
+      "de": "Ich kümmere mich darum, dass genug Getränke da sind."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Super. Sagen wir den Nachbarn Bescheid?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "要，还得注意别吵",
+      "hint_en": "Yes, and you must take care with the noise",
+      "de": "Ja, und wir müssen darauf achten, dass es nicht zu laut wird."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Stimmt. Kannst du eigentlich einen Kuchen backen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "不会，但很期待吃",
+      "hint_en": "No, but you can't wait for a slice",
+      "de": "Nein, aber ich freue mich darauf, ihn zu essen!"
+    }
+  ]
+}

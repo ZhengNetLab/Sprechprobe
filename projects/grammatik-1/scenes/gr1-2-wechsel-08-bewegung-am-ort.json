@@ -1,0 +1,44 @@
+{
+  "id": "gr1-2-wechsel-08-bewegung-am-ort",
+  "title": "Sport · 平时在哪儿跑步",
+  "title_en": "Sport · Where you go running",
+  "context_zh": "同事也想开始跑步，问你在哪儿跑。你在公园和伊萨尔河边跑，冬天去健身房。",
+  "context_en": "A colleague wants to take up running and asks where you go. You run in the park and by the Isar, and use a gym in winter.",
+  "focus_zh": "在某地跑动，和去某地",
+  "focus_en": "Moving around in a place vs. going to it",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Kollegin",
+      "de": "Wo gehst du eigentlich joggen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "一般在公园",
+      "hint_en": "Usually the park",
+      "de": "Meistens laufe ich im Park."
+    },
+    {
+      "role": "other",
+      "speaker": "Kollegin",
+      "de": "Ist es da nicht zu voll?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "是挺挤，有时改在伊萨尔河边",
+      "hint_en": "It is, so sometimes you choose the Isar",
+      "de": "Doch, manchmal laufe ich lieber an der Isar."
+    },
+    {
+      "role": "other",
+      "speaker": "Kollegin",
+      "de": "Auch im Winter?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "冬天去健身房",
+      "hint_en": "No, you use a gym then",
+      "de": "Nein, da gehe ich ins Fitnessstudio."
+    }
+  ]
+}

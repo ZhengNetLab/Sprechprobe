@@ -1,0 +1,44 @@
+{
+  "id": "gr1-2-wechsel-06-an-auf",
+  "title": "Urlaub · 去海边",
+  "title_en": "Urlaub · Off to the seaside",
+  "context_zh": "你们今年去海边度假，租了沙滩边上的公寓，还打算去一个岛上玩一天。",
+  "context_en": "This year you're going to the seaside. You've rented a flat right by the beach and plan a day trip to an island.",
+  "focus_zh": "an、auf：去海边、在海边、上岛",
+  "focus_en": "an and auf: seaside, beach and island",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Fahrt ihr dieses Jahr wieder in die Berge?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "这次去海边",
+      "hint_en": "No, the seaside this time",
+      "de": "Nein, diesmal fahren wir ans Meer."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Toll! Habt ihr ein Hotel?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "租了沙滩边的度假公寓",
+      "hint_en": "A holiday flat right by the beach",
+      "de": "Nein, eine Ferienwohnung direkt am Strand."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Macht ihr auch Ausflüge?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "有一天去岛上",
+      "hint_en": "One day trip, to an island",
+      "de": "Ja, einen Tag fahren wir auf eine Insel."
+    }
+  ]
+}

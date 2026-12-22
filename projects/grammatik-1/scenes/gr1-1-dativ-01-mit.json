@@ -1,0 +1,44 @@
+{
+  "id": "gr1-1-dativ-01-mit",
+  "title": "Arbeitsweg · 怎么去上班",
+  "title_en": "Arbeitsweg · How you get to work",
+  "context_zh": "同事问你平时怎么上班。你一般骑车，下雨就坐地铁，常和两个朋友同路。",
+  "context_en": "A colleague asks how you get to work. You usually cycle, but take the U-Bahn when it rains, usually along with two friends.",
+  "focus_zh": "mit：交通工具和同伴",
+  "focus_en": "mit: transport and company",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Wie kommst du eigentlich zur Arbeit?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "平时骑车",
+      "hint_en": "You usually cycle",
+      "de": "Meistens mit dem Fahrrad."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Auch wenn es regnet?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "下雨就坐地铁",
+      "hint_en": "Say what you take in the rain",
+      "de": "Nein, dann fahre ich mit der U-Bahn."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Ist das nicht langweilig?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "一般和两个朋友一起",
+      "hint_en": "Two friends usually travel with you",
+      "de": "Nein, ich fahre meistens mit zwei Freunden zusammen."
+    }
+  ]
+}

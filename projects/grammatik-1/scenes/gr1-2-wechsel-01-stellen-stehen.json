@@ -1,0 +1,44 @@
+{
+  "id": "gr1-2-wechsel-01-stellen-stehen",
+  "title": "Umzug · 家具放哪儿",
+  "title_en": "Umzug · Where the furniture goes",
+  "context_zh": "你在搬家，朋友帮忙。落地灯放沙发旁边，沙发还在走廊里，箱子放厨房。",
+  "context_en": "You're moving house and a friend is helping. The lamp goes beside the sofa, the sofa is still in the hall, and the box goes in the kitchen.",
+  "focus_zh": "stellen 和 stehen",
+  "focus_en": "stellen vs. stehen",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Wohin kommt die Lampe?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "放沙发旁边",
+      "hint_en": "Beside the sofa",
+      "de": "Stell sie bitte neben das Sofa."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Welches Sofa? Ich sehe keins."
+    },
+    {
+      "role": "me",
+      "hint_zh": "想起来沙发还在走廊",
+      "hint_en": "It's still out in the hall",
+      "de": "Ach ja, das steht noch im Flur."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Und diese Kiste hier?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "放厨房",
+      "hint_en": "It goes in the kitchen",
+      "de": "Die kannst du in die Küche stellen."
+    }
+  ]
+}

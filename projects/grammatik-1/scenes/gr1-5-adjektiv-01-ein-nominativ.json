@@ -1,0 +1,44 @@
+{
+  "id": "gr1-5-adjektiv-01-ein-nominativ",
+  "title": "Neuer Job · 新工作怎么样",
+  "title_en": "Neuer Job · How's the new job?",
+  "context_zh": "你刚换了工作。老板很和气，办公室在一栋漂亮的老房子里，工作不容易但很有意思。",
+  "context_en": "You've just started a new job. Your (male) boss is very nice, the office is a lovely old house, and the work is hard but exciting.",
+  "focus_zh": "ein 后面的词尾（第一格）",
+  "focus_en": "Endings after ein (nominative)",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Und, wie ist dein neuer Chef?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "人很和气",
+      "hint_en": "A very nice person",
+      "de": "Er ist ein sehr netter Mensch."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Und das Büro?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "河边一栋漂亮的老房子",
+      "hint_en": "A lovely old house by the river",
+      "de": "Das ist ein schönes altes Haus am Fluss."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Klingt gut! Ist die Arbeit schwierig?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "难，但很有意思",
+      "hint_en": "Yes, but it's an exciting job to do",
+      "de": "Ja, aber es ist eine spannende Aufgabe."
+    }
+  ]
+}

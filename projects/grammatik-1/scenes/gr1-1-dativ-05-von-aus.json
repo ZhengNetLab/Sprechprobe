@@ -1,0 +1,44 @@
+{
+  "id": "gr1-1-dativ-05-von-aus",
+  "title": "Paket · 谁寄来的",
+  "title_en": "Paket · Who sent it?",
+  "context_zh": "你收到姐姐从瑞士寄来的包裹，里面有山里产的奶酪和她孩子们画的画。室友很好奇。",
+  "context_en": "Your sister has sent you a parcel from Switzerland, with mountain cheese and drawings by her children. Your flatmate is curious.",
+  "focus_zh": "von、aus：谁给的、哪里来的",
+  "focus_en": "von and aus: from whom and from where",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Oh, ein Paket! Wer hat dir das geschickt?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "是姐姐寄的",
+      "hint_en": "Your sister sent it",
+      "de": "Das ist von meiner Schwester."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Wohnt sie nicht in Österreich?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "不是，是从瑞士寄来的",
+      "hint_en": "No, it was posted in Switzerland",
+      "de": "Nein, das Paket kommt aus der Schweiz."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Was ist denn drin?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "山里的奶酪，孩子们的画",
+      "hint_en": "Mountain cheese, and the children's drawings",
+      "de": "Käse aus den Bergen und Bilder von ihren Kindern."
+    }
+  ]
+}

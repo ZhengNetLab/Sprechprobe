@@ -1,0 +1,44 @@
+{
+  "id": "gr1-2-wechsel-03-haengen",
+  "title": "Neue Wohnung · 往墙上挂东西",
+  "title_en": "Neue Wohnung · Hanging things up",
+  "context_zh": "你在布置新家，朋友帮忙挂东西。画挂沙发上方，日历挂门上，钟已经挂在厨房墙上了。",
+  "context_en": "You're decorating your new flat with a friend. The picture goes above the sofa and the calendar on the door. The clock is already up on the kitchen wall.",
+  "focus_zh": "hängen：挂上去、挂着",
+  "focus_en": "hängen: hanging something vs. being hung",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Wo soll das Bild hin?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "挂在沙发上方",
+      "hint_en": "Above the sofa",
+      "de": "Häng es bitte über das Sofa."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Und wo ist die Uhr?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "已经挂在厨房墙上了",
+      "hint_en": "Already up on the kitchen wall",
+      "de": "Die hängt schon an der Wand in der Küche."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Dann fehlt nur noch der Kalender."
+    },
+    {
+      "role": "me",
+      "hint_zh": "挂门上",
+      "hint_en": "It goes on the door",
+      "de": "Den hängen wir an die Tür."
+    }
+  ]
+}

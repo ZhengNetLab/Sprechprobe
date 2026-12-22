@@ -1,0 +1,44 @@
+{
+  "id": "gr1-1-dativ-06-gegenueber-ausser-ab",
+  "title": "Büro · 约同事吃饭",
+  "title_en": "Büro · A team lunch",
+  "context_zh": "你约了同事们去火车站对面的新餐馆。你的老板在休假，来不了。餐馆六月一日起才开放室外座位。",
+  "context_en": "You've invited colleagues to the new restaurant across from the station. Your boss is on holiday. The outdoor tables open on 1 June.",
+  "focus_zh": "gegenüber、außer、ab",
+  "focus_en": "gegenüber, außer and ab",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Kollegin",
+      "de": "Wo ist denn das neue Restaurant?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "就在火车站对面",
+      "hint_en": "Say it's across from the station",
+      "de": "Direkt gegenüber dem Bahnhof."
+    },
+    {
+      "role": "other",
+      "speaker": "Kollegin",
+      "de": "Und wer kommt alles mit?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "只有老板不来，他在休假",
+      "hint_en": "Everybody but your boss, and why",
+      "de": "Alle außer meinem Chef, der ist im Urlaub."
+    },
+    {
+      "role": "other",
+      "speaker": "Kollegin",
+      "de": "Kann man da auch draußen sitzen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "可以，不过要等到六月一日",
+      "hint_en": "Yes, but not before 1 June",
+      "de": "Ja, aber erst ab dem ersten Juni."
+    }
+  ]
+}

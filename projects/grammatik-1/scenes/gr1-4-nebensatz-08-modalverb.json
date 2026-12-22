@@ -1,0 +1,44 @@
+{
+  "id": "gr1-4-nebensatz-08-modalverb",
+  "title": "Büro · 请一天假",
+  "title_en": "Büro · Asking for a day off",
+  "context_zh": "你这周五要搬家，想请一天假。周一的演示文稿你周四前能做完。",
+  "context_en": "You're moving house this Friday and want the day off. You can finish Monday's presentation by Thursday.",
+  "focus_zh": "从句里的情态动词放最后",
+  "focus_en": "Modal verbs at the end of a clause",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Chef",
+      "de": "Sie wollten mich kurz sprechen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "问周五能不能请假",
+      "hint_en": "Ask for Friday off",
+      "de": "Ja, ich wollte fragen, ob ich am Freitag freinehmen kann."
+    },
+    {
+      "role": "other",
+      "speaker": "Chef",
+      "de": "Ist etwas passiert?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "没事，只是要搬家",
+      "hint_en": "Nothing bad, you're moving house",
+      "de": "Nein, nein. Ich frage nur, weil ich umziehen muss."
+    },
+    {
+      "role": "other",
+      "speaker": "Chef",
+      "de": "Verstehe. Und die Präsentation für Montag?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "周四前应该能做完",
+      "hint_en": "You expect to finish it by Thursday",
+      "de": "Ich denke, dass ich sie bis Donnerstag fertig machen kann."
+    }
+  ]
+}

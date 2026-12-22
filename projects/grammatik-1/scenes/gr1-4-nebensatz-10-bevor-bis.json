@@ -1,0 +1,44 @@
+{
+  "id": "gr1-4-nebensatz-10-bevor-bis",
+  "title": "WG · 出发去旅行",
+  "title_en": "WG · Leaving for a trip",
+  "context_zh": "你和室友要去旅行，出租车十分钟后到。窗户要关，杯子没洗，行李箱还在房间里。",
+  "context_en": "You and your flatmate are off on a trip and the taxi is ten minutes away. The windows need closing, there are cups to wash, and the suitcases are still in your room.",
+  "focus_zh": "bevor、bis、während",
+  "focus_en": "bevor, bis and während",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Können wir los?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "先关窗户再走",
+      "hint_en": "Windows first, then you can leave",
+      "de": "Moment, ich mache die Fenster zu, bevor wir gehen."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Das Taxi kommt in zehn Minuten. Soll ich schon runtergehen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "让她在这儿等门铃响",
+      "hint_en": "No, she should wait for the doorbell",
+      "de": "Nein, warte lieber hier, bis es klingelt."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Okay. Kann ich noch etwas machen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "请她洗杯子，你去拿箱子",
+      "hint_en": "Cups for her, suitcases for you",
+      "de": "Ja, spül die Tassen, während ich die Koffer hole."
+    }
+  ]
+}

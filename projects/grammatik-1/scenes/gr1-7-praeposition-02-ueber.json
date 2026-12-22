@@ -1,0 +1,44 @@
+{
+  "id": "gr1-7-praeposition-02-ueber",
+  "title": "Feierabend · 开心和生气的事",
+  "title_en": "Feierabend · Good news and bad",
+  "context_zh": "你送 Jonas 一本书，他很高兴。但邻居总骂你们的音乐，你很烦。Lena 来问你。",
+  "context_en": "You gave Jonas a book and he loved it. But your neighbour keeps moaning about your music, which bothers you. Lena asks how things are.",
+  "focus_zh": "sich freuen、sich ärgern、schimpfen über",
+  "focus_en": "sich freuen, sich ärgern, schimpfen über",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Und, wie fand Jonas das Buch?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "收到礼物很高兴",
+      "hint_en": "He was delighted with his present",
+      "de": "Er hat sich sehr über das Geschenk gefreut."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Schön! Aber warum guckst du dann so böse?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "在生邻居的气",
+      "hint_en": "Your neighbour is annoying you",
+      "de": "Ich ärgere mich über meinen Nachbarn."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Schon wieder? Was hat er denn?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "老是骂你们的音乐",
+      "hint_en": "He's always moaning about your music",
+      "de": "Er schimpft ständig über unsere Musik."
+    }
+  ]
+}

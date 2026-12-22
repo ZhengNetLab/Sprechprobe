@@ -1,0 +1,44 @@
+{
+  "id": "gr1-7-praeposition-07-nach",
+  "title": "Fundbüro · 找背包",
+  "title_en": "Fundbüro · A lost rucksack",
+  "context_zh": "你把黑色背包落在公交车上，司机也没看到。背包上有红带子，里面有咖啡味，因为你洒过咖啡。",
+  "context_en": "You left a black rucksack on the bus, and the driver hasn't seen it. It has a red ribbon and smells of the coffee you once spilled in it.",
+  "focus_zh": "suchen、fragen、riechen nach",
+  "focus_en": "suchen, fragen, riechen nach",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Mitarbeiter",
+      "de": "Guten Tag, was kann ich für Sie tun?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "在找黑色背包",
+      "hint_en": "A black rucksack is missing",
+      "de": "Ich suche nach einem schwarzen Rucksack."
+    },
+    {
+      "role": "other",
+      "speaker": "Mitarbeiter",
+      "de": "Wo haben Sie ihn denn verloren?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "在公交上，问过司机了",
+      "hint_en": "On the bus. You've already asked the driver",
+      "de": "Im Bus. Den Fahrer habe ich schon danach gefragt."
+    },
+    {
+      "role": "other",
+      "speaker": "Mitarbeiter",
+      "de": "Wir haben hier drei schwarze. Wie sieht Ihrer aus?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "有红带子，有咖啡味",
+      "hint_en": "Red ribbon, and a smell of coffee",
+      "de": "Er hat ein rotes Band und riecht nach Kaffee."
+    }
+  ]
+}

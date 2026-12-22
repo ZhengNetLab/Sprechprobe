@@ -1,0 +1,44 @@
+{
+  "id": "gr1-1-dativ-08-gefallen-passen",
+  "title": "Modegeschäft · 试衣服",
+  "title_en": "Modegeschäft · Trying on clothes",
+  "context_zh": "你在试一件外套，喜欢但尺码不对。店员又推荐了一条蓝围巾。",
+  "context_en": "You're trying on a jacket. You like it, but it's the wrong size. The assistant also suggests a blue scarf.",
+  "focus_zh": "gefallen、passen、stehen",
+  "focus_en": "gefallen, passen and stehen",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Verkäuferin",
+      "de": "Und, wie ist die Jacke?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "喜欢，但尺码不对",
+      "hint_en": "You like it, but the size is wrong",
+      "de": "Sie gefällt mir, aber sie passt mir nicht."
+    },
+    {
+      "role": "other",
+      "speaker": "Verkäuferin",
+      "de": "Zu klein? Ich hole sie Ihnen eine Nummer größer. Und dieser blaue Schal dazu?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "蓝色不适合你",
+      "hint_en": "It's not your colour",
+      "de": "Nein danke, Blau steht mir nicht."
+    },
+    {
+      "role": "other",
+      "speaker": "Verkäuferin",
+      "de": "Vielleicht als Geschenk?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "妈妈肯定喜欢",
+      "hint_en": "Your mum is sure to like it",
+      "de": "Gute Idee, der gefällt meiner Mutter bestimmt."
+    }
+  ]
+}

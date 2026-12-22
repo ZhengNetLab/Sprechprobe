@@ -1,0 +1,44 @@
+{
+  "id": "gr1-6-konjunktiv-08-waere-partizip",
+  "title": "Bahnhof · 差点误了火车",
+  "title_en": "Bahnhof · Nearly missed the train",
+  "context_zh": "你和 Lena 约在车站，你差点上错公交车，那辆车是开往机场的。你在最后一刻赶到。",
+  "context_en": "You're meeting Lena at the station. You nearly got on the wrong bus, one that goes to the airport, and arrive at the last minute.",
+  "focus_zh": "wäre + 过去分词：差一点",
+  "focus_en": "wäre + participle: nearly",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Da bist du ja! Der Zug fährt in zwei Minuten."
+    },
+    {
+      "role": "me",
+      "hint_zh": "差点迟到",
+      "hint_en": "Phew, that was nearly too late",
+      "de": "Puh, ich wäre fast zu spät gekommen."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Was war denn los?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "差点上错公交车",
+      "hint_en": "Wrong bus, very nearly",
+      "de": "Ich wäre beinahe in den falschen Bus gestiegen."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Zum Glück hast du es noch gemerkt!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "不然就到机场去了",
+      "hint_en": "Yes, or you'd have ended up at the airport",
+      "de": "Ja, sonst wäre ich am Flughafen gelandet."
+    }
+  ]
+}

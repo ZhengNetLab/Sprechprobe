@@ -1,0 +1,44 @@
+{
+  "id": "gr1-3-perfekt-05-ieren",
+  "title": "Werkstatt zu Hause · 自己修自行车",
+  "title_en": "Werkstatt zu Hause · Fixing your own bike",
+  "context_zh": "你的自行车坏了，你打电话向哥哥请教，试了三次，周末终于自己修好了。",
+  "context_en": "Your bike was broken. You got advice from your brother over the phone, needed three attempts, and finally fixed it yourself at the weekend.",
+  "focus_zh": "-ieren 动词不加 ge-",
+  "focus_en": "No ge- with -ieren verbs",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Dein Fahrrad fährt ja wieder!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "周末自己修的",
+      "hint_en": "You fixed it yourself at the weekend",
+      "de": "Ja, ich habe es am Wochenende selbst repariert."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Echt? Woher kannst du das denn?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "和哥哥通了很久电话",
+      "hint_en": "A long phone call with your brother",
+      "de": "Ich habe lange mit meinem Bruder telefoniert."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Und dann hat es sofort geklappt?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "试了三次",
+      "hint_en": "No, it took three tries",
+      "de": "Nein, ich habe es dreimal probiert."
+    }
+  ]
+}

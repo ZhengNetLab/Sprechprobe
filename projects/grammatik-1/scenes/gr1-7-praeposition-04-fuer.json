@@ -1,0 +1,44 @@
+{
+  "id": "gr1-7-praeposition-04-fuer",
+  "title": "Sprachschule · 选课程",
+  "title_en": "Sprachschule · Choosing a course",
+  "context_zh": "你在语言学校咨询德语课，有晚上班和周六班。你选晚上的，还想知道教材多少钱。",
+  "context_en": "You're asking about German courses at a language school. There's an evening and a Saturday course. You pick the evening one and want to know what the book costs.",
+  "focus_zh": "sich interessieren、sich entscheiden für",
+  "focus_en": "sich interessieren, sich entscheiden für",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Empfang",
+      "de": "Guten Tag, wie kann ich Ihnen helfen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "对德语课感兴趣",
+      "hint_en": "You're interested in learning German here",
+      "de": "Ich interessiere mich für einen Deutschkurs."
+    },
+    {
+      "role": "other",
+      "speaker": "Empfang",
+      "de": "Wir haben einen Kurs am Abend und einen am Samstag."
+    },
+    {
+      "role": "me",
+      "hint_zh": "选晚上的",
+      "hint_en": "Choose the evening one",
+      "de": "Dann entscheide ich mich für den Abendkurs."
+    },
+    {
+      "role": "other",
+      "speaker": "Empfang",
+      "de": "Gern. Der kostet dreihundert Euro, ohne Buch."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问教材多少钱",
+      "hint_en": "Ask what the book costs",
+      "de": "Und wie viel muss ich für das Buch bezahlen?"
+    }
+  ]
+}

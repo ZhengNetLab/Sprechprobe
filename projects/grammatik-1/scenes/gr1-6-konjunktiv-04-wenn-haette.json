@@ -1,0 +1,44 @@
+{
+  "id": "gr1-6-konjunktiv-04-wenn-haette",
+  "title": "Kaffeepause · 要是有更多时间",
+  "title_en": "Kaffeepause · If only you had time",
+  "context_zh": "你最近很累，想多去山里，可是房租高，没法少工作。朋友看出你压力大。",
+  "context_en": "You're worn out and would love to spend more time in the mountains, but the rent is too high to work less. A friend notices you're stressed.",
+  "focus_zh": "wenn + hätte、wäre",
+  "focus_en": "wenn with hätte and wäre",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Du siehst ganz schön gestresst aus."
+    },
+    {
+      "role": "me",
+      "hint_zh": "感叹时间不够",
+      "hint_en": "If only there were more hours in the day",
+      "de": "Ja, wenn ich nur mehr Zeit hätte!"
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Was würdest du dann machen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "会常去山里",
+      "hint_en": "You'd be up in the mountains far more",
+      "de": "Dann wäre ich viel öfter in den Bergen."
+    },
+    {
+      "role": "other",
+      "speaker": "Lisa",
+      "de": "Dann arbeite doch einfach weniger!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "要不是房租高，马上就这么做",
+      "hint_en": "In a heartbeat, but for the rent",
+      "de": "Wenn die Miete nicht so hoch wäre, sofort!"
+    }
+  ]
+}

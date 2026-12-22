@@ -1,0 +1,42 @@
+{
+  "id": "gr1-1-dativ-02-seit-nach",
+  "title": "Arztpraxis · 膝盖疼",
+  "title_en": "Arztpraxis · A sore knee",
+  "context_zh": "你膝盖疼了一周，跑完步最厉害。周末开始吃止痛药，现在来看医生。",
+  "context_en": "Your knee has hurt for a week, worst after running. You started painkillers at the weekend and are now at the doctor's.",
+  "focus_zh": "seit、nach：从何时起、之后",
+  "focus_en": "seit and nach: since when and after what",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Ärztin",
+      "de": "Wie lange haben Sie die Schmerzen schon?"
+    },
+    {
+      "role": "me",
+      "de": "Seit einer Woche."
+    },
+    {
+      "role": "other",
+      "speaker": "Ärztin",
+      "de": "Und wann ist es am schlimmsten?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "跑完步的时候",
+      "hint_en": "When you've been running",
+      "de": "Nach dem Joggen."
+    },
+    {
+      "role": "other",
+      "speaker": "Ärztin",
+      "de": "Nehmen Sie etwas dagegen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "周末开始吃止痛药",
+      "hint_en": "Painkillers, and when you started",
+      "de": "Ja, seit dem Wochenende nehme ich Schmerztabletten."
+    }
+  ]
+}

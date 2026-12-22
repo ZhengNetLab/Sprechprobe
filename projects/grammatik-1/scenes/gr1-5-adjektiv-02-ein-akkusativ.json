@@ -1,0 +1,44 @@
+{
+  "id": "gr1-5-adjektiv-02-ein-akkusativ",
+  "title": "Gebrauchtwarenladen · 买二手家具",
+  "title_en": "Gebrauchtwarenladen · Second-hand furniture",
+  "context_zh": "你在二手店给新房间买家具：一张小书桌、一盏亮的灯和一个矮架子。",
+  "context_en": "You're furnishing your new room from a second-hand shop: a small desk, a bright lamp and a low shelf.",
+  "focus_zh": "ein 后面的词尾（第四格）",
+  "focus_en": "Endings after ein (accusative)",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Verkäufer",
+      "de": "Suchen Sie etwas Bestimmtes?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "找一张小书桌",
+      "hint_en": "A desk, not a big one",
+      "de": "Ja, ich suche einen kleinen Schreibtisch."
+    },
+    {
+      "role": "other",
+      "speaker": "Verkäufer",
+      "de": "Da habe ich den hier für Sie. Brauchen Sie sonst noch was?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "还要亮的灯和矮架子",
+      "hint_en": "A bright lamp and a low shelf",
+      "de": "Ja, eine helle Lampe und ein niedriges Regal."
+    },
+    {
+      "role": "other",
+      "speaker": "Verkäufer",
+      "de": "Das Regal da kostet vierzig Euro."
+    },
+    {
+      "role": "me",
+      "hint_zh": "问有没有便宜点的",
+      "hint_en": "Ask for something cheaper",
+      "de": "Haben Sie vielleicht auch ein billigeres?"
+    }
+  ]
+}

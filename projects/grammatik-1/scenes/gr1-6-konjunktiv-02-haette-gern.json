@@ -1,0 +1,44 @@
+{
+  "id": "gr1-6-konjunktiv-02-haette-gern",
+  "title": "Telefon · 订餐馆",
+  "title_en": "Telefon · Booking a restaurant",
+  "context_zh": "你打电话给餐馆，订周六晚上七点四个人的位子，想坐露台。",
+  "context_en": "You phone a restaurant to book for four on Saturday at seven, ideally on the terrace.",
+  "focus_zh": "würde gern、hätte gern",
+  "focus_en": "würde gern and hätte gern",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Kellner",
+      "de": "Gasthaus zur Post, guten Tag!"
+    },
+    {
+      "role": "me",
+      "hint_zh": "说要订位",
+      "hint_en": "You want to make a booking",
+      "de": "Guten Tag, ich würde gern einen Tisch reservieren."
+    },
+    {
+      "role": "other",
+      "speaker": "Kellner",
+      "de": "Sehr gern. Für wann denn?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "周六七点，四个人",
+      "hint_en": "Saturday at seven, party of four",
+      "de": "Für Samstag um sieben. Wir wären zu viert."
+    },
+    {
+      "role": "other",
+      "speaker": "Kellner",
+      "de": "Moment … ja, das geht. Haben Sie noch einen Wunsch?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "想坐露台",
+      "hint_en": "You'd like to sit on the terrace",
+      "de": "Ja, wir hätten gern einen Platz auf der Terrasse."
+    }
+  ]
+}

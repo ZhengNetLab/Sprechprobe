@@ -1,0 +1,44 @@
+{
+  "id": "gr1-5-adjektiv-06-plural",
+  "title": "Markt · 买水果和蔬菜",
+  "title_en": "Markt · Fruit and vegetables",
+  "context_zh": "你在市场上想买草莓，但卖完了，就改买深色的樱桃，再加六个大番茄。",
+  "context_en": "You want strawberries at the market, but they've sold out. You take the dark cherries instead, plus six large tomatoes.",
+  "focus_zh": "复数的词尾",
+  "focus_en": "Plural endings",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Verkäuferin",
+      "de": "Was darf es sein?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "问还有没有新鲜草莓",
+      "hint_en": "Ask for fresh strawberries",
+      "de": "Haben Sie noch frische Erdbeeren?"
+    },
+    {
+      "role": "other",
+      "speaker": "Verkäuferin",
+      "de": "Leider nicht, aber die Kirschen sind heute sehr süß."
+    },
+    {
+      "role": "me",
+      "hint_zh": "那就要这种深色的",
+      "hint_en": "Fine, you'll have the dark ones",
+      "de": "Gut, dann nehme ich die dunklen Kirschen hier."
+    },
+    {
+      "role": "other",
+      "speaker": "Verkäuferin",
+      "de": "Ein Pfund? Gern. Sonst noch etwas?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "还要六个大番茄",
+      "hint_en": "Tomatoes: six, and big",
+      "de": "Ja, sechs große Tomaten, bitte."
+    }
+  ]
+}

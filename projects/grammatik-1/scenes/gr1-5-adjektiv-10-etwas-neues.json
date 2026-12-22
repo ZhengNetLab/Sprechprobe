@@ -1,0 +1,44 @@
+{
+  "id": "gr1-5-adjektiv-10-etwas-neues",
+  "title": "Telefon · 聊聊近况",
+  "title_en": "Telefon · Catching up",
+  "context_zh": "你和 Lena 打电话聊近况。最近没什么特别的事，你想周末一起做点开心的事，吃饭想吃辣的。",
+  "context_en": "You're catching up with Lena on the phone. Nothing much has happened, but you'd like to do something nice together at the weekend and eat something spicy.",
+  "focus_zh": "etwas、nichts 加形容词",
+  "focus_en": "etwas and nichts plus adjective",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Na, wie läuft es bei dir?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "还好，没什么特别的",
+      "hint_en": "Fine, nothing special to report",
+      "de": "Ganz gut, es gibt nichts Besonderes."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Hast du am Wochenende schon was vor?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "还没有，提议一起做点开心的事",
+      "hint_en": "Not yet. Suggest doing something nice",
+      "de": "Noch nicht. Lass uns doch etwas Schönes machen!"
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Gute Idee! Wir könnten essen gehen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "好，这次想吃辣的",
+      "hint_en": "Yes, but spicy food this time",
+      "de": "Gern, aber diesmal bitte etwas Scharfes."
+    }
+  ]
+}

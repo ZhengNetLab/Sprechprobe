@@ -1,0 +1,55 @@
+{
+  "id": "gr1-2-wechsel-07-vor-hinter",
+  "title": "Telefon · 在哪儿碰头和停车",
+  "title_en": "Telefon · Meeting up and parking",
+  "context_zh": "你站在办公楼正门口等朋友。他开车来，不知道停哪儿。楼后面可以停，你的车也在那里，但车库门口不能停。",
+  "context_en": "You're waiting at the main entrance of an office building. Your friend is driving and needs a parking space. You can park round the back, where your own car is, but the garage must be kept clear.",
+  "focus_zh": "vor、hinter：位置和停车",
+  "focus_en": "vor and hinter: meeting and parking",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Ich bin gleich da. Wo bist du?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "站在正门口",
+      "hint_en": "At the main entrance",
+      "de": "Ich stehe vor dem Haupteingang."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Und wo kann ich parken?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "让他开到楼后面",
+      "hint_en": "Send him round the back",
+      "de": "Fahr einfach hinter das Gebäude."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Darf man da denn stehen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "可以，你的车也停在那里",
+      "hint_en": "Sure, yours is parked there too",
+      "de": "Klar, mein Auto steht auch hinter dem Haus."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Super, ich sehe schon eine Lücke."
+    },
+    {
+      "role": "me",
+      "hint_zh": "提醒他别堵车库门",
+      "hint_en": "Warn him not to block the garage",
+      "de": "Aber stell dich nicht vor die Garage!"
+    }
+  ]
+}

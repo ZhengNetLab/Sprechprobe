@@ -1,0 +1,44 @@
+{
+  "id": "gr1-3-perfekt-03-trennbar",
+  "title": "WG · 客人要来了",
+  "title_en": "WG · Guests on their way",
+  "context_zh": "室友的父母马上到。你已经收拾了厨房，早上买了菜，刚把垃圾拿下楼。",
+  "context_en": "Your flatmate's parents are about to arrive. You've tidied the kitchen, done the shopping this morning and just taken the rubbish down.",
+  "focus_zh": "可分动词的过去分词",
+  "focus_en": "Past participles of separable verbs",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Meine Eltern kommen gleich! Ist alles fertig?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "差不多，厨房收拾好了",
+      "hint_en": "Nearly. The kitchen is tidy",
+      "de": "Fast. Die Küche habe ich schon aufgeräumt."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Super. Haben wir genug zu essen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "早上买过菜了",
+      "hint_en": "Yes, you went shopping this morning",
+      "de": "Ja, ich habe heute Morgen eingekauft."
+    },
+    {
+      "role": "other",
+      "speaker": "Nina",
+      "de": "Und der Müll?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "刚拿下楼",
+      "hint_en": "Just taken down",
+      "de": "Den habe ich gerade runtergebracht."
+    }
+  ]
+}

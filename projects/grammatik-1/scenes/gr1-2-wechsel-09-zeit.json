@@ -1,0 +1,44 @@
+{
+  "id": "gr1-2-wechsel-09-zeit",
+  "title": "Büro · 试用期和休假",
+  "title_en": "Büro · Probation and time off",
+  "context_zh": "你一个月前入职，试用期还有五个月。圣诞和新年之间你要休假。新同事和你聊天。",
+  "context_en": "You started a month ago and have five months of probation left. You're off between Christmas and New Year. A colleague is chatting with you.",
+  "focus_zh": "vor、in、zwischen 表示时间",
+  "focus_en": "vor, in and zwischen for time",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Kollegin",
+      "de": "Wann hast du hier angefangen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "一个月前才来",
+      "hint_en": "Only a month back",
+      "de": "Erst vor einem Monat."
+    },
+    {
+      "role": "other",
+      "speaker": "Kollegin",
+      "de": "Und wann ist deine Probezeit vorbei?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "还有五个月",
+      "hint_en": "Five months to go",
+      "de": "In fünf Monaten."
+    },
+    {
+      "role": "other",
+      "speaker": "Kollegin",
+      "de": "Nimmst du vorher noch Urlaub?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "圣诞和新年之间不在",
+      "hint_en": "Yes, between Christmas and New Year",
+      "de": "Ja, zwischen den Feiertagen bin ich weg."
+    }
+  ]
+}

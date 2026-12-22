@@ -1,0 +1,44 @@
+{
+  "id": "gr1-1-dativ-04-bei",
+  "title": "Telefon · 你去哪儿了",
+  "title_en": "Telefon · Where have you been?",
+  "context_zh": "Lena 一直打不通你的电话。你上午在上班，下午看牙，周末要去奥格斯堡的朋友家。",
+  "context_en": "Lena couldn't reach you. You were at work this morning and at the dentist this afternoon. At the weekend you're visiting friends in Augsburg.",
+  "focus_zh": "bei：在某人那里、在上班",
+  "focus_en": "bei: at someone's place, at work",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Ich habe dich heute Nachmittag angerufen. Wo warst du?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "在看牙，手机关了",
+      "hint_en": "Dentist, phone off",
+      "de": "Beim Zahnarzt, da war mein Handy aus."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Und heute Vormittag? Da habe ich es auch schon versucht."
+    },
+    {
+      "role": "me",
+      "hint_zh": "上午在上班",
+      "hint_en": "You were working",
+      "de": "Da war ich bei der Arbeit."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Sehen wir uns dann am Wochenende?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "不行，在奥格斯堡的朋友家",
+      "hint_en": "No, you're staying with friends in Augsburg",
+      "de": "Leider nicht, da bin ich bei meinen Freunden in Augsburg."
+    }
+  ]
+}

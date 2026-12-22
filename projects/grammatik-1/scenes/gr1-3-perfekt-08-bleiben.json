@@ -1,0 +1,44 @@
+{
+  "id": "gr1-3-perfekt-08-bleiben",
+  "title": "Reise · 火车停在半路",
+  "title_en": "Reise · Stuck on a train",
+  "context_zh": "你坐的火车半路停了，因为前面出了事故。你一直坐着看书，晚了很久才到 Lena 家。",
+  "context_en": "Your train stopped halfway because of an accident up ahead. You stayed in your seat and read, and got to Lena's very late.",
+  "focus_zh": "bleiben、passieren 用 sein",
+  "focus_en": "bleiben and passieren take sein",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Da bist du ja endlich! Ich habe mir schon Sorgen gemacht."
+    },
+    {
+      "role": "me",
+      "hint_zh": "道歉，火车突然停了",
+      "hint_en": "Apologise. The train suddenly stopped",
+      "de": "Tut mir leid, der Zug ist plötzlich stehen geblieben."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Mitten auf der Strecke? Warum das denn?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "前面出了事故",
+      "hint_en": "An accident up ahead",
+      "de": "Weiter vorn ist ein Unfall passiert."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Und du musstest die ganze Zeit warten?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "就坐着看书",
+      "hint_en": "Yes, you just sat there and read",
+      "de": "Ja, ich bin einfach sitzen geblieben und habe gelesen."
+    }
+  ]
+}

@@ -1208,5 +1208,3155 @@
       "file": "ed467b76b1b0b289.mp3",
       "duration": 2.1
     }
+  ],
+  "gr1-1-dativ-01-mit": [
+    {
+      "file": "f71566f718107314.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "a24140d1e2d559b6.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "050c3143adec16f1.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "37e6f0795487a341.mp3",
+      "duration": 1.4
+    },
+    {
+      "male": {
+        "file": "d50fa95d839d3aad.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "8967a78981a53f78.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "36e959c69a522ee1.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "6160f74109faf3d3.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "e0c8ed42586f01b3.mp3",
+        "duration": 3.5
+      }
+    }
+  ],
+  "gr1-1-dativ-02-seit-nach": [
+    {
+      "file": "21df10a2fbce870e.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "ecdb5e483bfe9fdd.mp3",
+        "duration": 1.5
+      },
+      "female": {
+        "file": "87e862f7744ba3e9.mp3",
+        "duration": 1.4
+      }
+    },
+    {
+      "file": "63ff874ae03e08d9.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "4bb594dcd04f8bb0.mp3",
+        "duration": 1.3
+      },
+      "female": {
+        "file": "1669e2c64dd95b28.mp3",
+        "duration": 1.3
+      }
+    },
+    {
+      "file": "e2d6deffd5a7a986.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "1ba5e8c98aaf60c5.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "47d8930ca8773e2e.mp3",
+        "duration": 3.3
+      }
+    }
+  ],
+  "gr1-1-dativ-03-zu-nach": [
+    {
+      "file": "d2718f891f4dea32.mp3",
+      "duration": 1.3
+    },
+    {
+      "male": {
+        "file": "68b6dca5bdb4de10.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "d8c9cc724fbb0caa.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "e4957bfed5a03349.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "d862e632066885f6.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "160a0d9717ade6d6.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "49cafa439c0aff33.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "c2ba8e9336ff98c1.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "9eca7ee773ce77c2.mp3",
+        "duration": 2.7
+      }
+    }
+  ],
+  "gr1-1-dativ-04-bei": [
+    {
+      "file": "2672bee7dfe4e28a.mp3",
+      "duration": 3.5
+    },
+    {
+      "male": {
+        "file": "06f80f7f3db4d792.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "38859e2d91cd7d76.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "50339480b7c31fdb.mp3",
+      "duration": 3.5
+    },
+    {
+      "male": {
+        "file": "eadb40a700668427.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "e107af76c394c2eb.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "6f88dcd570b3815e.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "a9b566daddaaf2c9.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "a392e6122e6c9bb8.mp3",
+        "duration": 3.5
+      }
+    }
+  ],
+  "gr1-1-dativ-05-von-aus": [
+    {
+      "file": "cc9edc099907cb57.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "a2e30db66d018e5c.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "b434eb81d85ce9d5.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "effe80bd9a572667.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "3c0411246fc97fb9.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "85e2fc039a7fa111.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "f0a34e8d29d55302.mp3",
+      "duration": 1.3
+    },
+    {
+      "male": {
+        "file": "2a090c106dae3d4f.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "3b347ce3ce711d56.mp3",
+        "duration": 3.5
+      }
+    }
+  ],
+  "gr1-1-dativ-06-gegenueber-ausser-ab": [
+    {
+      "file": "5dd8614e1ca8f24d.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "518f91eb07d19b80.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "fa06019827bd110e.mp3",
+        "duration": 2.2
+      }
+    },
+    {
+      "file": "b3a84c20a53f39b1.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "0e3a3da01c7199b9.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "31f3c12a70eeee37.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "b3584fda794acfda.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "db9240505546d7eb.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "e644aa6eabd8570c.mp3",
+        "duration": 3
+      }
+    }
+  ],
+  "gr1-1-dativ-07-helfen-gehoeren": [
+    {
+      "file": "9d6e585fbe75a906.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "30ab658873da9517.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "e0bc4990190b7832.mp3",
+        "duration": 2
+      }
+    },
+    {
+      "file": "d6db8d4455fd4b02.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "872da8628142b5d4.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "5a79c2cd23eaa04e.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "b438de0003a2b366.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "bc25ccc6db28a091.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "51502f21e0e62c0f.mp3",
+        "duration": 2.4
+      }
+    }
+  ],
+  "gr1-1-dativ-08-gefallen-passen": [
+    {
+      "file": "159ec2527b2b03fa.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "1a9d2d0663535896.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "31b90e8924e8b981.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "f6898a3eeaf0ac83.mp3",
+      "duration": 5.3
+    },
+    {
+      "male": {
+        "file": "471a939103db1d28.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "c54d20b56518ed11.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "c023000fe671553f.mp3",
+      "duration": 1.6
+    },
+    {
+      "male": {
+        "file": "146d5c7edfbbb026.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "37804bfd79522d79.mp3",
+        "duration": 3.1
+      }
+    }
+  ],
+  "gr1-1-dativ-09-mir-ist": [
+    {
+      "file": "da8bc7c5d36a0f12.mp3",
+      "duration": 2.9
+    },
+    {
+      "male": {
+        "file": "cc75100c474b4f33.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "00bf43df6b8acd1d.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "96c4c79969f7d606.mp3",
+      "duration": 1.6
+    },
+    {
+      "male": {
+        "file": "95205128230951bd.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "1a5a01d43ebc7b2b.mp3",
+        "duration": 3.4
+      }
+    },
+    {
+      "file": "719847b9b1ba2e0a.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "c06679b59ddccd92.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "73125313f136ba61.mp3",
+        "duration": 3.2
+      }
+    }
+  ],
+  "gr1-1-dativ-10-schenken": [
+    {
+      "file": "ba25f40fe6490fa7.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "04ff0f63ea023772.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "ee7011071fb1cf62.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "516a5bd742138d0c.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "9ea74e202ca9e354.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "22784277c62e5b38.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "e1c5407a70491e34.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "f0b96d95e59c2ad0.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "3608dcc1469f6c4a.mp3",
+        "duration": 2.7
+      }
+    }
+  ],
+  "gr1-2-wechsel-01-stellen-stehen": [
+    {
+      "file": "32861e312d242cec.mp3",
+      "duration": 1.6
+    },
+    {
+      "male": {
+        "file": "2e90d34fe3c3c2b4.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "955949d4ac82e177.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "63a3de61b5154e69.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "7ced155a3437db9f.mp3",
+        "duration": 2.3
+      },
+      "female": {
+        "file": "5c1b47ef53968300.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "6d05a3f25c7e2ea3.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "97135cf3ab32be0d.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "44f984fb77ba5d4d.mp3",
+        "duration": 1.9
+      }
+    }
+  ],
+  "gr1-2-wechsel-02-legen-liegen": [
+    {
+      "file": "53501fa029fc1eda.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "6043ca63ebb03b68.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "fef1019e5aed21d7.mp3",
+        "duration": 2.3
+      }
+    },
+    {
+      "file": "ed8b93687d4ae7fb.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "df4faafe99eec5f5.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "4c76d25650700339.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "c47baa6109f6eb5a.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "62a845b84a9627a1.mp3",
+        "duration": 1.7
+      },
+      "female": {
+        "file": "35b80144db5e8ff7.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "a59c1ade784cd962.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "5707c4479f0641a8.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "86ac247aacd570cc.mp3",
+        "duration": 2.6
+      }
+    }
+  ],
+  "gr1-2-wechsel-03-haengen": [
+    {
+      "file": "5900181498948f51.mp3",
+      "duration": 1.6
+    },
+    {
+      "male": {
+        "file": "730ecf7f55b9d7c3.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "3685665ca857fb55.mp3",
+        "duration": 2
+      }
+    },
+    {
+      "file": "b48cdef46aa95b18.mp3",
+      "duration": 1.7
+    },
+    {
+      "male": {
+        "file": "83185d23dc853646.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "c63f448706a8fc44.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "a9ac9830d2e060c4.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "b3e4ad8978037ced.mp3",
+        "duration": 1.7
+      },
+      "female": {
+        "file": "7035027576c74b06.mp3",
+        "duration": 1.8
+      }
+    }
+  ],
+  "gr1-2-wechsel-04-setzen-sitzen": [
+    {
+      "file": "b2e8ac4421929e8c.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "7ef59e467a0030aa.mp3",
+        "duration": 1.7
+      },
+      "female": {
+        "file": "015d62f2a0926779.mp3",
+        "duration": 1.6
+      }
+    },
+    {
+      "file": "10eeb7cb46377fa4.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "c98b5d5d0715d22a.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "33ff34869b7326b1.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "38aa22b0c8e36a54.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "94ff9c751a192e69.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "41ce5032e7095994.mp3",
+        "duration": 2.1
+      }
+    }
+  ],
+  "gr1-2-wechsel-05-in": [
+    {
+      "file": "1376fc03105eb33a.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "110a1b4ea242cb4a.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "90dd2ac258d2bfa5.mp3",
+        "duration": 2.9
+      }
+    },
+    {
+      "file": "2e1cf4f3c8d5b32c.mp3",
+      "duration": 3.2
+    },
+    {
+      "male": {
+        "file": "b397f04f6fb0506c.mp3",
+        "duration": 3.4
+      },
+      "female": {
+        "file": "18776493ab2b0edc.mp3",
+        "duration": 3.5
+      }
+    },
+    {
+      "file": "6d8dd18dd45ca466.mp3",
+      "duration": 1.3
+    },
+    {
+      "male": {
+        "file": "97434ea7446af57a.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "d92ed60e76e65ffa.mp3",
+        "duration": 2.5
+      }
+    }
+  ],
+  "gr1-2-wechsel-06-an-auf": [
+    {
+      "file": "1f3e7d7f3f9b652d.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "99cb7efbed5227ae.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "cf72a08fd7141033.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "40b97a1d12055034.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "e3f5c8e51640d1d6.mp3",
+        "duration": 3.4
+      },
+      "female": {
+        "file": "5cc1d44a4a6f410d.mp3",
+        "duration": 3.4
+      }
+    },
+    {
+      "file": "192c811f591c97d1.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "370923ebb5be60ff.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "f46f8fc9084801be.mp3",
+        "duration": 2.9
+      }
+    }
+  ],
+  "gr1-2-wechsel-07-vor-hinter": [
+    {
+      "file": "8f0e9958be911da0.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "5fbc565f9ccbc7c2.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "e3566e47dacfd28f.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "6e29664128b2ce07.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "d001ef607afc667f.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "90d9dfd29cd91925.mp3",
+        "duration": 2
+      }
+    },
+    {
+      "file": "966e34979cdc0164.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "d23ea03cac085722.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "acd910dd85cf8c78.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "5d1f5f1b2a809419.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "ffb2628c76447df4.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "dbb41f7501bb0b27.mp3",
+        "duration": 2.5
+      }
+    }
+  ],
+  "gr1-2-wechsel-08-bewegung-am-ort": [
+    {
+      "file": "af929c325e562ca0.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "9f47735468947eb9.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "cd0b6edf7d32d628.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "418409501632155b.mp3",
+      "duration": 1.7
+    },
+    {
+      "male": {
+        "file": "0340fa68b487a4b0.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "04a002e67719a1ea.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "59439c79ccdc0822.mp3",
+      "duration": 1.3
+    },
+    {
+      "male": {
+        "file": "0a4c1f6df3d29a3e.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "47676e2f5168ff74.mp3",
+        "duration": 2.7
+      }
+    }
+  ],
+  "gr1-2-wechsel-09-zeit": [
+    {
+      "file": "0d6b91a3b66055ed.mp3",
+      "duration": 1.7
+    },
+    {
+      "male": {
+        "file": "d7831090d9dcfc46.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "4c53aa1d487745f3.mp3",
+        "duration": 1.7
+      }
+    },
+    {
+      "file": "c0003fca961275a2.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "848effe088504640.mp3",
+        "duration": 1.6
+      },
+      "female": {
+        "file": "d52e47abc9242a09.mp3",
+        "duration": 1.6
+      }
+    },
+    {
+      "file": "b08dc815f4032f44.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "2a6212b7058365bc.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "f6f5e9d3ba30ba8f.mp3",
+        "duration": 2.8
+      }
+    }
+  ],
+  "gr1-2-wechsel-10-unter-ueber": [
+    {
+      "file": "b8bdbca1066433e1.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "f2918b3f374321fb.mp3",
+        "duration": 1.8
+      },
+      "female": {
+        "file": "047404e51623218d.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "25bc02c347ea5cef.mp3",
+      "duration": 1.3
+    },
+    {
+      "male": {
+        "file": "1ced2f81423f8017.mp3",
+        "duration": 4.1
+      },
+      "female": {
+        "file": "c7e3951e73aaea91.mp3",
+        "duration": 4.2
+      }
+    },
+    {
+      "file": "5d958aa39f85c268.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "dcada445c3dc2ee0.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "d4bbf44619fdf8f3.mp3",
+        "duration": 2.3
+      }
+    }
+  ],
+  "gr1-3-perfekt-01-bewegung": [
+    {
+      "file": "2cf2d9a7ced354eb.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "6f39d4fb9a5e84fd.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "4ba26dd48e6a56ae.mp3",
+        "duration": 2.6
+      }
+    },
+    {
+      "file": "eaa3f8af525a5b35.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "e29cc1f23ea54a77.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "6278b46a081ec4a5.mp3",
+        "duration": 3.9
+      }
+    },
+    {
+      "file": "1502677fd53c5b28.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "b3999e5a9120822b.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "c7ebf775c72a68c2.mp3",
+        "duration": 3.1
+      }
+    }
+  ],
+  "gr1-3-perfekt-02-regelmaessig": [
+    {
+      "file": "7ec486cc8409cfce.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "585ae8337cb6a6e5.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "53ef0f82acd51e66.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "1d1a7edf88d8d76d.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "f880141d89b61a35.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "971daf47063dc7a7.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "c89ecc531bbb2f1f.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "e52a23e6ffb8d2c2.mp3",
+        "duration": 3.6
+      },
+      "female": {
+        "file": "a70d1bd9340bc98b.mp3",
+        "duration": 3.8
+      }
+    }
+  ],
+  "gr1-3-perfekt-03-trennbar": [
+    {
+      "file": "7fa774f37f86d911.mp3",
+      "duration": 2.9
+    },
+    {
+      "male": {
+        "file": "e575758e0fab1228.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "82b510cd8038e9f8.mp3",
+        "duration": 3.1
+      }
+    },
+    {
+      "file": "e4eedd97834a19b6.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "103b39fba849f809.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "e95a64ff94031924.mp3",
+        "duration": 2.6
+      }
+    },
+    {
+      "file": "6e4f380eb057fa1f.mp3",
+      "duration": 1
+    },
+    {
+      "male": {
+        "file": "8d3bd3659516d52a.mp3",
+        "duration": 2.3
+      },
+      "female": {
+        "file": "213c38a329aa018d.mp3",
+        "duration": 2.2
+      }
+    }
+  ],
+  "gr1-3-perfekt-04-ohne-ge": [
+    {
+      "file": "7a8e1a7b3ba03ce2.mp3",
+      "duration": 3.8
+    },
+    {
+      "male": {
+        "file": "d8ea1d5a0851798f.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "997c15908c70618e.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "5cc74a70f2d8dfc1.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "568bc46adaa2e321.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "cd5910a6f87ff320.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "13a0079d4b8b1694.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "36b1d22324c5ccba.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "cdc895c097699f1e.mp3",
+        "duration": 3.1
+      }
+    }
+  ],
+  "gr1-3-perfekt-05-ieren": [
+    {
+      "file": "30302561b5dc82f7.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "3572824d3504db74.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "f8b615f236eb6de4.mp3",
+        "duration": 3.1
+      }
+    },
+    {
+      "file": "b73bf51c78198a58.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "743fe941b1f0da08.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "deeb7ed5f6e73baa.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "95ec4cbe89e96abc.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "75d7cebbbb06c1ca.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "0d4d534695deca64.mp3",
+        "duration": 2.9
+      }
+    }
+  ],
+  "gr1-3-perfekt-06-stark": [
+    {
+      "file": "b31e00130a7d3bb5.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "252ebbefd6e78db9.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "7fa2b742fadfab95.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "file": "71e5d19bb4346e8d.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "7e5b99c0100a9a57.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "e5b48406448b2875.mp3",
+        "duration": 3.1
+      }
+    },
+    {
+      "file": "01c5a22e8e311eb3.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "a0ace572e1e3c6d4.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "5bfebd868180da74.mp3",
+        "duration": 3.6
+      }
+    }
+  ],
+  "gr1-3-perfekt-07-veraenderung": [
+    {
+      "file": "597fa30105028e48.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "235aac4cbce71a49.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "aa4375f9a60def54.mp3",
+        "duration": 2.6
+      }
+    },
+    {
+      "file": "ec104217a163d114.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "acf3586cad249d44.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "f15c295e0eba1fbf.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "file": "b0fe23570ea8edc5.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "d5699beeb0aa2aa5.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "5404e42efa552309.mp3",
+        "duration": 2.8
+      }
+    }
+  ],
+  "gr1-3-perfekt-08-bleiben": [
+    {
+      "file": "bdfaad594e68edae.mp3",
+      "duration": 3.6
+    },
+    {
+      "male": {
+        "file": "5286f087afb3cee4.mp3",
+        "duration": 3.4
+      },
+      "female": {
+        "file": "b7ac3b5fbdb2cf0f.mp3",
+        "duration": 3.4
+      }
+    },
+    {
+      "file": "ef4c103123568683.mp3",
+      "duration": 3.1
+    },
+    {
+      "male": {
+        "file": "1b1aec75cce55e5d.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "cdd0e3297cfe203c.mp3",
+        "duration": 2.6
+      }
+    },
+    {
+      "file": "ab2cefed8a4b2cd5.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "f2aaf00d164ec3d7.mp3",
+        "duration": 3.4
+      },
+      "female": {
+        "file": "481586a76fcd286b.mp3",
+        "duration": 3.6
+      }
+    }
+  ],
+  "gr1-3-perfekt-09-gemischt": [
+    {
+      "file": "c5ec544022f35c00.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "e4ca5b10d258dfb4.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "615b995912fb4175.mp3",
+        "duration": 2.9
+      }
+    },
+    {
+      "file": "cb2b640135d1cff3.mp3",
+      "duration": 3.5
+    },
+    {
+      "male": {
+        "file": "2398cac80597b229.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "d28321b609a5161a.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "b627c72ea65250ef.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "e2400cdd07039b3d.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "4e0b968b270a9953.mp3",
+        "duration": 3
+      }
+    }
+  ],
+  "gr1-3-perfekt-10-reflexiv": [
+    {
+      "file": "c8050f9b7285d829.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "fa9161ba3f76e917.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "2e0d33424f35c874.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "e868b5083993acf0.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "c3a652b00999b333.mp3",
+        "duration": 3.6
+      },
+      "female": {
+        "file": "f8e5578b1005f8c0.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "0332ec97c19009f9.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "c8525183cd786c22.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "d78d2d0b068b5d85.mp3",
+        "duration": 2.8
+      }
+    }
+  ],
+  "gr1-4-nebensatz-01-weil": [
+    {
+      "file": "40a4b486e6ce3a9a.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "659a065f75bcce72.mp3",
+        "duration": 1.9
+      },
+      "female": {
+        "file": "08af7508e38eca5b.mp3",
+        "duration": 1.9
+      }
+    },
+    {
+      "file": "c3613aa87275384d.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "3498100dfaa37778.mp3",
+        "duration": 3.8
+      },
+      "female": {
+        "file": "a26b193cd2371149.mp3",
+        "duration": 4
+      }
+    },
+    {
+      "file": "340c1b4b1aee20e1.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "ca0c51513e1a53bf.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "023cbae222937cc3.mp3",
+        "duration": 3
+      }
+    }
+  ],
+  "gr1-4-nebensatz-02-dass": [
+    {
+      "file": "07d5f305ea2ad744.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "6ab7d7f0f9072c5c.mp3",
+        "duration": 3.6
+      },
+      "female": {
+        "file": "496a60ffb5c71f84.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "416d72059d8f8f5f.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "ec7a2f4fcebcb990.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "cbd5c967a16717d9.mp3",
+        "duration": 2.6
+      }
+    },
+    {
+      "file": "59f126c8c2d9c270.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "4f15f1b25f74fea8.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "00cf8d298ef2dfa9.mp3",
+        "duration": 3.8
+      }
+    }
+  ],
+  "gr1-4-nebensatz-03-wenn": [
+    {
+      "file": "a7f798ea0c473687.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "2011553973445a72.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "f2217e399a2c0162.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "342908eabb11ec3a.mp3",
+      "duration": 1.7
+    },
+    {
+      "male": {
+        "file": "623b3c642fa19211.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "e91d74ce711b3c64.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "e93abd54e72a2eb1.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "91d11ede585a070d.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "38cb7c6f439ada87.mp3",
+        "duration": 2.4
+      }
+    }
+  ],
+  "gr1-4-nebensatz-04-wenn-vorn": [
+    {
+      "file": "21fe6dbc7e78b3bf.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "79e66d0d58b99af8.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "ae39fac90efe2d8e.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "4a3217e4ff8bcf1b.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "eccee48962822a6c.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "3739a6dd69fb909b.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "file": "db5d7dbc5c5cf74f.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "847de41245a41c01.mp3",
+        "duration": 3.8
+      },
+      "female": {
+        "file": "27ee67766ac22fe5.mp3",
+        "duration": 4.2
+      }
+    }
+  ],
+  "gr1-4-nebensatz-05-ob": [
+    {
+      "file": "37bbaa1c1b593b4e.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "8eba7a4369846c01.mp3",
+        "duration": 4.2
+      },
+      "female": {
+        "file": "55264fe0420bc3f8.mp3",
+        "duration": 4.1
+      }
+    },
+    {
+      "file": "7cc7e8686917a310.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "2d4947429b038925.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "b00cbb476b3b9c33.mp3",
+        "duration": 2.7
+      }
+    },
+    {
+      "file": "17c4f276e1b266af.mp3",
+      "duration": 4.4
+    },
+    {
+      "male": {
+        "file": "9a45ce2575bc629d.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "8ebae82f0be6cbc7.mp3",
+        "duration": 4
+      }
+    }
+  ],
+  "gr1-4-nebensatz-06-fragewort": [
+    {
+      "male": {
+        "file": "6b84a5961bd94acc.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "1d16e203493c1edc.mp3",
+        "duration": 3.4
+      }
+    },
+    {
+      "file": "9449b89a14649215.mp3",
+      "duration": 4.5
+    },
+    {
+      "male": {
+        "file": "429a61efda35be14.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "f51d387c4d421c3c.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "a015d40c2222065a.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "ac78f162aedcc9a7.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "457b2d7740bad76f.mp3",
+        "duration": 2.7
+      }
+    },
+    {
+      "file": "5cb543d28f1e3013.mp3",
+      "duration": 2.7
+    }
+  ],
+  "gr1-4-nebensatz-07-trennbar": [
+    {
+      "file": "abe6f1b431204ea7.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "b9c7dd0350c7a257.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "bc4be02d3efe8f10.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "file": "38efbdf2375e3a9a.mp3",
+      "duration": 3.8
+    },
+    {
+      "male": {
+        "file": "f2e0b893106f0d1a.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "fb54cda6d2fbd43a.mp3",
+        "duration": 2.9
+      }
+    },
+    {
+      "file": "9215dfce4db71016.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "f30c6fdbd19adf96.mp3",
+        "duration": 3.9
+      },
+      "female": {
+        "file": "4607899ae351228f.mp3",
+        "duration": 3.8
+      }
+    }
+  ],
+  "gr1-4-nebensatz-08-modalverb": [
+    {
+      "file": "640d48ead9fce811.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "f5578ca25de7e5b4.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "a6f2d5274322e981.mp3",
+        "duration": 3.9
+      }
+    },
+    {
+      "file": "7a60c1de9072df07.mp3",
+      "duration": 1.4
+    },
+    {
+      "male": {
+        "file": "9a49cb40c1c965ed.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "91b8d22a85d08e06.mp3",
+        "duration": 3.6
+      }
+    },
+    {
+      "file": "65303676e15864d6.mp3",
+      "duration": 3.7
+    },
+    {
+      "male": {
+        "file": "5b68d97ea372296f.mp3",
+        "duration": 3.5
+      },
+      "female": {
+        "file": "262f7e5e5bcee869.mp3",
+        "duration": 3.5
+      }
+    }
+  ],
+  "gr1-4-nebensatz-09-perfekt": [
+    {
+      "file": "bcfcee66f74042d1.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "bba724c6d0774358.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "286d5bbabc6fadd2.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "462b75d76d04c575.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "f724499489ce476f.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "bcca0eb2e7d0846f.mp3",
+        "duration": 3.5
+      }
+    },
+    {
+      "file": "f838aa5aae72ff00.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "a78fceadd5866254.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "745e4ca32538c6c6.mp3",
+        "duration": 2.7
+      }
+    }
+  ],
+  "gr1-4-nebensatz-10-bevor-bis": [
+    {
+      "file": "81762fbaad91b8b4.mp3",
+      "duration": 1.3
+    },
+    {
+      "male": {
+        "file": "2ee31c7f71790e27.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "3ffe68c4cc22967f.mp3",
+        "duration": 3.1
+      }
+    },
+    {
+      "file": "c776aefb5ec2acb5.mp3",
+      "duration": 3.5
+    },
+    {
+      "male": {
+        "file": "4fd2e97da56ff082.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "f2fa442715dec76e.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "150ed714c0a5e2d7.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "1e88f97bbb8a5c66.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "53dad1bb965045e3.mp3",
+        "duration": 3
+      }
+    }
+  ],
+  "gr1-5-adjektiv-01-ein-nominativ": [
+    {
+      "file": "60bb0988cc11e442.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "616c134a42b6728b.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "fab3b09a267c27b4.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "f462f386e8328a07.mp3",
+      "duration": 1.4
+    },
+    {
+      "male": {
+        "file": "15a6f4e0bb3fd3ba.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "892563892471381e.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "file": "55b0a576a79aaf1f.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "55f7a8cb6612bf7a.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "1bdc91fcc7f8f8ba.mp3",
+        "duration": 3.3
+      }
+    }
+  ],
+  "gr1-5-adjektiv-02-ein-akkusativ": [
+    {
+      "file": "bf2c99a8948b00b6.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "59473b8d7b6195f1.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "a0b4dc3f8842c255.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "b81f9e66d45f886b.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "bc25da1f0ab8599e.mp3",
+        "duration": 3.8
+      },
+      "female": {
+        "file": "3664954bf20c0d4c.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "8e3aae8d78795d0b.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "3b629a3e0543efe2.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "96256eaffaeb7ca3.mp3",
+        "duration": 2.4
+      }
+    }
+  ],
+  "gr1-5-adjektiv-03-der-nominativ": [
+    {
+      "file": "8454ffab815288ac.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "098255b4dc225048.mp3",
+        "duration": 1.9
+      },
+      "female": {
+        "file": "9c2f52b782a80464.mp3",
+        "duration": 1.6
+      }
+    },
+    {
+      "file": "12a2761663d552c8.mp3",
+      "duration": 1.6
+    },
+    {
+      "male": {
+        "file": "fd95c6718f94956f.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "b7d266c5f148b10e.mp3",
+        "duration": 2.4
+      }
+    },
+    {
+      "file": "002e808d6903937b.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "eeddb39c3b630814.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "607ff88fe7ccd0fa.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "a3886381b5acb733.mp3",
+      "duration": 1.5
+    },
+    {
+      "male": {
+        "file": "0be45c2abd523bc2.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "9a3e325db2d8089d.mp3",
+        "duration": 2.8
+      }
+    }
+  ],
+  "gr1-5-adjektiv-04-der-akkusativ": [
+    {
+      "file": "de293b9ac33d5c9d.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "103e043edda149df.mp3",
+        "duration": 1.7
+      },
+      "female": {
+        "file": "04245ec832527f18.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "dc38fb36cdcdb209.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "1c5584270d00555e.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "0289d3bcbe356933.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "79529737c487851a.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "5eec45da1c65f1b5.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "5526aedb98c91fe0.mp3",
+        "duration": 3
+      }
+    }
+  ],
+  "gr1-5-adjektiv-05-dativ": [
+    {
+      "file": "802441fd97792cdc.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "2abf3f3485e35ba6.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "5d2202919ec93561.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "eccb082779da3d93.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "2b5b1afb0e550aad.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "5f7ad3bc5b518f22.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "50b0251331fa720a.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "e1b3893c08e4580f.mp3",
+        "duration": 2.3
+      },
+      "female": {
+        "file": "52919ca5e8baf42d.mp3",
+        "duration": 2.5
+      }
+    }
+  ],
+  "gr1-5-adjektiv-06-plural": [
+    {
+      "file": "34be0c57ce152e69.mp3",
+      "duration": 1.2
+    },
+    {
+      "male": {
+        "file": "637ed458f92e5ed5.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "ed19ec1b10e60e67.mp3",
+        "duration": 2
+      }
+    },
+    {
+      "file": "6fc44d8c1925a488.mp3",
+      "duration": 3.7
+    },
+    {
+      "male": {
+        "file": "346eb49126dbed87.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "3b9db07ec9aefdef.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "0c4a853054617694.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "df02c37b35ff6b26.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "61413f8891b7a09f.mp3",
+        "duration": 2.6
+      }
+    }
+  ],
+  "gr1-5-adjektiv-07-ohne-artikel": [
+    {
+      "file": "43c19ad7090627a2.mp3",
+      "duration": 1.5
+    },
+    {
+      "male": {
+        "file": "209d0d037e282f1e.mp3",
+        "duration": 1.7
+      },
+      "female": {
+        "file": "0da6696285d70eba.mp3",
+        "duration": 1.7
+      }
+    },
+    {
+      "file": "b99b6edc279ffee7.mp3",
+      "duration": 3.9
+    },
+    {
+      "male": {
+        "file": "497a350fc4144b72.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "70836c7f7229eca5.mp3",
+        "duration": 2.9
+      }
+    },
+    {
+      "file": "f6039efba392fdcb.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "b8adbb41704556ae.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "0b5d995ba403c328.mp3",
+        "duration": 3.7
+      }
+    }
+  ],
+  "gr1-5-adjektiv-08-mein-kein": [
+    {
+      "file": "d2a0a6f77f62eb99.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "430697bec3573421.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "22b772d259f864e6.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "c3f9f238ee04f35d.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "0d412abbfb44510e.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "8f856f52d15ed35c.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "cdab80f4e0b49851.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "8eff0d9fc385b2f5.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "0bd63b1f92163685.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "3161f2231dbbaee2.mp3",
+      "duration": 3.6
+    },
+    {
+      "male": {
+        "file": "cabefcbfb702d1bb.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "43f509f00adce4f6.mp3",
+        "duration": 3.3
+      }
+    }
+  ],
+  "gr1-5-adjektiv-09-vergleich": [
+    {
+      "file": "aabfba7049376194.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "f1cc1f8d93dbaa55.mp3",
+        "duration": 1.9
+      },
+      "female": {
+        "file": "9483401ee1fd8ba4.mp3",
+        "duration": 2
+      }
+    },
+    {
+      "file": "b5d7c82b913d3b4f.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "1b18c082ce0e040e.mp3",
+        "duration": 3.6
+      },
+      "female": {
+        "file": "1cbe493feeab1b47.mp3",
+        "duration": 3.7
+      }
+    },
+    {
+      "file": "744ace670323a7fd.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "630b4dc8559e3411.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "f9a204da0308291f.mp3",
+        "duration": 3.3
+      }
+    }
+  ],
+  "gr1-5-adjektiv-10-etwas-neues": [
+    {
+      "file": "b958ad1662160335.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "85f8ae4d7332dee7.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "b6f13f821a1bc1d0.mp3",
+        "duration": 2.7
+      }
+    },
+    {
+      "file": "a9e094ba30ff729e.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "cc32ae3388f178bc.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "fe841c6bd58fa4b8.mp3",
+        "duration": 3.1
+      }
+    },
+    {
+      "file": "945b6d2abdf4a2bd.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "f027fb84abf0a467.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "a9f81d855614f275.mp3",
+        "duration": 3.3
+      }
+    }
+  ],
+  "gr1-6-konjunktiv-01-koennten": [
+    {
+      "file": "69b0f230fdad5ce9.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "a1b6d6cc861b0405.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "dd36712596bdd2cc.mp3",
+        "duration": 2.4
+      }
+    },
+    {
+      "file": "a52f042300504b70.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "6285e48644830049.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "d2b31d9c153c46fa.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "file": "49359cdf25b77394.mp3",
+      "duration": 3.4
+    },
+    {
+      "male": {
+        "file": "b654b1354d8d2aa4.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "5982588e6ee91f23.mp3",
+        "duration": 2.9
+      }
+    }
+  ],
+  "gr1-6-konjunktiv-02-haette-gern": [
+    {
+      "file": "2c22038c492f3fbd.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "142f85369280e30f.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "d68fb67e1fca55b3.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "file": "9dc278b16a6cabb0.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "bc9e483e16be81f5.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "2de2b91ca0be7615.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "bba93054222f034d.mp3",
+      "duration": 4.3
+    },
+    {
+      "male": {
+        "file": "715e7a36704496ac.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "93000dfec4e0ec03.mp3",
+        "duration": 3.1
+      }
+    }
+  ],
+  "gr1-6-konjunktiv-03-wuerde": [
+    {
+      "file": "7ea3d99ef75e5f1c.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "54be012b8a304391.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "8d7828458b3d056a.mp3",
+        "duration": 2.7
+      }
+    },
+    {
+      "file": "1787522cd2d2340e.mp3",
+      "duration": 3.4
+    },
+    {
+      "male": {
+        "file": "46fa3790a886424c.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "0d5b5b4491664b19.mp3",
+        "duration": 2.2
+      }
+    },
+    {
+      "file": "e183b48f993a7300.mp3",
+      "duration": 1.2
+    },
+    {
+      "male": {
+        "file": "de356ac046ab8e11.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "3af928986d14f028.mp3",
+        "duration": 3
+      }
+    }
+  ],
+  "gr1-6-konjunktiv-04-wenn-haette": [
+    {
+      "file": "02852ed9511c1ad2.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "713d834c26ece56e.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "fd1330d7687e39db.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "8a9ce4b7e202a9e1.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "76ef4155905a24a5.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "403d986c78063a4e.mp3",
+        "duration": 2.6
+      }
+    },
+    {
+      "file": "a2478ccea105c94e.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "7f35eeda1a35a763.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "579b38156ae0164f.mp3",
+        "duration": 3.2
+      }
+    }
+  ],
+  "gr1-6-konjunktiv-05-an-deiner-stelle": [
+    {
+      "file": "0559465612bbbef4.mp3",
+      "duration": 3.1
+    },
+    {
+      "male": {
+        "file": "9e40d9fb6eb7aa99.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "2ef3a0ea3139dfb9.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "5ec9519bcd8bb341.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "cbf1e51464555f6c.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "83d0b99d276aacaa.mp3",
+        "duration": 2.2
+      }
+    },
+    {
+      "file": "035eba84bab71c60.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "a127a6543f004d14.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "64fc481d0b232cad.mp3",
+        "duration": 2.6
+      }
+    }
+  ],
+  "gr1-6-konjunktiv-06-sollte": [
+    {
+      "file": "9219b0ccbffbeffe.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "039dd2a4b6f211e3.mp3",
+        "duration": 2
+      },
+      "female": {
+        "file": "ef75176066684de0.mp3",
+        "duration": 2.1
+      }
+    },
+    {
+      "file": "9e1795184b246b8a.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "64d04f8ea47e640e.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "e4e0186ca2496244.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "58baf4ebc4e4b8be.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "29e0dcbfb65283d5.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "c2709dfb63ad5607.mp3",
+        "duration": 2.4
+      }
+    }
+  ],
+  "gr1-6-konjunktiv-07-haette-partizip": [
+    {
+      "file": "8d5c7a2f4f80bb95.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "7b6bf63c721f03ac.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "681599ef01c8c977.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "43f4cafe6a5899d9.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "0fd67e50c71b6a5c.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "ac7fbbf5518c51a7.mp3",
+        "duration": 2.9
+      }
+    },
+    {
+      "file": "7c9910c7a5dcca82.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "af720e0ad5a88f66.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "0b63d9c86e58066c.mp3",
+        "duration": 3.3
+      }
+    }
+  ],
+  "gr1-6-konjunktiv-08-waere-partizip": [
+    {
+      "file": "32e23024e4c67034.mp3",
+      "duration": 3.2
+    },
+    {
+      "male": {
+        "file": "a5cdebbb3619b035.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "d7252445d9d6ade9.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "64ee9ce859435b28.mp3",
+      "duration": 1.4
+    },
+    {
+      "male": {
+        "file": "a37b337631492304.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "87029cc09e764300.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "0e76424589cc0e9b.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "55e835e5c5edbcc6.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "d05cf80d3cbf0d40.mp3",
+        "duration": 3
+      }
+    }
+  ],
+  "gr1-6-konjunktiv-09-haette-sollen": [
+    {
+      "file": "49c592590755823c.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "15f683931d462e17.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "7dd69c415faf4f6b.mp3",
+        "duration": 3
+      }
+    },
+    {
+      "file": "f727cee8fc57a920.mp3",
+      "duration": 2.9
+    },
+    {
+      "male": {
+        "file": "1459828a2b2ca50c.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "81b9a750e5d896a4.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "057c6356ccdcbaf6.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "3905ddda1169dd1f.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "f96c3d20a140f0a4.mp3",
+        "duration": 3.5
+      }
+    }
+  ],
+  "gr1-6-konjunktiv-10-es-waere-schoen": [
+    {
+      "file": "feabaa36448ca6c0.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "d1539970fb69e0a2.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "50ddca00cf831fa9.mp3",
+        "duration": 3.9
+      }
+    },
+    {
+      "file": "0c976e844422d6af.mp3",
+      "duration": 4
+    },
+    {
+      "male": {
+        "file": "da3f8e32aa749f53.mp3",
+        "duration": 4.2
+      },
+      "female": {
+        "file": "9cd4b40a685eef85.mp3",
+        "duration": 4.3
+      }
+    },
+    {
+      "file": "f8cabe59655627ff.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "8cf78eabe2cf2686.mp3",
+        "duration": 2.2
+      },
+      "female": {
+        "file": "3afd6762bc216ff0.mp3",
+        "duration": 2.1
+      }
+    }
+  ],
+  "gr1-7-praeposition-01-auf": [
+    {
+      "file": "28b213477f3d8223.mp3",
+      "duration": 3.3
+    },
+    {
+      "male": {
+        "file": "6587915bc92b366d.mp3",
+        "duration": 2.7
+      },
+      "female": {
+        "file": "d19722277661f6ed.mp3",
+        "duration": 2.9
+      }
+    },
+    {
+      "file": "f0a34e8d29d55302.mp3",
+      "duration": 1.3
+    },
+    {
+      "male": {
+        "file": "84e35f6bc4c13109.mp3",
+        "duration": 3.8
+      },
+      "female": {
+        "file": "ab97de2a68dd8b72.mp3",
+        "duration": 4
+      }
+    },
+    {
+      "file": "24bf734622cb4aab.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "3cd0d4d544a22c81.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "90ec0dbba82213ad.mp3",
+        "duration": 2.8
+      }
+    }
+  ],
+  "gr1-7-praeposition-02-ueber": [
+    {
+      "file": "bc3199243310e3de.mp3",
+      "duration": 2.3
+    },
+    {
+      "male": {
+        "file": "ea438fd97d7d1bcf.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "aeb6c331eda34dde.mp3",
+        "duration": 2.7
+      }
+    },
+    {
+      "file": "52e074ea1c0e1245.mp3",
+      "duration": 3.6
+    },
+    {
+      "male": {
+        "file": "997c89f8c83449cd.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "d2d72184d88b299b.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "ee70921e486a31a5.mp3",
+      "duration": 2.5
+    },
+    {
+      "male": {
+        "file": "b1668f22edf60d08.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "8fbdf1d21df7a4ae.mp3",
+        "duration": 2.8
+      }
+    }
+  ],
+  "gr1-7-praeposition-03-an": [
+    {
+      "file": "8ddb15dad5c0ee46.mp3",
+      "duration": 3.2
+    },
+    {
+      "male": {
+        "file": "0beb2eba1f1fe55a.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "67ba1fd2464e52c9.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "3b90e11aa687c5c3.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "f15ad3e18d007c9f.mp3",
+        "duration": 2.8
+      },
+      "female": {
+        "file": "c164a954be161752.mp3",
+        "duration": 2.7
+      }
+    },
+    {
+      "file": "7beb2554fdb029ff.mp3",
+      "duration": 3.5
+    },
+    {
+      "male": {
+        "file": "c9b5b2191ed37b73.mp3",
+        "duration": 3.4
+      },
+      "female": {
+        "file": "b90c30ccbe7c3edb.mp3",
+        "duration": 3.6
+      }
+    }
+  ],
+  "gr1-7-praeposition-04-fuer": [
+    {
+      "file": "793d316da4527095.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "298751499fd39fb4.mp3",
+        "duration": 2.5
+      },
+      "female": {
+        "file": "5aefd17d22f243dd.mp3",
+        "duration": 2.7
+      }
+    },
+    {
+      "file": "4804cc8151791df3.mp3",
+      "duration": 3.5
+    },
+    {
+      "male": {
+        "file": "d4679b5413f5e07f.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "0796f68e7556f83d.mp3",
+        "duration": 2.5
+      }
+    },
+    {
+      "file": "6048b1b0a10e6cce.mp3",
+      "duration": 3.4
+    },
+    {
+      "male": {
+        "file": "5d38a8a1df3a0967.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "eef3c7119d9d068c.mp3",
+        "duration": 2.7
+      }
+    }
+  ],
+  "gr1-7-praeposition-05-um": [
+    {
+      "file": "5276d60c56bd8f41.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "6852d7c959653f00.mp3",
+        "duration": 3.7
+      },
+      "female": {
+        "file": "77a91db22a4ea3d7.mp3",
+        "duration": 3.4
+      }
+    },
+    {
+      "file": "f1368125dcde5882.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "ad0ab57944a84837.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "7b595a6abc54feed.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "file": "b29ebc065c9823ec.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "0aee58c8fd7cc866.mp3",
+        "duration": 2.1
+      },
+      "female": {
+        "file": "3ab0d11a2e260347.mp3",
+        "duration": 2.1
+      }
+    }
+  ],
+  "gr1-7-praeposition-06-mit-ueber": [
+    {
+      "file": "1e5a33104206928e.mp3",
+      "duration": 2.1
+    },
+    {
+      "male": {
+        "file": "e4140134e3cdff1b.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "70f40aed9d5070f9.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "file": "ab2d82cc195d74cf.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "a4e1f3be8a1fb13c.mp3",
+        "duration": 2.9
+      },
+      "female": {
+        "file": "76822b3f748d7c66.mp3",
+        "duration": 2.8
+      }
+    },
+    {
+      "file": "cb3e21af680abe0c.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "dda4f301c4cbdb6c.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "7a7b9c083491225e.mp3",
+        "duration": 3.4
+      }
+    }
+  ],
+  "gr1-7-praeposition-07-nach": [
+    {
+      "file": "684408ff528ba3d5.mp3",
+      "duration": 2.4
+    },
+    {
+      "male": {
+        "file": "758feaa5e44381a2.mp3",
+        "duration": 2.4
+      },
+      "female": {
+        "file": "80d833fa05af6840.mp3",
+        "duration": 2.4
+      }
+    },
+    {
+      "file": "ec56e76f79eb852b.mp3",
+      "duration": 2
+    },
+    {
+      "male": {
+        "file": "f3d3a96544c8b851.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "ea60c39f734ca09e.mp3",
+        "duration": 3.5
+      }
+    },
+    {
+      "file": "adeb6153d4ab4251.mp3",
+      "duration": 3.6
+    },
+    {
+      "male": {
+        "file": "86d3c0cd2760c12d.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "fbe4e77e0458e915.mp3",
+        "duration": 3.1
+      }
+    }
+  ],
+  "gr1-7-praeposition-08-vor-von": [
+    {
+      "file": "aa59a9fb0ab79bad.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "fdf4a0071d7b99af.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "40d1615a4fc233ed.mp3",
+        "duration": 3.4
+      }
+    },
+    {
+      "file": "148f420315eba345.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "55c3531765e2a252.mp3",
+        "duration": 3.2
+      },
+      "female": {
+        "file": "30d160642b52db1c.mp3",
+        "duration": 3.4
+      }
+    },
+    {
+      "file": "4439d6f92a8c8034.mp3",
+      "duration": 2.9
+    },
+    {
+      "male": {
+        "file": "67a7d297eeadf693.mp3",
+        "duration": 2.3
+      },
+      "female": {
+        "file": "c4b68534a023665e.mp3",
+        "duration": 2.4
+      }
+    }
+  ],
+  "gr1-7-praeposition-09-worauf-auf-wen": [
+    {
+      "file": "202be7652d81e4e6.mp3",
+      "duration": 2.7
+    },
+    {
+      "male": {
+        "file": "38e72801c172b960.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "a3665a1132fddf76.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "002f1f75e5ea153e.mp3",
+      "duration": 1.8
+    },
+    {
+      "male": {
+        "file": "921652498559ecf7.mp3",
+        "duration": 3.3
+      },
+      "female": {
+        "file": "ea70f6f486ac474f.mp3",
+        "duration": 3.3
+      }
+    },
+    {
+      "file": "bffad863da3d0546.mp3",
+      "duration": 2.2
+    },
+    {
+      "male": {
+        "file": "ff035cec00ca8bc9.mp3",
+        "duration": 1.9
+      },
+      "female": {
+        "file": "7570cd9dee6ca233.mp3",
+        "duration": 1.8
+      }
+    },
+    {
+      "file": "60ed194bfd5ad10d.mp3",
+      "duration": 2.8
+    },
+    {
+      "male": {
+        "file": "90c301069914fbf5.mp3",
+        "duration": 2.6
+      },
+      "female": {
+        "file": "0a860dd8eeb609b1.mp3",
+        "duration": 2.9
+      }
+    }
+  ],
+  "gr1-7-praeposition-10-darauf-dass": [
+    {
+      "file": "456e2fa79299fec1.mp3",
+      "duration": 1.9
+    },
+    {
+      "male": {
+        "file": "a096f576685ca64a.mp3",
+        "duration": 3
+      },
+      "female": {
+        "file": "7cb0d7e34d2fe99c.mp3",
+        "duration": 3.2
+      }
+    },
+    {
+      "file": "7ec5615ed812bc9c.mp3",
+      "duration": 2.6
+    },
+    {
+      "male": {
+        "file": "21973eb6cb4e707e.mp3",
+        "duration": 4.2
+      },
+      "female": {
+        "file": "151f3a2746805513.mp3",
+        "duration": 4.2
+      }
+    },
+    {
+      "file": "44045c2ad1c1c4fc.mp3",
+      "duration": 3
+    },
+    {
+      "male": {
+        "file": "7cc0c87d42c987e7.mp3",
+        "duration": 3.1
+      },
+      "female": {
+        "file": "15d2b9bc8bdb7b0c.mp3",
+        "duration": 3.2
+      }
+    }
   ]
 }

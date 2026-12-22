@@ -1,0 +1,44 @@
+{
+  "id": "gr1-6-konjunktiv-09-haette-sollen",
+  "title": "Streit · 忘了联系朋友",
+  "title_en": "Streit · A friend is cross with you",
+  "context_zh": "你昨晚和 Lisa 有约，却没去也没说一声。她很生气，Jonas 来告诉你。",
+  "context_en": "You were meant to meet Lisa last night but didn't turn up or let her know. She's cross, and Jonas tells you.",
+  "focus_zh": "hätte … sollen、können、müssen",
+  "focus_en": "hätte with sollen, können and müssen",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Lisa ist ziemlich sauer auf dich."
+    },
+    {
+      "role": "me",
+      "hint_zh": "知道，本该打电话",
+      "hint_en": "You know. A call was the least she deserved",
+      "de": "Ich weiß, ich hätte sie anrufen sollen."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Sie hat den ganzen Abend auf dich gewartet."
+    },
+    {
+      "role": "me",
+      "hint_zh": "至少可以发个消息",
+      "hint_en": "Not even a text, and you regret it",
+      "de": "Ich hätte ihr wenigstens schreiben können."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Und was machst du jetzt?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "去道歉，早该这么做",
+      "hint_en": "Say sorry, which was overdue",
+      "de": "Mich entschuldigen. Das hätte ich gleich machen müssen."
+    }
+  ]
+}

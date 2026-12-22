@@ -1,0 +1,44 @@
+{
+  "id": "gr1-6-konjunktiv-10-es-waere-schoen",
+  "title": "Nachbarn · 邻居家太吵",
+  "title_en": "Nachbarn · Music next door",
+  "context_zh": "晚上邻居家音乐很响，你去敲门。邻居在过生日，你请他小声一点，十一点以后关上窗户。",
+  "context_en": "Your neighbour's music is loud, so you knock on the door. It's his birthday party. You ask him to turn it down and to shut the windows from eleven.",
+  "focus_zh": "委婉地提要求",
+  "focus_en": "Asking tactfully",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Nachbar",
+      "de": "Oh, guten Abend! Sind wir zu laut?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "有点，委婉地请他小声些",
+      "hint_en": "A little. Ask nicely for less volume",
+      "de": "Ein bisschen. Es wäre schön, wenn Sie leiser machen könnten."
+    },
+    {
+      "role": "other",
+      "speaker": "Nachbar",
+      "de": "Natürlich, entschuldigen Sie! Ich habe heute Geburtstag."
+    },
+    {
+      "role": "me",
+      "hint_zh": "祝贺他，请他十一点后关窗",
+      "hint_en": "Congratulate him. Windows shut from eleven?",
+      "de": "Oh, alles Gute! Könnten Sie ab elf die Fenster zumachen?"
+    },
+    {
+      "role": "other",
+      "speaker": "Nachbar",
+      "de": "Klar, machen wir. Möchten Sie ein Stück Kuchen?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "欣然接受",
+      "hint_en": "Accept with pleasure",
+      "de": "Da würde ich nicht Nein sagen!"
+    }
+  ]
+}

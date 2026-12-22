@@ -1,0 +1,44 @@
+{
+  "id": "gr1-3-perfekt-04-ohne-ge",
+  "title": "Büro · 忘了同事的送别会",
+  "title_en": "Büro · The party you forgot",
+  "context_zh": "昨天大家给同事 Lena 办送别会，你忘了去，也没收到 Jonas 的消息。",
+  "context_en": "Yesterday everyone gave your colleague Lena a farewell party. You forgot, and you never got Jonas's message either.",
+  "focus_zh": "be-、ver- 开头的动词不加 ge-",
+  "focus_en": "No ge- with be- and ver- verbs",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Wo warst du denn gestern? Wir haben Lenas Abschied gefeiert."
+    },
+    {
+      "role": "me",
+      "hint_zh": "完全忘了",
+      "hint_en": "It slipped your mind completely",
+      "de": "Oh nein, das habe ich total vergessen!"
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Ich habe dir doch extra noch geschrieben."
+    },
+    {
+      "role": "me",
+      "hint_zh": "奇怪，没收到消息",
+      "hint_en": "Odd, nothing reached you",
+      "de": "Komisch, ich habe keine Nachricht bekommen."
+    },
+    {
+      "role": "other",
+      "speaker": "Jonas",
+      "de": "Lena hat am Ende sogar gesungen."
+    },
+    {
+      "role": "me",
+      "hint_zh": "可惜错过了最精彩的",
+      "hint_en": "A pity, you missed the best part",
+      "de": "Schade, dann habe ich ja das Beste verpasst."
+    }
+  ]
+}

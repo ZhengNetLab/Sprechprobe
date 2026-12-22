@@ -1,0 +1,44 @@
+{
+  "id": "gr1-3-perfekt-10-reflexiv",
+  "title": "Besuch · 走错路迟到",
+  "title_en": "Besuch · Lost on the way",
+  "context_zh": "你去 Lena 家做客，记错了街道，走错了路，一路赶来还是迟到了。",
+  "context_en": "You're visiting Lena. You got the street wrong and lost your way, and although you hurried, you're late.",
+  "focus_zh": "反身动词用 haben",
+  "focus_en": "Reflexive verbs take haben",
+  "lines": [
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Da bist du ja! Ist alles okay?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "没事，只是走错路了",
+      "hint_en": "Yes, you just got lost",
+      "de": "Ja, ich habe mich nur verlaufen."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Wirklich? Du warst doch schon mal hier."
+    },
+    {
+      "role": "me",
+      "hint_zh": "对，但是记错街道了",
+      "hint_en": "True, but you got the street wrong",
+      "de": "Stimmt, aber ich habe mich in der Straße geirrt."
+    },
+    {
+      "role": "other",
+      "speaker": "Lena",
+      "de": "Jetzt setz dich erst mal. Willst du was trinken?"
+    },
+    {
+      "role": "me",
+      "hint_zh": "好啊，一路赶得很急",
+      "hint_en": "Yes please, it was such a rush",
+      "de": "Gern, ich habe mich so beeilt!"
+    }
+  ]
+}
