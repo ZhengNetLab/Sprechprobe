@@ -1,12 +1,15 @@
 // Progress export and import: moves learning progress between devices (or
-// keeps a backup) as a JSON file. Only progress travels: the FSRS cards and
-// the review log. Settings stay per device, and projects are downloaded
-// again from the library; the file lists which ones were added.
+// keeps a backup) as a JSON file. Only progress travels: the FSRS cards,
+// the review log and which scenes are marked as learned in shadowing. Settings
+// stay per device, and projects are downloaded again from the library; the
+// file lists which ones were added.
 //
 // Import merges instead of replacing, so an old backup can never wipe newer
 // progress: per scene the card with the later last review wins, and review
 // log entries are added unless the same review (scene + time) is already here.
 import type { CardRecord, ReviewRecord, Store } from './db.ts';
+import { learnedMarks, putLearnedMarks } from './shadowing.ts';
+import type { LearnedMark, LearnedMarks } from './shadowing.ts';
 import { LocalizedError, t, titleOf, uiLanguage } from './i18n.ts';
 
 const APP = 'sprechprobe';
@@ -22,10 +25,17 @@ export interface ProgressFile {
   projects: { id: string; title: string }[];
   cards: CardRecord[];
   reviews: ReviewRecord[];
+  /** Missing in files from before shadowing existed. */
+  learned?: LearnedMarks;
+}
+
+/** Number of scenes a file has progress for. */
+export function scenesIn(file: ProgressFile): number {
+  return new Set([...file.cards.map((c) => c.sceneId), ...Object.keys(file.learned ?? {})]).size;
 }
 
 export interface ImportResult {
-  /** Scenes whose card came from the file (new here, or newer in the file). */
+  /** Scenes whose card or learned mark came from the file (new here, or newer in the file). */
   scenesUpdated: number;
   reviewsAdded: number;
   /** Projects in the file that are not added on this device. */
@@ -33,7 +43,12 @@ export interface ImportResult {
 }
 
 export async function exportProgress(store: Store): Promise<ProgressFile> {
-  const [cards, reviews, projects] = await Promise.all([store.getCards(), store.getReviews(), store.getProjects()]);
+  const [cards, reviews, projects, learned] = await Promise.all([
+    store.getCards(),
+    store.getReviews(),
+    store.getProjects(),
+    learnedMarks(store),
+  ]);
   return {
     app: APP,
     kind: KIND,
@@ -42,6 +57,7 @@ export async function exportProgress(store: Store): Promise<ProgressFile> {
     projects: projects.map((p) => ({ id: p.id, title: titleOf(p) })),
     cards,
     reviews,
+    learned,
   };
 }
 
@@ -94,7 +110,11 @@ export function parseProgress(text: string): ProgressFile {
   const projects = Array.isArray(data.projects)
     ? data.projects.filter((p): p is { id: string; title: string } => isObject(p) && typeof p.id === 'string' && typeof p.title === 'string')
     : [];
-  return { ...(data as unknown as ProgressFile), projects };
+  const validMark = (m: unknown): m is LearnedMark => isObject(m) && typeof m.learned === 'boolean' && typeof m.at === 'number';
+  const learned = isObject(data.learned)
+    ? Object.fromEntries(Object.entries(data.learned).filter((e): e is [string, LearnedMark] => validMark(e[1])))
+    : {};
+  return { ...(data as unknown as ProgressFile), projects, learned };
 }
 
 // --- Merging ---------------------------------------------------------------
@@ -121,9 +141,13 @@ export async function importProgress(store: Store, file: ProgressFile): Promise<
 
   if (newCards.length || newReviews.length) await store.putProgress(newCards, newReviews);
 
+  const marks = await learnedMarks(store);
+  const newMarks = Object.entries(file.learned ?? {}).filter(([id, m]) => m.at > (marks[id]?.at ?? 0));
+  if (newMarks.length) await putLearnedMarks(store, Object.fromEntries(newMarks));
+
   const added = new Set(projects.map((p) => p.id));
   return {
-    scenesUpdated: newCards.length,
+    scenesUpdated: new Set([...newCards.map((c) => c.sceneId), ...newMarks.map(([id]) => id)]).size,
     reviewsAdded: newReviews.length,
     missingProjects: file.projects.filter((p) => !added.has(p.id)),
   };

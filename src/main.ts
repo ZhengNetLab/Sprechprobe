@@ -3,11 +3,13 @@
 //   #/                  library (home): projects on the phone / to add
 //   #/p/<id>            practice one project (chat)
 //   #/p/<id>/scenes     that project's scene list
+//   #/p/<id>/shadowing  go through the project's scenes in order, repeating each line
+//   #/p/<id>/learned    scenes marked as learned while shadowing
 //   #/p/<id>/radio      loop the project's scene audio
 //   #/p/<id>/settings   that project's daily limits, plus the settings below
 //   #/settings          settings and sync
 //
-// The practice view stays mounted while its scene list or the settings are
+// The practice (or shadowing) view stays mounted while its lists or the settings are
 // open, so coming back keeps the scene where it was. Routes are URL hashes,
 // so the phone's back gesture works.
 import './style.css';
@@ -17,7 +19,10 @@ import { loadSettings } from './settings.ts';
 import { openStore } from './db.ts';
 import { createScheduler } from './scheduler.ts';
 import type { Scheduler } from './scheduler.ts';
+import { createShadowing } from './shadowing.ts';
+import type { Shadowing } from './shadowing.ts';
 import type { ProjectData } from './project.ts';
+import { learnedPage } from './pages/learned.ts';
 import { libraryPage } from './pages/library.ts';
 import { radioPage } from './pages/radio.ts';
 import { scenesPage } from './pages/scenes.ts';
@@ -35,8 +40,15 @@ const practiceRoot = h('div', 'route route-practice');
 const pageRoot = h('div', 'route route-page');
 app.replaceChildren(practiceRoot, pageRoot);
 
-/** The project being practised, if any. */
-let active: { project: ProjectData; scheduler: Scheduler; view: PracticeView } | null = null;
+/** The project being practised or shadowed, if any. */
+interface Active {
+  project: ProjectData;
+  scheduler: Scheduler;
+  /** Set when shadowing instead of practising. */
+  shadowing: Shadowing | null;
+  view: PracticeView;
+}
+let active: Active | null = null;
 let openRadio: HTMLElement | null = null;
 let renderCount = 0;
 
@@ -46,22 +58,24 @@ function dropPractice(): void {
   practiceRoot.replaceChildren();
 }
 
-async function practiceFor(id: string, renderId: number): Promise<typeof active> {
-  if (active?.project.id === id) return active;
+async function practiceFor(id: string, shadow: boolean, renderId: number): Promise<Active | null> {
+  if (active?.project.id === id && Boolean(active.shadowing) === shadow) return active;
   dropPractice();
   const project = (await store.getProjects()).find((p) => p.id === id);
   if (!project) return null;
   const scheduler = await createScheduler(project, settings, store);
+  const shadowing = shadow ? await createShadowing(project, store) : null;
   if (renderId !== renderCount) return null;
   const view = mountPractice(practiceRoot, {
     project,
     scheduler,
+    shadowing,
     settings,
     onBack: () => goBack('#/'),
-    onOpenScenes: () => go(`#/p/${id}/scenes`),
+    onOpenScenes: () => go(`#/p/${id}/${shadow ? 'learned' : 'scenes'}`),
     onOpenSettings: () => go(`#/p/${id}/settings`),
   });
-  active = { project, scheduler, view };
+  active = { project, scheduler, shadowing, view };
   return active;
 }
 
@@ -96,10 +110,11 @@ function showPage(page: HTMLElement): void {
 async function render(): Promise<void> {
   const mine = ++renderCount;
   const route = location.hash.replace(/^#/, '') || '/';
+  active?.view.pause(); // first, so the scene doesn't move on when its audio stops
   player.stop();
   openRadio?.remove();
   openRadio = null;
-  const projectMatch = /^\/p\/([a-z0-9-]+)(?:\/(scenes|radio|settings))?$/.exec(route);
+  const projectMatch = /^\/p\/([a-z0-9-]+)(?:\/(scenes|shadowing|learned|radio|settings))?$/.exec(route);
 
   if (projectMatch) {
     const [, id, view] = projectMatch;
@@ -121,11 +136,13 @@ async function render(): Promise<void> {
         return;
       }
     } else {
-      const current = await practiceFor(id, mine);
+      const current = await practiceFor(id, view === 'shadowing' || view === 'learned', mine);
       if (mine !== renderCount) return;
       if (current) {
         if (view === 'scenes') {
           showPage(scenesPage(current.project, current.scheduler, settings, () => goBack(`#/p/${id}`)));
+        } else if (view === 'learned' && current.shadowing) {
+          showPage(learnedPage(current.project, current.shadowing, () => goBack(`#/p/${id}/shadowing`)));
         } else {
           pageRoot.hidden = true;
           pageRoot.replaceChildren();
@@ -151,6 +168,7 @@ async function render(): Promise<void> {
     store,
     settings,
     onOpenProject: (id) => go(`#/p/${id}`),
+    onOpenShadowing: (id) => go(`#/p/${id}/shadowing`),
     onOpenRadio: (id) => go(`#/p/${id}/radio`),
     onOpenProjectSettings: (id) => go(`#/p/${id}/settings`),
     onOpenSettings: () => go('#/settings'),

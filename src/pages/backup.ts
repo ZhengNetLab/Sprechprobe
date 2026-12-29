@@ -4,7 +4,7 @@ import type { Store } from '../db.ts';
 import { button, h } from '../dom.ts';
 import { errorMessage, msg, sceneCount, setText, t, uiLanguage } from '../i18n.ts';
 import type { LocalizedText } from '../i18n.ts';
-import { describeImport, exportFileName, exportProgress, importProgress, parseProgress } from '../progress.ts';
+import { describeImport, exportFileName, exportProgress, importProgress, parseProgress, scenesIn } from '../progress.ts';
 
 /** Phones get the share sheet (save to Files, AirDrop, chat…); computers a normal download. */
 async function saveFile(file: File): Promise<'shared' | 'downloaded' | 'cancelled'> {
@@ -45,7 +45,7 @@ export function backupControls(store: Store, onChanged: () => void): { actions: 
       const data = await exportProgress(store);
       const file = new File([JSON.stringify(data)], exportFileName(), { type: 'application/json' });
       const how = await saveFile(file);
-      if (how !== 'cancelled') show(() => t('exported', { scenes: sceneCount(data.cards.length), file: file.name }), 'ok');
+      if (how !== 'cancelled') show(() => t('exported', { scenes: sceneCount(scenesIn(data)), file: file.name }), 'ok');
     } catch (e) {
       console.error(e);
       show(() => t('exportFailed', { error: errorMessage(e) }), 'error');
@@ -65,7 +65,7 @@ export function backupControls(store: Store, onChanged: () => void): { actions: 
       const date = new Date(file.exportedAt).toLocaleString(uiLanguage(), { dateStyle: 'medium', timeStyle: 'short' });
       const ok = confirm([
         t('importConfirm', { file: chosen.name }),
-        t('importDetails', { date, scenes: file.cards.length, reviews: file.reviews.length }),
+        t('importDetails', { date, scenes: scenesIn(file), reviews: file.reviews.length }),
         t('importMerge'),
       ].join('\n\n'));
       if (!ok) return;

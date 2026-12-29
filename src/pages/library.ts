@@ -16,6 +16,7 @@ export interface LibraryOptions {
   store: Store;
   settings: Settings;
   onOpenProject: (id: string) => void;
+  onOpenShadowing: (id: string) => void;
   onOpenRadio: (id: string) => void;
   onOpenProjectSettings: (id: string) => void;
   onOpenSettings: () => void;
@@ -49,6 +50,8 @@ async function addedCard(project: ProjectData, opts: LibraryOptions, rerender: (
     : h('p', 'project-due', msg('doneForToday'));
   const radio = arrowButton(msg('radio'), () => opts.onOpenRadio(project.id));
   setLabel(radio, 'aria-label', () => `${t('radio')} · ${titleOf(project)}`);
+  const shadowing = arrowButton(msg('shadowing'), () => opts.onOpenShadowing(project.id));
+  setLabel(shadowing, 'aria-label', () => `${t('shadowing')} · ${titleOf(project)}`);
   const settings = button(msg('settings'), 'link-button', () => opts.onOpenProjectSettings(project.id));
   setLabel(settings, 'aria-label', () => `${t('settings')} · ${titleOf(project)}`);
   const remove = button(msg('remove'), 'link-button', async () => {
@@ -67,7 +70,7 @@ async function addedCard(project: ProjectData, opts: LibraryOptions, rerender: (
     h('h3', 'project-title', title),
     project.description ? h('p', 'project-desc', () => descriptionOf(project)) : '',
     h('div', due > 0 ? 'project-today' : 'project-today project-today-done', badge, start),
-    h('div', 'project-actions', project.scenes.length ? radio : '', settings, remove),
+    h('div', 'project-actions', ...(project.scenes.length ? [shadowing, radio] : []), settings, remove),
   );
 }
 
