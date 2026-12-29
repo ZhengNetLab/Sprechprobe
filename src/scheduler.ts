@@ -13,12 +13,14 @@
 //      doesn't stall waiting for a 10-minute step
 // A "day" starts at DAY_START_HOUR local time, so late-night practice
 // counts toward the previous day.
-// One scheduler covers one project: pass that project's scenes. Progress is
+// One scheduler covers one project, with that project's daily limits. Progress is
 // stored per scene id, so it survives removing and re-adding a project.
 import { createEmptyCard, fsrs, generatorParameters, Rating, State } from 'ts-fsrs';
 import type { Card, Grade } from 'ts-fsrs';
 import type { Scene } from './scene.ts';
 import type { Store, ReviewRecord } from './db.ts';
+import type { ProjectData } from './project.ts';
+import { dailyLimits } from './settings.ts';
 import type { Settings } from './settings.ts';
 
 export type SceneRating = 'again' | 'hard' | 'good';
@@ -67,7 +69,8 @@ export interface Scheduler {
   sceneCount: number;
 }
 
-export async function createScheduler(scenes: Scene[], settings: Settings, store: Store): Promise<Scheduler> {
+export async function createScheduler(project: ProjectData, settings: Settings, store: Store): Promise<Scheduler> {
+  const { scenes } = project;
   const byId = new Map(scenes.map((s) => [s.id, s]));
   const cards = new Map<string, Card>();
   for (const { sceneId, card } of await store.getCards()) {
@@ -91,8 +94,9 @@ export async function createScheduler(scenes: Scene[], settings: Settings, store
     const due = (id: string): number => new Date(cards.get(id)!.due).getTime();
     const ids = [...cards.keys()].sort((a, b) => due(a) - due(b));
     const learning = ids.filter((id) => isLearning(cards.get(id)!));
-    const reviewQuota = Math.max(0, settings.reviewLimit - doneToday(now, State.Review));
-    const newQuota = Math.max(0, settings.newPerDay - doneToday(now, State.New));
+    const limits = dailyLimits(settings, project.id);
+    const reviewQuota = Math.max(0, limits.reviewLimit - doneToday(now, State.Review));
+    const newQuota = Math.max(0, limits.newPerDay - doneToday(now, State.New));
     return {
       learningNow: learning.filter((id) => due(id) <= t),
       learningAhead: learning.filter((id) => due(id) <= t + LEARN_AHEAD_MS),
