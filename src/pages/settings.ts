@@ -1,13 +1,15 @@
-// Settings page (spec §9). Every change is saved at once.
+// Settings page (spec §9). Every change is saved at once. Opened for a project,
+// it starts with that project's daily limits.
 import type { MyVoice } from '../audio.ts';
-import type { Settings } from '../settings.ts';
-import { saveSettings } from '../settings.ts';
+import type { DailyLimits, Settings } from '../settings.ts';
+import type { ProjectData } from '../project.ts';
+import { dailyLimits, saveSettings, setDailyLimit } from '../settings.ts';
 import { h } from '../dom.ts';
 import { pageShell } from './page.ts';
 import type { Store } from '../db.ts';
 import { syncControl } from './sync.ts';
 import { backupControls } from './backup.ts';
-import { isLanguage, msg, setLanguage } from '../i18n.ts';
+import { isLanguage, msg, setLanguage, titleOf } from '../i18n.ts';
 import type { LocalizedText } from '../i18n.ts';
 
 function settingText(label: LocalizedText, note?: LocalizedText): HTMLElement {
@@ -28,23 +30,28 @@ function group(title: LocalizedText, ...content: HTMLElement[]): HTMLElement {
   return h('section', 'setting-group', h('h2', 'section-title', title), ...content);
 }
 
-function numberInput(settings: Settings, key: 'newPerDay' | 'reviewLimit', min: number, max: number): HTMLInputElement {
+function limitInput(settings: Settings, projectId: string, key: keyof DailyLimits, max: number): HTMLInputElement {
   const input = h('input', 'setting-number');
   input.type = 'number';
   input.inputMode = 'numeric';
-  input.min = String(min);
+  input.min = '0';
   input.max = String(max);
-  input.value = String(settings[key]);
+  input.value = String(dailyLimits(settings, projectId)[key]);
   input.addEventListener('change', () => {
-    const n = Math.min(max, Math.max(min, Math.round(Number(input.value)) || 0));
+    const n = Math.min(max, Math.max(0, Math.round(Number(input.value)) || 0));
     input.value = String(n);
-    settings[key] = n;
-    saveSettings(settings);
+    setDailyLimit(settings, projectId, key, n);
   });
   return input;
 }
 
-export function settingsPage(settings: Settings, store: Store, onBack: () => void, onContentChanged: () => void): HTMLElement {
+export function settingsPage(
+  settings: Settings,
+  store: Store,
+  onBack: () => void,
+  onContentChanged: () => void,
+  project?: ProjectData,
+): HTMLElement {
   const sync = syncControl(store, settings, 'row', onContentChanged);
   const backup = backupControls(store, onContentChanged);
   const language = h('select');
@@ -89,12 +96,12 @@ export function settingsPage(settings: Settings, store: Store, onBack: () => voi
     'Sprechprobe',
     onBack,
     h('h1', 'display-title', msg('settings')),
+    ...(project ? [group(
+      () => titleOf(project),
+      row(msg('dailyNew'), limitInput(settings, project.id, 'newPerDay', 50), msg('dailyNewHint')),
+      row(msg('dailyReview'), limitInput(settings, project.id, 'reviewLimit', 500), msg('dailyReviewHint')),
+    )] : []),
     group(msg('display'), row(msg('language'), language)),
-    group(
-      msg('practice'),
-      row(msg('dailyNew'), numberInput(settings, 'newPerDay', 0, 50), msg('dailyNewHint')),
-      row(msg('dailyReview'), numberInput(settings, 'reviewLimit', 0, 500), msg('dailyReviewHint')),
-    ),
     group(
       msg('sound'),
       row(msg('answerVoice'), voice, msg('answerVoiceHint')),

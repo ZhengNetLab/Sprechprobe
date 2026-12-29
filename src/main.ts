@@ -4,6 +4,7 @@
 //   #/p/<id>            practice one project (chat)
 //   #/p/<id>/scenes     that project's scene list
 //   #/p/<id>/radio      loop the project's scene audio
+//   #/p/<id>/settings   that project's daily limits, plus the settings below
 //   #/settings          settings and sync
 //
 // The practice view stays mounted while its scene list or the settings are
@@ -50,7 +51,7 @@ async function practiceFor(id: string, renderId: number): Promise<typeof active>
   dropPractice();
   const project = (await store.getProjects()).find((p) => p.id === id);
   if (!project) return null;
-  const scheduler = await createScheduler(project.scenes, settings, store);
+  const scheduler = await createScheduler(project, settings, store);
   if (renderId !== renderCount) return null;
   const view = mountPractice(practiceRoot, {
     project,
@@ -58,7 +59,7 @@ async function practiceFor(id: string, renderId: number): Promise<typeof active>
     settings,
     onBack: () => goBack('#/'),
     onOpenScenes: () => go(`#/p/${id}/scenes`),
-    onOpenSettings: () => go('#/settings'),
+    onOpenSettings: () => go(`#/p/${id}/settings`),
   });
   active = { project, scheduler, view };
   return active;
@@ -98,7 +99,7 @@ async function render(): Promise<void> {
   player.stop();
   openRadio?.remove();
   openRadio = null;
-  const projectMatch = /^\/p\/([a-z0-9-]+)(?:\/(scenes|radio))?$/.exec(route);
+  const projectMatch = /^\/p\/([a-z0-9-]+)(?:\/(scenes|radio|settings))?$/.exec(route);
 
   if (projectMatch) {
     const [, id, view] = projectMatch;
@@ -109,6 +110,14 @@ async function render(): Promise<void> {
       if (project) {
         openRadio = radioPage(project, settings, () => goBack('#/'));
         showPage(openRadio);
+        return;
+      }
+    } else if (view === 'settings') {
+      // Opened from practice (kept mounted) or from the library.
+      const project = (await store.getProjects()).find((p) => p.id === id);
+      if (mine !== renderCount) return;
+      if (project) {
+        showPage(settingsPage(settings, store, () => goBack('#/'), contentChanged, project));
         return;
       }
     } else {
@@ -143,6 +152,7 @@ async function render(): Promise<void> {
     settings,
     onOpenProject: (id) => go(`#/p/${id}`),
     onOpenRadio: (id) => go(`#/p/${id}/radio`),
+    onOpenProjectSettings: (id) => go(`#/p/${id}/settings`),
     onOpenSettings: () => go('#/settings'),
     onContentChanged: contentChanged,
   });

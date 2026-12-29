@@ -4,7 +4,15 @@ import type { MyVoice } from './audio.ts';
 import { defaultLanguage, isLanguage } from './i18n.ts';
 import type { Language } from './i18n.ts';
 
-export interface Settings {
+/** Daily limits of one project (spec §4.5). */
+export interface DailyLimits {
+  /** New scenes introduced per day. */
+  newPerDay: number;
+  /** Most review scenes per day. */
+  reviewLimit: number;
+}
+
+export interface Settings extends DailyLimits {
   language: Language;
   /** Which voice reads my lines: male or female. */
   myVoice: MyVoice;
@@ -12,14 +20,15 @@ export interface Settings {
   autoPlayOther: boolean;
   /** Play the standard audio once when the answer is shown (spec §4.2). */
   autoPlayAnswer: boolean;
-  /** New scenes introduced per day (spec §4.5). */
-  newPerDay: number;
-  /** Most review scenes per day. */
-  reviewLimit: number;
+  /**
+   * Limits per project id. newPerDay and reviewLimit above were once the
+   * limits for every project; they now apply until a project has its own.
+   */
+  projectLimits: Record<string, DailyLimits>;
 }
 
 const KEY = 'sprechprobe.settings';
-const DEFAULTS: Settings = { language: defaultLanguage(), myVoice: 'male', autoPlayOther: true, autoPlayAnswer: true, newPerDay: 5, reviewLimit: 50 };
+const DEFAULTS: Settings = { language: defaultLanguage(), myVoice: 'male', autoPlayOther: true, autoPlayAnswer: true, newPerDay: 5, reviewLimit: 50, projectLimits: {} };
 
 export function loadSettings(): Settings {
   try {
@@ -30,6 +39,17 @@ export function loadSettings(): Settings {
   } catch {
     return { ...DEFAULTS };
   }
+}
+
+export function dailyLimits(settings: Settings, projectId: string): DailyLimits {
+  const { newPerDay, reviewLimit } = settings;
+  return settings.projectLimits[projectId] ?? { newPerDay, reviewLimit };
+}
+
+export function setDailyLimit(settings: Settings, projectId: string, key: keyof DailyLimits, value: number): void {
+  const limits = { ...dailyLimits(settings, projectId), [key]: value };
+  settings.projectLimits = { ...settings.projectLimits, [projectId]: limits };
+  saveSettings(settings);
 }
 
 export function saveSettings(settings: Settings): void {

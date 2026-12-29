@@ -17,6 +17,7 @@ export interface LibraryOptions {
   settings: Settings;
   onOpenProject: (id: string) => void;
   onOpenRadio: (id: string) => void;
+  onOpenProjectSettings: (id: string) => void;
   onOpenSettings: () => void;
   /** Projects were added, removed or updated: drop anything built from old data. */
   onContentChanged: () => void;
@@ -37,7 +38,7 @@ function arrowButton(label: LocalizedText, onClick: () => void): HTMLButtonEleme
 }
 
 async function addedCard(project: ProjectData, opts: LibraryOptions, rerender: () => void): Promise<HTMLElement> {
-  const scheduler = await createScheduler(project.scenes, opts.settings, opts.store);
+  const scheduler = await createScheduler(project, opts.settings, opts.store);
   const due = scheduler.remaining();
   const open = () => opts.onOpenProject(project.id);
   const title = button(() => titleOf(project), 'project-open', open);
@@ -48,6 +49,8 @@ async function addedCard(project: ProjectData, opts: LibraryOptions, rerender: (
     : h('p', 'project-due', msg('doneForToday'));
   const radio = arrowButton(msg('radio'), () => opts.onOpenRadio(project.id));
   setLabel(radio, 'aria-label', () => `${t('radio')} · ${titleOf(project)}`);
+  const settings = button(msg('settings'), 'link-button', () => opts.onOpenProjectSettings(project.id));
+  setLabel(settings, 'aria-label', () => `${t('settings')} · ${titleOf(project)}`);
   const remove = button(msg('remove'), 'link-button', async () => {
     const ok = confirm([t('removeProject', { title: titleOf(project) }), t('removeProjectDetail')].join('\n\n'));
     if (!ok) return;
@@ -64,7 +67,7 @@ async function addedCard(project: ProjectData, opts: LibraryOptions, rerender: (
     h('h3', 'project-title', title),
     project.description ? h('p', 'project-desc', () => descriptionOf(project)) : '',
     h('div', due > 0 ? 'project-today' : 'project-today project-today-done', badge, start),
-    h('div', 'project-actions', project.scenes.length ? radio : '', remove),
+    h('div', 'project-actions', project.scenes.length ? radio : '', settings, remove),
   );
 }
 

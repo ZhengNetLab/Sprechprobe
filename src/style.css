@@ -237,6 +237,7 @@ h1, h2, h3, p { margin: 0; }
 .project-due strong { font-weight: 750; }
 .project-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .project-actions > .link-button { margin-inline-start: auto; }
+.project-actions > .link-button + .link-button { margin-inline-start: 0; }
 
 .project-available {
   display: flex;
