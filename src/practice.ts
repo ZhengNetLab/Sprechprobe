@@ -7,8 +7,13 @@
 //   answer-shown    [Continue]
 //   rating          [Again] [Hard] [Good]               → next scene, recordings cleared
 //
+// Shadowing (opts.shadowing set) uses the same chat without ratings:
+//   my-line / repeated  my line is shown and played; [Hold to repeat] [Replay or Compare] [Next]
+//   scene-end           [Learned it] [Next scene]
+//
 // Hold to talk: press and hold records, release sends, slide up cancels (§4.4).
-// Which scene comes next is decided by the FSRS scheduler (scheduler.ts).
+// Which scene comes next is decided by the FSRS scheduler (scheduler.ts), or
+// by the project order when shadowing (shadowing.ts).
 import type { Line, OtherLine, Scene } from './scene.ts';
 import { lineText, sceneLanguage } from './scene.ts';
 import type { ProjectData } from './project.ts';
@@ -18,24 +23,28 @@ import * as recorder from './recorder.ts';
 import { onPress } from './press.ts';
 import type { Settings } from './settings.ts';
 import type { SceneRating, Scheduler } from './scheduler.ts';
+import type { Shadowing } from './shadowing.ts';
 import { button, contentText, h, sceneHeading } from './dom.ts';
 import { icon, iconButton } from './icons.ts';
 import { contentLang, localized, msg, setLabel, setText, t, titleOf, uiLanguage } from './i18n.ts';
 import type { LocalizedText } from './i18n.ts';
 
-type Phase = 'other-speaking' | 'my-turn' | 'recorded' | 'answer-shown' | 'rating';
+type Phase = 'other-speaking' | 'my-turn' | 'recorded' | 'answer-shown' | 'rating' | 'my-line' | 'repeated' | 'scene-end';
 
 export interface PracticeOptions {
   project: ProjectData;
   scheduler: Scheduler;
+  /** Set to shadow the scenes in order instead of practising them. */
+  shadowing: Shadowing | null;
   settings: Settings;
   onOpenSettings: () => void;
+  /** The scene list, or the learned scenes when shadowing. */
   onOpenScenes: () => void;
   onBack: () => void;
 }
 
 export interface PracticeView {
-  /** Call after settings change: updates the count, or looks for work if done. */
+  /** Call when the page is shown again: updates the count, goes on where it paused, or looks for work if done. */
   refresh(): void;
   /** Call when another page covers the practice page: stops sound and recording. */
   pause(): void;
@@ -44,7 +53,7 @@ export interface PracticeView {
 }
 
 export function mountPractice(root: HTMLElement, opts: PracticeOptions): PracticeView {
-  const { settings, scheduler, project } = opts;
+  const { settings, scheduler, shadowing, project } = opts;
   let scene!: Scene;
   /** False on the done screen. */
   let inScene = false;
@@ -56,6 +65,12 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
   const recordings = new Map<number, string>();
   /** My recording bubble per line index, so a re-recording replaces it. */
   const recordingBubbles = new Map<number, HTMLElement>();
+  /** The sample answer shown last. */
+  let sample: { play: () => Promise<player.PlayResult>; compare: () => Promise<player.PlayResult> };
+  /** Another page covers this one: nothing may start playing. */
+  let covered = false;
+  /** The other side's line ended while covered; refresh() goes on from there. */
+  let advanceLater = false;
   /** Set once the microphone is refused or missing; the talk button is then disabled. */
   let micProblem: LocalizedText | null = null;
 
@@ -67,7 +82,9 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     iconButton('back', msg('library'), opts.onBack),
     h('div', 'top-project', () => titleOf(project)),
     remainingEl,
-    iconButton('list', msg('scenes'), opts.onOpenScenes),
+    shadowing
+      ? iconButton('learned', msg('learned'), opts.onOpenScenes)
+      : iconButton('list', msg('scenes'), opts.onOpenScenes),
     iconButton('settings', msg('settings'), opts.onOpenSettings),
   );
   const chat = h('main', 'chat');
@@ -183,27 +200,28 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     return () => play([urlOf(i)]);
   }
 
-  /** Adds the standard-answer bubble; returns a function that plays it. */
-  function addAnswer(i: number, line: Line): () => Promise<player.PlayResult> {
+  /** Adds the standard-answer bubble and makes it the current sample. */
+  function addAnswer(i: number, line: Line): void {
     const audio = lineAudio(project, scene.id, i, settings.myVoice);
     const text = h('div', 'answer-text', lineText(line));
     text.lang = sceneLanguage(scene);
     const bubble = h(
       'div',
       'bubble bubble-answer',
-      h('span', 'answer-tag', msg('sampleAnswer')),
+      h('span', 'answer-tag', msg(shadowing ? 'sampleToRepeat' : 'sampleAnswer')),
       text,
       h('div', 'answer-foot', voiceBody(audio?.duration)),
     );
     const { play, toggle } = playable(bubble);
+    const compare = () => play([recordings.get(i), urlOf(i)]);
     onPress(bubble, {
       tap: () => void toggle([urlOf(i)]),
       // Long press: compare — my recording first, then the standard audio (§4.2).
-      longPress: () => void play([recordings.get(i), urlOf(i)]),
+      longPress: () => void compare(),
     });
     chat.append(h('div', 'msg msg-me', bubble));
     scrollToEnd();
-    return () => play([urlOf(i)]);
+    sample = { play: () => play([urlOf(i)]), compare };
   }
 
   /** Shows my recording for line i; a new one replaces the previous bubble. */
@@ -294,7 +312,7 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
       }
       hideRecPanel();
       setRecording(i, rec);
-      setPhase('recorded');
+      setPhase(shadowing ? 'repeated' : 'recorded');
     };
 
     btn.addEventListener('pointerdown', async (e) => {
@@ -370,6 +388,22 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
       case 'answer-shown':
         content = [button(msg('continue'), 'btn btn-primary btn-wide', advance)];
         break;
+      case 'my-line':
+      case 'repeated': {
+        const repeated = phase === 'repeated';
+        content = [
+          talkButton(msg(repeated ? 'holdToRetry' : 'holdToRepeat')),
+          button(msg(repeated ? 'compare' : 'replay'), 'btn btn-small', () => void (repeated ? sample.compare() : sample.play())),
+          button(msg('nextLine'), 'btn btn-primary btn-small', nextLine),
+        ];
+        break;
+      }
+      case 'scene-end':
+        content = [
+          button(msg('markLearned'), 'btn btn-wide', () => void finishScene(true)),
+          button(msg('nextScene'), 'btn btn-primary btn-wide', () => void finishScene(false)),
+        ];
+        break;
       case 'rating':
         content = [
           button(msg('again'), 'btn btn-again', () => rate('again')),
@@ -384,7 +418,7 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
 
   // --- Flow ----------------------------------------------------------------
   function advance(): void {
-    if (lineIdx >= scene.lines.length) return setPhase('rating');
+    if (lineIdx >= scene.lines.length) return setPhase(shadowing ? 'scene-end' : 'rating');
     const i = lineIdx;
     const line = scene.lines[i];
     if (line.role === 'other') {
@@ -393,22 +427,37 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
       setPhase('other-speaking');
       const token = sceneToken;
       const proceed = (): void => {
-        if (token === sceneToken && phase === 'other-speaking') advance();
+        if (token !== sceneToken || phase !== 'other-speaking') return;
+        if (covered) advanceLater = true;
+        else advance();
       };
-      if (settings.autoPlayOther) void play().then(proceed);
+      if (shadowing || settings.autoPlayOther) void play().then(proceed);
       else proceed();
     } else {
       if (line.hint_zh) addHint(localized(line.hint_zh, line.hint_en), contentLang(line.hint_en));
-      setPhase('my-turn');
+      if (shadowing) {
+        addAnswer(i, line);
+        setPhase('my-line');
+        void sample.play();
+      } else {
+        setPhase('my-turn');
+      }
     }
+  }
+
+  /** Shadowing: on from my line. */
+  function nextLine(): void {
+    player.stop();
+    lineIdx++;
+    advance();
   }
 
   function showAnswer(): void {
     const i = lineIdx;
-    const play = addAnswer(i, scene.lines[i]);
+    addAnswer(i, scene.lines[i]);
     lineIdx++;
     setPhase(lineIdx >= scene.lines.length ? 'rating' : 'answer-shown');
-    if (settings.autoPlayAnswer) void play();
+    if (settings.autoPlayAnswer) void sample.play();
   }
 
   async function rate(rating: SceneRating): Promise<void> {
@@ -423,6 +472,18 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     startScene();
   }
 
+  async function finishScene(learned: boolean): Promise<void> {
+    if (!inScene || !shadowing) return;
+    for (const b of bar.querySelectorAll('button')) b.disabled = true;
+    try {
+      await shadowing.finish(scene, learned);
+    } catch (e) {
+      console.error(e);
+      alert(t('shadowingSaveFailed'));
+    }
+    startScene();
+  }
+
   function clearRecordings(): void {
     recorder.cancel();
     hideRecPanel();
@@ -432,7 +493,8 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
   }
 
   function updateRemaining(): void {
-    setText(remainingEl, msg('remaining', { count: scheduler.remaining() }));
+    if (shadowing) setText(remainingEl, `${project.scenes.indexOf(scene) + 1} / ${project.scenes.length}`);
+    else setText(remainingEl, msg('remaining', { count: scheduler.remaining() }));
   }
 
   /** Starts the next scheduled scene, or shows the done screen. */
@@ -440,7 +502,8 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     sceneToken++;
     player.stop();
     clearRecordings();
-    const next = scheduler.next();
+    advanceLater = false;
+    const next = shadowing ? shadowing.current() : scheduler.next();
     inScene = next !== null;
     if (!next) return showDone();
     scene = next;
@@ -450,7 +513,7 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     chat.replaceChildren(h(
       'div',
       'practice-scene',
-      h('p', 'practice-meta', msg('practice')),
+      h('p', 'practice-meta', msg(shadowing ? 'shadowing' : 'practice')),
       sceneHeading(scene.title, scene.title_en),
       context,
     ));
@@ -466,6 +529,18 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
     if (scheduler.sceneCount === 0) {
       chat.replaceChildren(h('div', 'done', h('div', 'done-title', msg('noScenes')), h('div', 'done-sub', msg('noScenesSync'))));
       bar.replaceChildren(button(msg('backToLibrary'), 'btn btn-wide', opts.onBack));
+      return;
+    }
+    if (shadowing) {
+      setText(remainingEl, '');
+      chat.replaceChildren(
+        h('div', 'done', h('div', 'done-title', () => t('allLearned', { title: titleOf(project) })), h('div', 'done-sub', msg('allLearnedHint'))),
+      );
+      bar.dataset.phase = 'done';
+      bar.replaceChildren(
+        button(msg('backToLibrary'), 'btn btn-wide', opts.onBack),
+        button(msg('learned'), 'btn btn-primary btn-wide', opts.onOpenScenes),
+      );
       return;
     }
     const later = scheduler.laterToday();
@@ -492,6 +567,7 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
       clearRecordings();
     },
     pause() {
+      covered = true;
       player.stop();
       if (recorder.isRecording()) recorder.cancel();
       hideRecPanel();
@@ -499,8 +575,13 @@ export function mountPractice(root: HTMLElement, opts: PracticeOptions): Practic
       if (inScene) setPhase(phase);
     },
     refresh() {
-      if (inScene) updateRemaining();
-      else startScene();
+      covered = false;
+      if (!inScene) return startScene();
+      updateRemaining();
+      if (advanceLater) {
+        advanceLater = false;
+        advance();
+      }
     },
   };
 }
